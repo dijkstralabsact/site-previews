@@ -1,891 +1,1747 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self' mailto: https://formsubmit.co; base-uri 'self'; object-src 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="robots" content="noindex, nofollow">
-  <title>Dr D Mobile Mechanic LLC | Mobile Auto Repair in Auburn &amp; Ravensdale, WA</title>
-  <meta name="description" content="Licensed, bonded, and insured mobile auto repair serving Auburn, Ravensdale, Maple Valley, and Issaquah. Call (360) 771-0645 for upfront driveway estimates.">
+  <!-- PRODUCTION: swap to index, follow and set canonical URL -->
+
+  <title>Dr D Mobile Mechanic LLC | Mobile Auto Repair in Auburn, WA</title>
+  <meta name="description" content="Licensed, bonded mobile auto repair in Auburn, Ravensdale, Maple Valley &amp; Issaquah, WA. 5.0 rated. Call (360) 771-0645 to book on-site service.">
+
+  <meta property="og:title" content="Dr D Mobile Mechanic LLC | Mobile Auto Repair in Auburn, WA">
+  <meta property="og:description" content="Licensed, bonded, and insured mobile auto repair serving Auburn, Ravensdale, Maple Valley, and Issaquah. 5.0 rating from 15 Google reviews.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./dr-d-mobile-mechanic-hero.jpg">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dr D Mobile Mechanic LLC | Mobile Auto Repair in Auburn, WA">
+  <meta name="twitter:description" content="On-site diagnostics, brakes, maintenance, and major repairs across Auburn, Ravensdale, Maple Valley, and Issaquah, WA.">
+  <meta name="twitter:image" content="./dr-d-mobile-mechanic-hero.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["LocalBusiness", "AutoRepair"],
+    "@type": "AutoRepair",
+    "@id": "#business",
     "name": "Dr D Mobile Mechanic LLC",
     "description": "Licensed, bonded, and insured mobile auto repair serving Auburn, Ravensdale, Maple Valley, and Issaquah.",
     "telephone": "+1-360-771-0645",
     "email": "drdmobilemechanic@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Auburn & Ravensdale",
-      "addressRegion": "WA",
-      "addressCountry": "US"
-    },
+    "image": "./dr-d-mobile-mechanic-hero.jpg",
     "areaServed": [
-      { "@type": "City", "name": "Auburn, WA" },
-      { "@type": "City", "name": "Ravensdale, WA" },
-      { "@type": "City", "name": "Maple Valley, WA" },
-      { "@type": "City", "name": "Issaquah, WA" }
+      {
+        "@type": "City",
+        "name": "Auburn",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "WA"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Ravensdale",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "WA"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Maple Valley",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "WA"
+        }
+      },
+      {
+        "@type": "City",
+        "name": "Issaquah",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "WA"
+        }
+      }
     ],
-    "openingHoursSpecification": [{
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "08:00",
-      "closes": "18:00"
-    }],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
       "reviewCount": "15",
       "bestRating": "5",
       "worstRating": "1"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Mobile Auto Repair Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "On-Site Auto Diagnostics",
+            "description": "Pinpoint check-engine codes, electrical faults, and drivability issues without leaving home."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Brake Service & Suspension",
+            "description": "Complete brake pad, rotor, and caliper replacements plus routine steering and suspension repairs."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tune-Ups & Routine Maintenance",
+            "description": "Spark plugs, fluid services, belts, hoses, and filter replacements done cleanly on your schedule."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Major Component Repairs",
+            "description": "Experienced mobile mechanical work for starters, alternators, water pumps, and cooling systems."
+          }
+        }
+      ]
     }
   }
   </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What areas does Dr D Mobile Mechanic LLC serve?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Dr D Mobile Mechanic LLC provides mobile auto repair across Auburn, Ravensdale, Maple Valley, and Issaquah, Washington."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need to tow my vehicle to a shop for diagnostics?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. On-site auto diagnostics bring code scanning, electrical testing, and drivability inspection directly to your driveway or parking spot so you can avoid a tow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What types of repairs can be completed in my driveway?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We handle check-engine and electrical diagnostics, brake pads, rotors, calipers, steering and suspension repairs, tune-ups, fluid services, belts, hoses, filters, starters, alternators, water pumps, and cooling systems."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are your hours and how do I schedule a visit?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Service hours are Monday through Saturday from 8:00 AM to 6:00 PM. Call (360) 771-0645 or send your vehicle details through the driveway request form on this page."
+        }
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      --navy-950: #060d1a;
-      --navy-900: #0d192f;
-      --navy-800: #152645;
-      --navy-700: #1e355c;
-      --cobalt-600: #0284c7;
-      --cobalt-500: #0ea5e9;
-      --sky-400: #38bdf8;
-      --sky-100: #e0f2fe;
-      --white: #ffffff;
-      --slate-50: #f8fafc;
-      --slate-200: #e2e8f0;
-      --slate-400: #94a3b8;
-      --slate-600: #475569;
-      --slate-800: #1e293b;
-      --slate-900: #0f172a;
-      --emerald-400: #34d399;
-      --amber-400: #fbbf24;
-      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
-      --radius-lg: 18px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
-      --shadow-card: 0 18px 40px -18px rgba(6, 13, 26, 0.22);
-      --shadow-glow: 0 12px 32px -10px rgba(2, 132, 199, 0.45);
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --surface-tint: #ebf0f2;
+      --ink: #0f241e;
+      --ink-muted: #3d5049;
+      --accent: #d97706;
+      --accent-hover: #e58617;
+      --accent-ink: #9a4d04;
+      --line: #d4dce0;
+      --line-strong: #b8c5cb;
+
+      --font-display: 'Instrument Serif', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+      /* Strict 3-size body scale below hero */
+      --text-heading: clamp(2rem, 3.1vw, 2.75rem);
+      --text-body: 1.0625rem;
+      --text-sm: 0.875rem;
+
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --container: 1180px;
     }
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-    body { margin: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; color: var(--slate-800); background: var(--navy-950); overflow-x: hidden; }
-    h1, h2, h3, h4, .font-display { font-family: 'Sora', -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -0.025em; margin: 0; }
-    a { color: inherit; text-decoration: none; }
-    button, input, select, textarea { font-family: inherit; }
-    .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
 
-    /* Scroll Progress */
-    .scroll-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 1000; background: rgba(255, 255, 255, 0.06); pointer-events: none; }
-    .scroll-progress-bar { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cobalt-600), var(--sky-400)); box-shadow: 0 0 10px rgba(56, 189, 248, 0.6); will-change: width; }
-
-    /* Sticky Header */
-    .site-header { position: sticky; top: 0; z-index: 900; background: rgba(6, 13, 26, 0.78); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(56, 189, 248, 0.14); padding: 16px 0; transition: padding 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo); }
-    .site-header.scrolled { padding: 10px 0; background: rgba(6, 13, 26, 0.94); box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.55); border-bottom-color: rgba(56, 189, 248, 0.24); }
-    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 12px; color: var(--white); min-width: 0; }
-    .brand-mark { width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, var(--cobalt-600), var(--navy-800)); border: 1px solid rgba(56, 189, 248, 0.4); display: grid; place-items: center; flex-shrink: 0; transition: width 0.3s var(--ease-out-expo), height 0.3s var(--ease-out-expo); }
-    .site-header.scrolled .brand-mark { width: 34px; height: 34px; }
-    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
-    .brand-name { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 1rem; color: var(--white); white-space: nowrap; }
-    .brand-sub { font-size: 0.75rem; color: var(--sky-400); font-weight: 500; }
-    .nav-links { display: none; align-items: center; gap: 24px; color: rgba(255, 255, 255, 0.82); font-size: 0.9rem; font-weight: 500; }
-    .nav-links a { transition: color 0.2s ease; }
-    .nav-links a:hover { color: var(--sky-400); }
-    .header-actions { display: flex; align-items: center; gap: 10px; }
-    .header-call { display: none; }
-
-    /* Buttons */
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 10px; font-weight: 600; font-size: 0.94rem; padding: 12px 20px; border: 1px solid transparent; cursor: pointer; transition: transform 0.25s var(--ease-out-expo), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; white-space: nowrap; }
-    .btn:active { transform: translateY(1px); }
-    .btn-primary { background: linear-gradient(135deg, var(--cobalt-600), #0369a1); color: var(--white); border-color: rgba(56, 189, 248, 0.35); box-shadow: var(--shadow-glow); }
-    .btn-primary:hover { background: linear-gradient(135deg, var(--cobalt-500), var(--cobalt-600)); transform: translateY(-2px); box-shadow: 0 16px 34px -10px rgba(56, 189, 248, 0.55); }
-    .btn-secondary { background: rgba(255, 255, 255, 0.06); color: var(--white); border-color: rgba(255, 255, 255, 0.18); }
-    .btn-secondary:hover { background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.45); transform: translateY(-2px); }
-    .btn-outline-dark { background: var(--white); color: var(--navy-900); border-color: var(--slate-200); }
-    .btn-outline-dark:hover { border-color: var(--cobalt-600); color: var(--cobalt-600); }
-    .btn-sm { padding: 9px 14px; font-size: 0.85rem; }
-
-    /* Hero */
-    .hero { position: relative; background: radial-gradient(circle at 18% 15%, rgba(2, 132, 199, 0.22), transparent 46%), radial-gradient(circle at 82% 28%, rgba(56, 189, 248, 0.14), transparent 42%), linear-gradient(180deg, var(--navy-950) 0%, var(--navy-900) 100%); color: var(--white); padding: 54px 0 64px; overflow: hidden; }
-    .hero-grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px); background-size: 44px 44px; mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.85), transparent); -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.85), transparent); pointer-events: none; }
-    .hero-layout { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; }
-    .pulse-pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border-radius: 999px; background: rgba(2, 132, 199, 0.16); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--sky-400); font-size: 0.82rem; font-weight: 600; margin-bottom: 18px; }
-    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald-400); box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); animation: statusPulse 2.2s infinite; }
-    @keyframes statusPulse { 0% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); } 70% { box-shadow: 0 0 0 9px rgba(52, 211, 153, 0); } 100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); } }
-    .hero h1 { font-size: clamp(2rem, 4.3vw, 3.25rem); line-height: 1.1; color: var(--white); margin-bottom: 18px; }
-    .hero h1 .accent { color: var(--sky-400); }
-    .hero-sub { font-size: clamp(1rem, 1.5vw, 1.13rem); color: rgba(226, 232, 240, 0.88); max-width: 58ch; margin: 0 0 26px; }
-    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-    .hero-highlights { display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 0.88rem; color: rgba(226, 232, 240, 0.9); padding-top: 6px; }
-    .hero-highlight { display: inline-flex; align-items: center; gap: 7px; }
-    .hero-highlight svg { color: var(--sky-400); flex-shrink: 0; }
-    .hero-visual { position: relative; border-radius: var(--radius-lg); background: linear-gradient(155deg, rgba(19, 35, 63, 0.92), rgba(6, 13, 26, 0.96)); border: 1px solid rgba(56, 189, 248, 0.24); padding: 16px; box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.75); }
-    .hero-svg { display: block; width: 100%; height: auto; border-radius: 12px; }
-    .svg-pulse-path { stroke-dasharray: 8 6; animation: circuitFlow 14s linear infinite; }
-    @keyframes circuitFlow { to { stroke-dashoffset: -140; } }
-
-    /* Trust Strip */
-    .trust-strip { background: var(--navy-900); border-top: 1px solid rgba(56, 189, 248, 0.14); border-bottom: 1px solid rgba(56, 189, 248, 0.16); padding: 28px 0; color: var(--white); }
-    .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; }
-    .trust-stat { position: relative; background: rgba(6, 13, 26, 0.55); border: 1px solid rgba(56, 189, 248, 0.18); border-radius: var(--radius-md); padding: 18px 20px; }
-    .trust-stat-value { font-family: 'Sora', sans-serif; font-size: 1.55rem; font-weight: 800; color: var(--white); display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
-    .trust-stat-label { font-size: 0.86rem; color: var(--slate-400); }
-    .star-row { color: var(--amber-400); font-size: 1rem; letter-spacing: 1px; }
-
-    /* Sections & Cards */
-    .section { padding: 72px 0; }
-    .section-light { background: var(--slate-50); color: var(--slate-900); }
-    .section-dark { background: var(--navy-950); color: var(--white); }
-    .section-navy { background: var(--navy-900); color: var(--white); }
-    .section-head { max-width: 680px; margin-bottom: 34px; }
-    .section-kicker { display: inline-block; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--cobalt-600); margin-bottom: 8px; }
-    .section-dark .section-kicker, .section-navy .section-kicker { color: var(--sky-400); }
-    .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.18; margin-bottom: 10px; }
-    .section-head p { margin: 0; color: var(--slate-600); }
-    .section-dark .section-head p, .section-navy .section-head p { color: var(--slate-400); }
-
-    .spotlight-card { position: relative; overflow: hidden; --mx: 50%; --my: 50%; }
-    .spotlight-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(360px circle at var(--mx) var(--my), rgba(2, 132, 199, 0.11), transparent 65%); opacity: 0; transition: opacity 0.35s ease; pointer-events: none; z-index: 0; }
-    .spotlight-card.dark-card::before { background: radial-gradient(360px circle at var(--mx) var(--my), rgba(56, 189, 248, 0.16), transparent 65%); }
-    .spotlight-card:hover::before { opacity: 1; }
-    .spotlight-card > * { position: relative; z-index: 1; }
-    .white-card { background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
-
-    /* Diagnostic Selector */
-    .selector-shell { display: grid; grid-template-columns: 1fr; gap: 24px; padding: 24px; }
-    .selector-group-label { display: block; font-family: 'Sora', sans-serif; font-size: 0.9rem; font-weight: 700; color: var(--slate-900); margin-bottom: 10px; }
-    .chip-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 22px; }
-    .location-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .chip-btn { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; text-align: left; padding: 13px 15px; border-radius: var(--radius-md); border: 1.5px solid var(--slate-200); background: var(--slate-50); color: var(--slate-900); font-weight: 600; font-size: 0.92rem; cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s var(--ease-out-expo), box-shadow 0.2s ease; }
-    .chip-btn:hover { border-color: var(--cobalt-600); background: var(--white); transform: translateY(-1px); }
-    .chip-btn[aria-pressed="true"] { border-color: var(--cobalt-600); background: var(--sky-100); color: var(--navy-900); box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14); }
-    .chip-indicator { width: 18px; height: 18px; border-radius: 50%; border: 2px solid var(--slate-400); flex-shrink: 0; position: relative; transition: border-color 0.2s ease, background-color 0.2s ease; }
-    .chip-btn[aria-pressed="true"] .chip-indicator { border-color: var(--cobalt-600); background: var(--cobalt-600); }
-    .chip-btn[aria-pressed="true"] .chip-indicator::after { content: ''; position: absolute; inset: 4px; border-radius: 50%; background: var(--white); }
-
-    .selector-output { background: var(--navy-900); color: var(--white); border-radius: var(--radius-md); padding: 22px; border: 1px solid rgba(56, 189, 248, 0.24); display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
-    .output-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); padding-bottom: 14px; }
-    .output-badge { font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--sky-400); background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 10px; border-radius: 999px; }
-    .output-title { font-family: 'Sora', sans-serif; font-size: 1.15rem; font-weight: 700; margin: 0 0 6px; color: var(--white); }
-    .output-note { margin: 0 0 14px; font-size: 0.9rem; color: rgba(226, 232, 240, 0.85); }
-    .checklist-title { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--sky-400); margin-bottom: 10px; }
-    .detail-checklist { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 8px; }
-    .detail-checklist li { display: flex; align-items: flex-start; gap: 9px; font-size: 0.9rem; color: rgba(248, 250, 252, 0.92); }
-    .detail-checklist li svg { color: var(--emerald-400); flex-shrink: 0; margin-top: 3px; }
-    .mini-estimate-form { background: rgba(6, 13, 26, 0.68); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: var(--radius-md); padding: 16px; display: grid; gap: 10px; }
-    .mini-form-row { display: grid; grid-template-columns: 1fr; gap: 10px; }
-    .dark-input { width: 100%; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(148, 163, 184, 0.3); border-radius: var(--radius-sm); padding: 10px 12px; color: var(--white); font-size: 0.9rem; outline: none; transition: border-color 0.2s ease, background-color 0.2s ease; }
-    .dark-input::placeholder { color: var(--slate-400); }
-    .dark-input:focus { border-color: var(--sky-400); background: rgba(255, 255, 255, 0.11); }
-
-    /* Services */
-    .services-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    .service-card { padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; transition: transform 0.35s var(--ease-out-expo), border-color 0.3s ease, box-shadow 0.35s var(--ease-out-expo); }
-    .service-card:hover { transform: translateY(-4px); border-color: rgba(2, 132, 199, 0.45); box-shadow: 0 22px 44px -20px rgba(2, 132, 199, 0.25); }
-    .service-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--sky-100); color: var(--cobalt-600); display: grid; place-items: center; margin-bottom: 14px; }
-    .service-card h3 { font-size: 1.15rem; color: var(--slate-900); margin-bottom: 8px; }
-    .service-card p { margin: 0; color: var(--slate-600); font-size: 0.95rem; }
-    .service-action { display: inline-flex; align-items: center; gap: 6px; font-size: 0.88rem; font-weight: 700; color: var(--cobalt-600); background: none; border: none; padding: 0; cursor: pointer; align-self: flex-start; }
-    .service-action:hover { color: var(--navy-900); }
-
-    /* Process */
-    .process-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
-    .process-step { background: var(--navy-900); border: 1px solid rgba(56, 189, 248, 0.2); border-radius: var(--radius-lg); padding: 26px; }
-    .step-number { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--cobalt-600), #0369a1); color: var(--white); font-family: 'Sora', sans-serif; font-weight: 800; font-size: 1rem; margin-bottom: 14px; }
-    .process-step h3 { font-size: 1.12rem; color: var(--white); margin-bottom: 8px; }
-    .process-step p { margin: 0; color: rgba(226, 232, 240, 0.82); font-size: 0.94rem; }
-
-    /* FAQ */
-    .faq-list { display: grid; gap: 12px; max-width: 860px; }
-    .faq-item { background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius-md); overflow: hidden; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
-    .faq-item.open { border-color: rgba(2, 132, 199, 0.45); box-shadow: 0 12px 28px -18px rgba(2, 132, 199, 0.32); }
-    .faq-trigger { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 20px; background: none; border: none; text-align: left; cursor: pointer; color: var(--slate-900); font-family: 'Sora', sans-serif; font-weight: 600; font-size: 1rem; }
-    .faq-chevron { width: 20px; height: 20px; color: var(--cobalt-600); flex-shrink: 0; transition: transform 0.32s var(--ease-out-expo); }
-    .faq-item.open .faq-chevron { transform: rotate(180deg); }
-    .faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s var(--ease-out-expo); }
-    .faq-item.open .faq-panel { grid-template-rows: 1fr; }
-    .faq-panel-inner { overflow: hidden; }
-    .faq-panel-inner p { margin: 0; padding: 0 20px 18px; color: var(--slate-600); font-size: 0.95rem; }
-
-    /* Contact & Form */
-    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 28px; align-items: start; }
-    .contact-info-card { background: rgba(6, 13, 26, 0.65); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: var(--radius-lg); padding: 26px; display: grid; gap: 18px; }
-    .info-row { display: flex; align-items: flex-start; gap: 14px; }
-    .info-icon { width: 40px; height: 40px; border-radius: 10px; background: rgba(2, 132, 199, 0.16); border: 1px solid rgba(56, 189, 248, 0.3); color: var(--sky-400); display: grid; place-items: center; flex-shrink: 0; }
-    .info-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--slate-400); font-weight: 700; }
-    .info-value { font-size: 1rem; font-weight: 600; color: var(--white); }
-    .quote-form-card { padding: 26px; color: var(--slate-900); }
-    .quote-form-card h3 { font-size: 1.25rem; margin-bottom: 6px; color: var(--slate-900); }
-    .quote-form-sub { margin: 0 0 20px; color: var(--slate-600); font-size: 0.92rem; }
-    .form-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
-    .field label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--slate-800); margin-bottom: 6px; }
-    .light-input { width: 100%; padding: 11px 13px; border-radius: var(--radius-sm); border: 1.5px solid var(--slate-200); background: var(--slate-50); color: var(--slate-900); font-size: 0.94rem; outline: none; transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease; }
-    .light-input:focus { border-color: var(--cobalt-600); background: var(--white); box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14); }
-    .form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 6px; }
-    .form-feedback { margin-top: 12px; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--sky-100); border: 1px solid rgba(2, 132, 199, 0.3); color: var(--navy-900); font-size: 0.88rem; display: none; }
-    .form-feedback.visible { display: block; }
-
-    /* Footer & Mobile Bar */
-    .site-footer { background: var(--navy-950); color: var(--slate-400); border-top: 1px solid rgba(56, 189, 248, 0.14); padding: 36px 0 92px; }
-    .footer-top { display: flex; flex-direction: column; gap: 16px; justify-content: space-between; padding-bottom: 22px; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
-    .footer-preview-banner { margin-top: 20px; padding: 14px 16px; border-radius: var(--radius-md); background: rgba(2, 132, 199, 0.12); border: 1px solid rgba(56, 189, 248, 0.28); color: #e0f2fe; font-size: 0.88rem; text-align: center; }
-    .mobile-bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 950; background: rgba(6, 13, 26, 0.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid rgba(56, 189, 248, 0.25); padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px)); display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-
-    /* Staggered Reveal */
-    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.65s var(--ease-out-expo), transform 0.65s var(--ease-out-expo); transition-delay: var(--reveal-delay, 0ms); }
-    .reveal.in-view { opacity: 1; transform: translateY(0); }
-
-    @media (min-width: 768px) {
-      .nav-links, .header-call { display: inline-flex; }
-      .nav-links { display: flex; }
-      .selector-shell { grid-template-columns: 1.05fr 0.95fr; padding: 32px; }
-      .chip-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .mini-form-row, .form-grid.two-col { grid-template-columns: 1fr 1fr; }
-      .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .process-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .contact-grid { grid-template-columns: 0.9fr 1.1fr; }
-      .footer-top { flex-direction: row; align-items: center; }
-      .site-footer { padding-bottom: 40px; }
-      .mobile-bottom-bar { display: none; }
+    *, *::before, *::after {
+      box-sizing: border-box;
     }
-    @media (min-width: 960px) {
-      .hero { padding: 72px 0 84px; }
-      .hero-layout { grid-template-columns: 1.08fr 0.92fr; gap: 48px; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
     }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -120px;
+      left: 16px;
+      z-index: 100;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 10px 16px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: top 160ms var(--ease-out);
+    }
+
+    .skip-link:focus {
+      top: 14px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--accent);
+      transform-origin: left center;
+      transform: scaleX(0);
+      z-index: 80;
+      pointer-events: none;
+    }
+
+    .wrap {
+      width: min(100% - 48px, var(--container));
+      margin-inline: auto;
+    }
+
+    /* Header: borderless at y=0 over full-bleed hero, clean white separation on scroll */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      color: #ffffff;
+      background-color: transparent;
+      border-bottom: 1px solid transparent;
+      transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+    }
+
+    .site-header.is-scrolled {
+      background-color: rgba(255, 255, 255, 0.94);
+      color: var(--ink);
+      border-bottom-color: var(--line);
+      backdrop-filter: blur(10px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 70px;
+    }
+
+    .brand {
+      font-family: var(--font-display);
+      font-size: 1.625rem;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      text-decoration: none;
+      opacity: 0.92;
+      transition: opacity 160ms var(--ease-out), color 160ms var(--ease-out);
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      opacity: 1;
+    }
+
+    .header-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 18px;
+      background-color: var(--accent);
+      color: var(--ink);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 4px;
+      white-space: nowrap;
+      transition: background-color 160ms var(--ease-out), transform 160ms var(--ease-out);
+    }
+
+    .header-cta:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero: Full-bleed y=0 photographic takeover with directional spruce clearing */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      min-height: 640px;
+      display: flex;
+      align-items: flex-end;
+      background-color: var(--ink);
+      color: #ffffff;
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 64% center;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background:
+        linear-gradient(180deg, rgba(15, 36, 30, 0.62) 0%, rgba(15, 36, 30, 0.14) 26%, rgba(15, 36, 30, 0) 48%),
+        linear-gradient(90deg, rgba(15, 36, 30, 0.92) 0%, rgba(15, 36, 30, 0.78) 38%, rgba(15, 36, 30, 0.32) 64%, rgba(15, 36, 30, 0) 88%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      padding-top: 120px;
+      padding-bottom: clamp(56px, 9vh, 96px);
+    }
+
+    .hero-copy {
+      max-width: 580px;
+    }
+
+    .hero-copy h1 {
+      margin: 0 0 18px;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(3rem, 6vw, 4.9rem);
+      line-height: 0.96;
+      letter-spacing: -0.025em;
+      color: #ffffff;
+    }
+
+    .hero-copy p {
+      margin: 0 0 28px;
+      font-size: var(--text-body);
+      line-height: 1.58;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 48ch;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 26px;
+      background-color: var(--accent);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      font-weight: 700;
+      text-decoration: none;
+      border: 0;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out), transform 160ms var(--ease-out);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Section typography & pacing */
+    section {
+      padding-block: clamp(64px, 8vw, 104px);
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: var(--text-heading);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    h3 {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0;
+      font-size: var(--text-body);
+      color: var(--ink-muted);
+      max-width: 62ch;
+    }
+
+    /* 1. Hairline-Ruled Service Ledger */
+    .services-section {
+      background-color: var(--bg);
+    }
+
+    .ledger-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.32fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: start;
+    }
+
+    .ledger-intro {
+      position: sticky;
+      top: 102px;
+    }
+
+    .ledger-intro p + p {
+      margin-top: 14px;
+    }
+
+    .ledger-meta {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: var(--text-sm);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .ledger-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .ledger-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 12px 24px;
+      align-items: start;
+      padding-block: 26px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .ledger-item-body p {
+      margin-top: 6px;
+    }
+
+    .ledger-action {
+      background: transparent;
+      border: 0;
+      padding: 4px 0;
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--accent-ink);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-thickness: 1.5px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: color 160ms var(--ease-out);
+    }
+
+    .ledger-action:hover {
+      color: var(--ink);
+    }
+
+    /* 2. Connected Driveway Diagnostic & City Estimator */
+    .estimator-section {
+      background-color: var(--surface);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .estimator-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 24px 48px;
+      align-items: end;
+      margin-bottom: 36px;
+    }
+
+    .estimator-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(28px, 4vw, 56px);
+      align-items: start;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+
+    .control-block + .control-block {
+      margin-top: 28px;
+    }
+
+    .control-label {
+      display: block;
+      margin-bottom: 10px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .segmented-radios {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      overflow: hidden;
+      background-color: var(--bg);
+    }
+
+    .segmented-option {
+      position: relative;
+    }
+
+    .segmented-option input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+    }
+
+    .segmented-option label {
+      display: flex;
+      align-items: center;
+      min-height: 52px;
+      padding: 12px 16px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+    }
+
+    .segmented-option:nth-child(2n) label {
+      border-right: 0;
+    }
+
+    .segmented-option:nth-last-child(-n+2) label {
+      border-bottom: 0;
+    }
+
+    .segmented-option input:checked + label {
+      background-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .segmented-option input:focus-visible + label {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+
+    .field-select,
+    .field-input,
+    .field-textarea {
+      width: 100%;
+      padding: 12px 14px;
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      color: var(--ink);
+      background-color: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      transition: border-color 160ms var(--ease-out);
+    }
+
+    .field-select:focus,
+    .field-input:focus,
+    .field-textarea:focus {
+      border-color: var(--ink);
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+
+    .estimator-readout {
+      background-color: var(--bg);
+      padding: 28px;
+      border-left: 3px solid var(--accent);
+    }
+
+    .readout-row {
+      padding-block: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .readout-row:first-child {
+      padding-top: 0;
+    }
+
+    .readout-row:last-of-type {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .readout-key {
+      display: block;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .readout-val {
+      font-size: var(--text-body);
+      color: var(--ink-muted);
+    }
+
+    .readout-cta {
+      margin-top: 22px;
+    }
+
+    /* 3. Process Strip & FAQ Accordion */
+    .process-section {
+      background-color: var(--bg);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      margin-top: 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line-strong);
+      border-bottom: 1px solid var(--line-strong);
+      padding-bottom: 32px;
+    }
+
+    .process-step h3 {
+      margin-bottom: 8px;
+    }
+
+    .faq-block {
+      margin-top: clamp(56px, 7vw, 84px);
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+      gap: clamp(28px, 5vw, 64px);
+      align-items: start;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 0;
+      background: transparent;
+      border: 0;
+      text-align: left;
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      transition: color 160ms var(--ease-out);
+    }
+
+    .faq-trigger:hover {
+      color: var(--accent-ink);
+    }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      position: relative;
+    }
+
+    .faq-icon::before,
+    .faq-icon::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 14px;
+      height: 2px;
+      background-color: currentColor;
+      transform: translate(-50%, -50%);
+      transition: transform 180ms var(--ease-out), opacity 180ms var(--ease-out);
+    }
+
+    .faq-icon::after {
+      transform: translate(-50%, -50%) rotate(90deg);
+    }
+
+    .faq-trigger[aria-expanded="true"] .faq-icon::after {
+      transform: translate(-50%, -50%) rotate(0deg);
+      opacity: 0;
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 180ms var(--ease-out);
+    }
+
+    .faq-panel.is-open {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-panel-inner p {
+      padding-bottom: 20px;
+    }
+
+    /* 4. Direct Contact & Quote Form */
+    .contact-section {
+      background-color: var(--surface);
+      border-top: 1px solid var(--line);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: start;
+    }
+
+    .contact-details {
+      list-style: none;
+      margin: 26px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line-strong);
+    }
+
+    .contact-details li {
+      padding-block: 16px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .contact-term {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .contact-value {
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .contact-row-inline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .inline-utility-btn {
+      background: transparent;
+      border: 1px solid var(--line-strong);
+      border-radius: 4px;
+      padding: 5px 11px;
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out);
+    }
+
+    .inline-utility-btn:hover {
+      background-color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .quote-form {
+      background-color: var(--bg);
+      padding: clamp(24px, 3vw, 36px);
+      border-top: 3px solid var(--ink);
+      position: relative;
+    }
+
+    .form-row-two {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .form-field {
+      margin-bottom: 18px;
+    }
+
+    .form-field label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .hp-trap {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .form-status {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background-color: var(--surface);
+      border-left: 3px solid var(--ink);
+      font-size: var(--text-sm);
+      color: var(--ink);
+    }
+
+    .form-status.is-error {
+      border-left-color: #b91c1c;
+    }
+
+    .form-fallback {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--ink);
+      color: #ffffff;
+      padding-block: 44px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .footer-meta {
+      font-size: var(--text-sm);
+      color: rgba(255, 255, 255, 0.82);
+      margin-top: 6px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+      font-size: var(--text-sm);
+    }
+
+    .footer-links a {
+      color: #ffffff;
+      text-decoration: none;
+      opacity: 0.88;
+      transition: opacity 160ms var(--ease-out);
+    }
+
+    .footer-links a:hover {
+      opacity: 1;
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      font-size: var(--text-sm);
+      color: rgba(255, 255, 255, 0.78);
+      max-width: none;
+    }
+
+    /* Reveal transitions */
+    .js-reveal [data-reveal] {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+    }
+
+    .js-reveal [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mobile Floating Bar (<768px) */
+    .mobile-bar {
+      display: none;
+    }
+
+    @media (max-width: 920px) {
+      .ledger-grid,
+      .estimator-head,
+      .estimator-shell,
+      .faq-block,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ledger-intro {
+        position: static;
+      }
+
+      .process-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .wrap {
+        width: min(100% - 32px, var(--container));
+      }
+
+      .header-inner {
+        gap: 10px;
+      }
+
+      .brand {
+        font-size: 1.35rem;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .header-cta {
+        padding: 7px 11px;
+      }
+
+      .hero {
+        min-height: 92svh;
+      }
+
+      .hero-media img {
+        object-position: 72% center;
+      }
+
+      .hero-scrim {
+        background:
+          linear-gradient(180deg, rgba(15, 36, 30, 0.65) 0%, rgba(15, 36, 30, 0.25) 35%, rgba(15, 36, 30, 0.88) 78%, rgba(15, 36, 30, 0.94) 100%);
+      }
+
+      .ledger-item {
+        grid-template-columns: 1fr;
+      }
+
+      .segmented-radios {
+        grid-template-columns: 1fr;
+      }
+
+      .segmented-option label {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .segmented-option:last-child label {
+        border-bottom: 0;
+      }
+
+      .form-row-two {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 70;
+        padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+        background-color: rgba(255, 255, 255, 0.96);
+        border-top: 1px solid var(--line-strong);
+        backdrop-filter: blur(10px);
+      }
+
+      .mobile-bar a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        border-radius: 4px;
+        font-size: var(--text-sm);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .mobile-bar-call {
+        background-color: var(--ink);
+        color: #ffffff;
+      }
+
+      .mobile-bar-book {
+        background-color: var(--accent);
+        color: var(--ink);
+      }
+
+      .site-footer {
+        padding-bottom: 92px;
+      }
+    }
+
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .reveal { opacity: 1; transform: none; transition: none; }
-      .pulse-dot, .svg-pulse-path { animation: none; }
-      .spotlight-card::before { display: none; }
-      .btn, .service-card, .faq-panel, .faq-chevron { transition: none; }
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+
+      .js-reveal [data-reveal] {
+        opacity: 1;
+        transform: none;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true">
-    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
-  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Dr D Mobile Mechanic LLC Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">Dr D Mobile Mechanic LLC</span>
-          <span class="brand-sub">Auburn &amp; Ravensdale, WA</span>
-        </span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#diagnostic-selector">Diagnostic Selector</a>
-        <a href="#services">Services</a>
-        <a href="#process">How It Works</a>
-        <a href="#faq">FAQ</a>
-        <a href="#quote">Estimate</a>
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand">Dr D Mobile Mechanic</a>
+      <nav class="nav-group" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#estimator">Estimator</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#book">Book</a></li>
+        </ul>
+        <a href="tel:+13607710645" class="header-cta tabular">Call (360) 771-0645</a>
       </nav>
-      <div class="header-actions">
-        <a href="tel:+13607710645" class="btn btn-secondary btn-sm header-call">Call (360) 771-0645</a>
-        <a href="#quote" class="btn btn-primary btn-sm">Free Quote</a>
-      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="hero-grid-bg" aria-hidden="true"></div>
-      <div class="container hero-layout">
-        <div class="reveal" style="--reveal-delay: 0ms;">
-          <div class="pulse-pill">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Licensed &amp; Bonded WA Mobile Service</span>
-          </div>
-          <h1>Precision Mobile Auto Repair, <span class="accent">Right in Your Driveway.</span></h1>
-          <p class="hero-sub">Licensed, bonded, and insured mobile auto repair serving Auburn, Ravensdale, Maple Valley, and Issaquah. Skip the tow truck and waiting room with upfront estimates before work begins.</p>
-          <div class="hero-cta-row">
-            <a href="tel:+13607710645" class="btn btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Call (360) 771-0645
-            </a>
-            <a href="#diagnostic-selector" class="btn btn-secondary">Start Diagnostic Selector</a>
-          </div>
-          <div class="hero-highlights">
-            <span class="hero-highlight"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Licensed &amp; Bonded WA LLC</span>
-            <span class="hero-highlight"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>We Come to Your Driveway</span>
-            <span class="hero-highlight"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Upfront Estimates Before Work</span>
-          </div>
-        </div>
-
-        <div class="hero-visual reveal" style="--reveal-delay: 120ms;">
-          <svg class="hero-svg" viewBox="0 0 540 390" role="img" aria-label="Automotive diagnostic circuit and torque precision schematic">
-            <defs>
-              <linearGradient id="bgPanel" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#0d192f"/>
-                <stop offset="100%" stop-color="#060d1a"/>
-              </linearGradient>
-              <linearGradient id="cobaltGlow" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#0284c7"/>
-                <stop offset="100%" stop-color="#38bdf8"/>
-              </linearGradient>
-              <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-                <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e355c" stroke-width="0.8"/>
-              </pattern>
-            </defs>
-            <rect width="540" height="390" rx="14" fill="url(#bgPanel)"/>
-            <rect x="14" y="14" width="512" height="362" rx="10" fill="url(#techGrid)" stroke="#1e355c" stroke-width="1"/>
-            <rect x="28" y="28" width="484" height="40" rx="8" fill="#0b1528" stroke="#1e355c"/>
-            <circle cx="48" cy="48" r="5" fill="#34d399"/>
-            <text x="64" y="52" fill="#e2e8f0" font-family="Sora, sans-serif" font-size="12" font-weight="700">MOBILE DIAGNOSTIC UNIT // AUBURN &amp; RAVENSDALE</text>
-            <rect x="408" y="37" width="90" height="22" rx="11" fill="#0284c7" fill-opacity="0.22" stroke="#38bdf8" stroke-opacity="0.5"/>
-            <text x="453" y="52" text-anchor="middle" fill="#38bdf8" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">ON-SITE READY</text>
-
-            <path d="M 54 140 H 150 L 176 114 H 255" fill="none" stroke="#1e355c" stroke-width="2.5"/>
-            <path class="svg-pulse-path" d="M 54 140 H 150 L 176 114 H 255" fill="none" stroke="url(#cobaltGlow)" stroke-width="2.5"/>
-            <path d="M 54 252 H 138 L 164 276 H 258" fill="none" stroke="#1e355c" stroke-width="2.5"/>
-            <path class="svg-pulse-path" d="M 54 252 H 138 L 164 276 H 258" fill="none" stroke="#38bdf8" stroke-width="2"/>
-            <path d="M 358 195 H 486" fill="none" stroke="#1e355c" stroke-width="2.5"/>
-            <path class="svg-pulse-path" d="M 358 195 H 486" fill="none" stroke="url(#cobaltGlow)" stroke-width="2.5"/>
-
-            <g transform="translate(270, 195)">
-              <circle r="86" fill="#060d1a" stroke="#1e355c" stroke-width="2"/>
-              <circle r="72" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="18 8"/>
-              <circle r="54" fill="#0d192f" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.65"/>
-              <circle cx="0" cy="-34" r="5" fill="#38bdf8"/>
-              <circle cx="32" cy="-11" r="5" fill="#38bdf8"/>
-              <circle cx="20" cy="27" r="5" fill="#38bdf8"/>
-              <circle cx="-20" cy="27" r="5" fill="#38bdf8"/>
-              <circle cx="-32" cy="-11" r="5" fill="#38bdf8"/>
-              <circle r="16" fill="#0284c7" fill-opacity="0.28" stroke="#38bdf8" stroke-width="2"/>
-              <path d="M -52 52 L 38 -38" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-              <path d="M -52 52 L 38 -38" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="42" cy="-42" r="11" fill="#0d192f" stroke="#ffffff" stroke-width="3"/>
-            </g>
-
-            <rect x="34" y="108" width="128" height="58" rx="8" fill="#0d192f" stroke="#38bdf8" stroke-opacity="0.45"/>
-            <text x="48" y="131" fill="#38bdf8" font-family="Inter, sans-serif" font-size="10" font-weight="700">ECU / OBD-II SCAN</text>
-            <text x="48" y="150" fill="#ffffff" font-family="Sora, sans-serif" font-size="12" font-weight="700">Fault Isolation</text>
-
-            <rect x="34" y="224" width="128" height="58" rx="8" fill="#0d192f" stroke="#1e355c"/>
-            <text x="48" y="247" fill="#38bdf8" font-family="Inter, sans-serif" font-size="10" font-weight="700">BRAKE &amp; CHASSIS</text>
-            <text x="48" y="266" fill="#ffffff" font-family="Sora, sans-serif" font-size="12" font-weight="700">Calibrated Torque</text>
-
-            <rect x="380" y="112" width="132" height="168" rx="10" fill="#0d192f" stroke="#38bdf8" stroke-opacity="0.35"/>
-            <text x="394" y="135" fill="#38bdf8" font-family="Inter, sans-serif" font-size="10" font-weight="700">CHARGING &amp; START</text>
-            <polyline points="394,175 410,175 418,154 428,192 438,164 448,175 496,175" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <line x1="394" y1="205" x2="496" y2="205" stroke="#1e355c" stroke-width="1"/>
-            <text x="394" y="226" fill="#94a3b8" font-family="Inter, sans-serif" font-size="10">Mon-Sat Hours</text>
-            <text x="394" y="244" fill="#ffffff" font-family="Sora, sans-serif" font-size="11.5" font-weight="700">8:00 AM - 6:00 PM</text>
-            <text x="394" y="266" fill="#38bdf8" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">Upfront Estimate First</text>
-
-            <rect x="28" y="316" width="484" height="44" rx="8" fill="#0b1528" stroke="#1e355c"/>
-            <text x="46" y="343" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="11.5" font-weight="600">Auburn  |  Ravensdale  |  Maple Valley  |  Issaquah</text>
-            <text x="494" y="343" text-anchor="end" fill="#38bdf8" font-family="Sora, sans-serif" font-size="12" font-weight="700">(360) 771-0645</text>
-          </svg>
+  <main id="main">
+    <section class="hero" id="top" aria-label="Mobile auto repair introduction">
+      <div class="hero-media">
+        <img src="./dr-d-mobile-mechanic-hero.jpg" width="1280" height="720" fetchpriority="high" decoding="async" alt="Dr D Mobile Mechanic LLC service van and diagnostic setup in an Auburn Washington driveway">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <div class="hero-copy">
+          <h1>Mobile auto repair at your Auburn driveway.</h1>
+          <p>Licensed, bonded, and insured mobile auto repair serving Auburn, Ravensdale, Maple Valley, and Issaquah.</p>
+          <a href="#book" class="btn-primary">Request driveway visit</a>
         </div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Verified credentials and rating">
-      <div class="container trust-grid">
-        <div class="trust-stat spotlight-card dark-card reveal" style="--reveal-delay: 0ms;">
-          <div class="trust-stat-value">
-            <span class="counter" data-target="5.0" data-decimals="1">5.0</span>
-            <span class="star-row" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          </div>
-          <div class="trust-stat-label">Verified Star Rating</div>
-        </div>
-        <div class="trust-stat spotlight-card dark-card reveal" style="--reveal-delay: 80ms;">
-          <div class="trust-stat-value">
-            <span class="counter" data-target="15" data-decimals="0">15</span>
-            <span style="font-size: 0.95rem; color: var(--sky-400); font-weight: 600;">Reviews</span>
-          </div>
-          <div class="trust-stat-label">Verified Customer Reviews</div>
-        </div>
-        <div class="trust-stat spotlight-card dark-card reveal" style="--reveal-delay: 160ms;">
-          <div class="trust-stat-value" style="font-size: 1.25rem; min-height: 37px;">Licensed &amp; Bonded</div>
-          <div class="trust-stat-label">WA LLC &amp; Insured Mobile Service</div>
-        </div>
-        <div class="trust-stat spotlight-card dark-card reveal" style="--reveal-delay: 240ms;">
-          <div class="trust-stat-value" style="font-size: 1.15rem; min-height: 37px;">Mon-Sat: 8 AM - 6 PM</div>
-          <div class="trust-stat-label">Direct Driveway Scheduling</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light" id="diagnostic-selector">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Interactive Pre-Check</span>
-          <h2>Mobile Repair Diagnostic Selector</h2>
-          <p>Select your symptom and Washington service area to get a checklist of details needed and a pre-filled driveway estimate form.</p>
+    <section class="services-section" id="services">
+      <div class="wrap ledger-grid">
+        <div class="ledger-intro" data-reveal>
+          <h2>Core repairs handled on-site</h2>
+          <p>Every appointment brings shop diagnostic tools, electrical test equipment, and mechanical service directly to your driveway or workplace.</p>
+          <p>Dr D Mobile Mechanic LLC is a Licensed &amp; Bonded WA LLC holding a 5.0 rating across 15 Google reviews.</p>
+          <div class="ledger-meta tabular">Mon-Sat: 8:00 AM - 6:00 PM &middot; Auburn, Ravensdale, Maple Valley &amp; Issaquah, WA</div>
         </div>
 
-        <div class="white-card spotlight-card selector-shell reveal" style="--reveal-delay: 80ms;">
-          <div>
-            <span class="selector-group-label">1. Select Service Category</span>
-            <div class="chip-grid" id="categoryChips" role="group" aria-label="Service category">
-              <button type="button" class="chip-btn" data-category="No-Start / Battery / Alternator" aria-pressed="true"><span>No-Start / Battery / Alternator</span><span class="chip-indicator" aria-hidden="true"></span></button>
-              <button type="button" class="chip-btn" data-category="Check Engine / Electrical" aria-pressed="false"><span>Check Engine / Electrical</span><span class="chip-indicator" aria-hidden="true"></span></button>
-              <button type="button" class="chip-btn" data-category="Brakes & Suspension" aria-pressed="false"><span>Brakes &amp; Suspension</span><span class="chip-indicator" aria-hidden="true"></span></button>
-              <button type="button" class="chip-btn" data-category="Tune-Up / Maintenance" aria-pressed="false"><span>Tune-Up / Maintenance</span><span class="chip-indicator" aria-hidden="true"></span></button>
-            </div>
-
-            <span class="selector-group-label">2. Choose Your WA Location</span>
-            <div class="location-grid" id="locationChips" role="group" aria-label="WA service location">
-              <button type="button" class="chip-btn" data-location="Auburn" aria-pressed="true"><span>Auburn</span><span class="chip-indicator" aria-hidden="true"></span></button>
-              <button type="button" class="chip-btn" data-location="Ravensdale" aria-pressed="false"><span>Ravensdale</span><span class="chip-indicator" aria-hidden="true"></span></button>
-              <button type="button" class="chip-btn" data-location="Maple Valley" aria-pressed="false"><span>Maple Valley</span><span class="chip-indicator" aria-hidden="true"></span></button>
-              <button type="button" class="chip-btn" data-location="Issaquah / Nearby" aria-pressed="false"><span>Issaquah / Nearby</span><span class="chip-indicator" aria-hidden="true"></span></button>
-            </div>
-          </div>
-
-          <div class="selector-output" aria-live="polite">
-            <div>
-              <div class="output-header">
-                <span class="output-badge" id="outputLocationBadge">Location: Auburn, WA</span>
-                <span style="font-size: 0.82rem; color: var(--slate-400);">Upfront estimate before work</span>
-              </div>
-              <div style="padding-top: 14px;">
-                <h3 class="output-title" id="outputTitle">No-Start / Battery / Alternator</h3>
-                <p class="output-note" id="outputNote"></p>
-                <div class="checklist-title">Checklist of Details Needed</div>
-                <ul class="detail-checklist" id="outputChecklist"></ul>
-              </div>
-            </div>
-
-            <form class="mini-estimate-form" id="selectorEstimateForm">
-              <div style="font-size: 0.85rem; font-weight: 700; color: var(--sky-400);">Pre-Filled Driveway Estimate</div>
-              <input type="text" class="dark-input" id="selSummaryField" readonly aria-label="Selected service and location">
-              <div class="mini-form-row">
-                <input type="text" class="dark-input" id="selVehicle" placeholder="Year / Make / Model (e.g. 2018 Subaru Outback)" required>
-                <input type="tel" class="dark-input" id="selPhone" placeholder="Your callback number" required>
-              </div>
-              <button type="submit" class="btn btn-primary" style="width: 100%;">Load Into Full Quote &amp; Send</button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light" id="services" style="padding-top: 12px;">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Mobile Mechanical Services</span>
-          <h2>Full-Capability Driveway Auto Repair</h2>
-          <p>Professional diagnostics, brakes, routine maintenance, and major component replacement brought directly to your home or workplace.</p>
-        </div>
-
-        <div class="services-grid">
-          <article class="white-card spotlight-card service-card reveal" style="--reveal-delay: 0ms;">
-            <div>
-              <div class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 12h2l1.5-2.5L12 14.5l1.5-2.5H18"/></svg></div>
+        <ul class="ledger-list" data-reveal>
+          <li class="ledger-item">
+            <div class="ledger-item-body">
               <h3>On-Site Auto Diagnostics</h3>
               <p>Pinpoint check-engine codes, electrical faults, and drivability issues without leaving home.</p>
             </div>
-            <button type="button" class="service-action" data-select-category="Check Engine / Electrical"><span>Request Diagnostic Estimate</span><span aria-hidden="true">-&gt;</span></button>
-          </article>
-
-          <article class="white-card spotlight-card service-card reveal" style="--reveal-delay: 70ms;">
-            <div>
-              <div class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+            <button type="button" class="ledger-action" data-select-service="Check Engine Diagnostics">Include in request</button>
+          </li>
+          <li class="ledger-item">
+            <div class="ledger-item-body">
               <h3>Brake Service &amp; Suspension</h3>
               <p>Complete brake pad, rotor, and caliper replacements plus routine steering and suspension repairs.</p>
             </div>
-            <button type="button" class="service-action" data-select-category="Brakes & Suspension"><span>Estimate Brake or Suspension Work</span><span aria-hidden="true">-&gt;</span></button>
-          </article>
-
-          <article class="white-card spotlight-card service-card reveal" style="--reveal-delay: 140ms;">
-            <div>
-              <div class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div>
+            <button type="button" class="ledger-action" data-select-service="Brakes &amp; Suspension">Include in request</button>
+          </li>
+          <li class="ledger-item">
+            <div class="ledger-item-body">
               <h3>Tune-Ups &amp; Routine Maintenance</h3>
               <p>Spark plugs, fluid services, belts, hoses, and filter replacements done cleanly on your schedule.</p>
             </div>
-            <button type="button" class="service-action" data-select-category="Tune-Up / Maintenance"><span>Schedule Maintenance</span><span aria-hidden="true">-&gt;</span></button>
-          </article>
-
-          <article class="white-card spotlight-card service-card reveal" style="--reveal-delay: 210ms;">
-            <div>
-              <div class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+            <button type="button" class="ledger-action" data-select-service="Tune-Up &amp; Maintenance">Include in request</button>
+          </li>
+          <li class="ledger-item">
+            <div class="ledger-item-body">
               <h3>Major Component Repairs</h3>
               <p>Experienced mobile mechanical work for starters, alternators, water pumps, and cooling systems.</p>
             </div>
-            <button type="button" class="service-action" data-select-category="No-Start / Battery / Alternator"><span>Request Component Quote</span><span aria-hidden="true">-&gt;</span></button>
-          </article>
-        </div>
+            <button type="button" class="ledger-action" data-select-service="No-Start &amp; Alternator">Include in request</button>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="section section-dark" id="process">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Simple Workflow</span>
-          <h2>3-Step Driveway Repair Process</h2>
-          <p>Clear communication from first call to final torque check, with zero surprise shop add-ons.</p>
-        </div>
-        <div class="process-grid">
-          <div class="process-step spotlight-card dark-card reveal" style="--reveal-delay: 0ms;">
-            <div class="step-number">01</div>
-            <h3>Share Vehicle &amp; Symptoms</h3>
-            <p>Call (360) 771-0645 or submit your vehicle year, make, model, and WA location using the quote form.</p>
-          </div>
-          <div class="process-step spotlight-card dark-card reveal" style="--reveal-delay: 100ms;">
-            <div class="step-number">02</div>
-            <h3>Review Upfront Estimate</h3>
-            <p>Get a clear estimate and appointment window before any wrench turns. You approve the scope first.</p>
-          </div>
-          <div class="process-step spotlight-card dark-card reveal" style="--reveal-delay: 200ms;">
-            <div class="step-number">03</div>
-            <h3>On-Site Driveway Repair</h3>
-            <p>Dr D Mobile Mechanic LLC arrives equipped to diagnose, repair, and verify your vehicle right where it is parked.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-light" id="faq">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Common Questions</span>
-          <h2>Washington Mobile Repair FAQ</h2>
-          <p>Straight answers about scheduling, driveway setup, upfront estimates, and service coverage.</p>
-        </div>
-        <div class="faq-list" id="faqAccordion">
-          <div class="faq-item open reveal" style="--reveal-delay: 0ms;">
-            <button type="button" class="faq-trigger" aria-expanded="true"><span>Which Washington cities do you travel to?</span><svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-            <div class="faq-panel"><div class="faq-panel-inner"><p>Dr D Mobile Mechanic LLC serves Auburn, Ravensdale, Maple Valley, and Issaquah, plus nearby South King County areas. Share your street or cross-streets when requesting an estimate to confirm arrival timing.</p></div></div>
-          </div>
-          <div class="faq-item reveal" style="--reveal-delay: 60ms;">
-            <button type="button" class="faq-trigger" aria-expanded="false"><span>What kind of parking space is needed for mobile repair?</span><svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-            <div class="faq-panel"><div class="faq-panel-inner"><p>A relatively level driveway, residential parking pad, or safe private lot with room to open doors and lift the vehicle is ideal. If your vehicle is in an apartment lot or workplace parking area, let us know ahead of time so we can plan safely.</p></div></div>
-          </div>
-          <div class="faq-item reveal" style="--reveal-delay: 120ms;">
-            <button type="button" class="faq-trigger" aria-expanded="false"><span>Do I receive an estimate before repair work begins?</span><svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-            <div class="faq-panel"><div class="faq-panel-inner"><p>Yes. Upfront estimates before work are standard practice. If diagnostics uncover an additional issue, you get a clear breakdown and approval check before any extra work is performed.</p></div></div>
-          </div>
-          <div class="faq-item reveal" style="--reveal-delay: 180ms;">
-            <button type="button" class="faq-trigger" aria-expanded="false"><span>Are you licensed and insured, and what are your hours?</span><svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
-            <div class="faq-panel"><div class="faq-panel-inner"><p>Yes. Dr D Mobile Mechanic LLC is a licensed, bonded, and insured Washington mobile auto repair business. Regular service hours are Monday through Saturday, 8:00 AM to 6:00 PM.</p></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-navy" id="quote">
-      <div class="container contact-grid">
-        <div class="reveal">
-          <div class="section-head" style="margin-bottom: 24px;">
-            <span class="section-kicker">Book Your Driveway Visit</span>
-            <h2>Contact &amp; Upfront Quote</h2>
-            <p>Call directly for same-week availability or send your vehicle details below.</p>
-          </div>
-          <div class="contact-info-card">
-            <div class="info-row">
-              <div class="info-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-              <div><div class="info-label">Phone</div><a href="tel:+13607710645" class="info-value" style="color: var(--sky-400);">(360) 771-0645</a></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
-              <div><div class="info-label">Email</div><a href="mailto:drdmobilemechanic@gmail.com" class="info-value">drdmobilemechanic@gmail.com</a></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-              <div><div class="info-label">Service Hours</div><div class="info-value">Mon-Sat: 8:00 AM - 6:00 PM</div></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-              <div><div class="info-label">Service Area</div><div class="info-value">Auburn, Ravensdale, Maple Valley &amp; Issaquah, WA</div></div>
-            </div>
-          </div>
+    <section class="estimator-section" id="estimator">
+      <div class="wrap">
+        <div class="estimator-head" data-reveal>
+          <h2>Plan your driveway visit</h2>
+          <p>Select the issue and your Washington city to see what tools arrive on the van and preload your request details below.</p>
         </div>
 
-        <form class="white-card spotlight-card quote-form-card reveal" id="smartQuoteForm" style="--reveal-delay: 100ms;">
-          <h3>Request Your Free Driveway Estimate</h3>
-          <p class="quote-form-sub">Prepares an instant email to drdmobilemechanic@gmail.com with your diagnostic details.</p>
-          <div class="form-grid two-col" style="margin-bottom: 14px;">
-            <div class="field"><label for="qName">Your Name</label><input class="light-input" type="text" id="qName" name="name" placeholder="First and last name" required></div>
-            <div class="field"><label for="qPhone">Phone Number</label><input class="light-input" type="tel" id="qPhone" name="phone" placeholder="(360) 555-0199" required></div>
-          </div>
-          <div class="form-grid two-col" style="margin-bottom: 14px;">
-            <div class="field">
-              <label for="qLocation">WA Location</label>
-              <select class="light-input" id="qLocation" name="location">
+        <div class="estimator-shell" data-reveal>
+          <div>
+            <div class="control-block">
+              <span class="control-label" id="service-group-label">Service category</span>
+              <div class="segmented-radios" role="radiogroup" aria-labelledby="service-group-label">
+                <div class="segmented-option">
+                  <input type="radio" id="est-nostart" name="estimator_service" value="No-Start &amp; Alternator" checked>
+                  <label for="est-nostart">No-Start &amp; Alternator</label>
+                </div>
+                <div class="segmented-option">
+                  <input type="radio" id="est-diag" name="estimator_service" value="Check Engine Diagnostics">
+                  <label for="est-diag">Check Engine Diagnostics</label>
+                </div>
+                <div class="segmented-option">
+                  <input type="radio" id="est-brakes" name="estimator_service" value="Brakes &amp; Suspension">
+                  <label for="est-brakes">Brakes &amp; Suspension</label>
+                </div>
+                <div class="segmented-option">
+                  <input type="radio" id="est-tuneup" name="estimator_service" value="Tune-Up &amp; Maintenance">
+                  <label for="est-tuneup">Tune-Up &amp; Maintenance</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <label class="control-label" for="estimator-city">Service city in Washington</label>
+              <select class="field-select" id="estimator-city">
                 <option value="Auburn">Auburn, WA</option>
                 <option value="Ravensdale">Ravensdale, WA</option>
                 <option value="Maple Valley">Maple Valley, WA</option>
-                <option value="Issaquah / Nearby">Issaquah / Nearby WA</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="qService">Service Needed</label>
-              <select class="light-input" id="qService" name="service">
-                <option value="No-Start / Battery / Alternator">No-Start / Battery / Alternator</option>
-                <option value="Check Engine / Electrical">Check Engine / Electrical</option>
-                <option value="Brakes & Suspension">Brakes &amp; Suspension</option>
-                <option value="Tune-Up / Maintenance">Tune-Up / Maintenance</option>
+                <option value="Issaquah">Issaquah, WA</option>
               </select>
             </div>
           </div>
-          <div class="form-grid" style="margin-bottom: 14px;">
-            <div class="field"><label for="qVehicle">Vehicle Year, Make &amp; Model</label><input class="light-input" type="text" id="qVehicle" name="vehicle" placeholder="Example: 2017 Ford F-150 3.5L" required></div>
-            <div class="field"><label for="qNotes">Symptoms, Warning Lights, or Parking Notes</label><textarea class="light-input" id="qNotes" name="notes" rows="3" placeholder="Describe what the vehicle is doing, any OBD-II codes if scanned, and preferred day/time."></textarea></div>
+
+          <div class="estimator-readout" aria-live="polite">
+            <div class="readout-row">
+              <span class="readout-key">Selected visit scope</span>
+              <span class="readout-val" id="readout-scope">No-Start &amp; Alternator in Auburn, WA</span>
+            </div>
+            <div class="readout-row">
+              <span class="readout-key">On-site check plan</span>
+              <span class="readout-val" id="readout-plan">Load-test the battery, verify starter draw and alternator output, and check major component wiring right where the car sits.</span>
+            </div>
+            <div class="readout-row">
+              <span class="readout-key">Driveway &amp; dispatch notes</span>
+              <span class="readout-val tabular" id="readout-notes">Direct dispatch across Auburn driveways and residential parking. Mon-Sat: 8:00 AM - 6:00 PM.</span>
+            </div>
+            <div class="readout-cta">
+              <button type="button" class="btn-primary" id="apply-estimator-btn">Use this setup in request</button>
+            </div>
           </div>
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary">Send Estimate Request</button>
-            <button type="button" class="btn btn-outline-dark" id="copyQuoteBtn">Copy Summary</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" id="faq">
+      <div class="wrap">
+        <div data-reveal>
+          <h2>How a mobile repair works</h2>
+          <div class="process-grid">
+            <div class="process-step">
+              <h3>Share vehicle and symptoms</h3>
+              <p class="tabular">Call (360) 771-0645 or send your vehicle year, make, model, and issue through the form below.</p>
+            </div>
+            <div class="process-step">
+              <h3>Service van comes to you</h3>
+              <p>A licensed, bonded technician arrives in Auburn, Ravensdale, Maple Valley, or Issaquah with no tow required.</p>
+            </div>
+            <div class="process-step">
+              <h3>On-site fix and verification</h3>
+              <p>Diagnostics or component replacements are completed cleanly at your location and verified before wrap-up.</p>
+            </div>
           </div>
-          <div class="form-feedback" id="quoteFeedback" role="status"></div>
+        </div>
+
+        <div class="faq-block" data-reveal>
+          <div>
+            <h2>Common questions before booking</h2>
+            <p>Straight answers on coverage area, driveway access, and scheduling Mon-Sat from 8:00 AM to 6:00 PM.</p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>What areas does Dr D Mobile Mechanic LLC serve?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel is-open" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+                <div class="faq-panel-inner">
+                  <p>Dr D Mobile Mechanic LLC provides mobile auto repair across Auburn, Ravensdale, Maple Valley, and Issaquah, Washington.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>Do I need to tow my vehicle to a shop for diagnostics?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+                <div class="faq-panel-inner">
+                  <p>No. On-site auto diagnostics bring code scanning, electrical testing, and drivability inspection directly to your driveway or parking spot so you can avoid a tow.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>What types of repairs can be completed in my driveway?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+                <div class="faq-panel-inner">
+                  <p>We handle check-engine and electrical diagnostics, brake pads, rotors, calipers, steering and suspension repairs, tune-ups, fluid services, belts, hoses, filters, starters, alternators, water pumps, and cooling systems.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>What are your hours and how do I schedule a visit?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+                <div class="faq-panel-inner">
+                  <p>Service hours are Monday through Saturday from 8:00 AM to 6:00 PM. Call (360) 771-0645 or send your vehicle details through the driveway request form on this page.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="book">
+      <div class="wrap contact-grid">
+        <div data-reveal>
+          <h2>Book a mobile repair visit</h2>
+          <p>Reach out directly by phone or email, or prepare your vehicle request here to open in your mail app.</p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="contact-term">Phone</span>
+              <a class="contact-value tabular" href="tel:+13607710645">(360) 771-0645</a>
+            </li>
+            <li>
+              <span class="contact-term">Email</span>
+              <div class="contact-row-inline">
+                <a class="contact-value" href="mailto:drdmobilemechanic@gmail.com">drdmobilemechanic@gmail.com</a>
+                <button type="button" class="inline-utility-btn" id="copy-email-btn">Copy email</button>
+              </div>
+            </li>
+            <li>
+              <span class="contact-term">Hours</span>
+              <span class="contact-value tabular">Mon-Sat: 8:00 AM - 6:00 PM</span>
+            </li>
+            <li>
+              <span class="contact-term">Service area</span>
+              <span class="contact-value">Auburn, Ravensdale, Maple Valley &amp; Issaquah, WA</span>
+            </li>
+            <li>
+              <span class="contact-term">Standing &amp; reviews</span>
+              <span class="contact-value tabular">Licensed &amp; Bonded WA LLC &middot; 5.0 stars (15 Google reviews)</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="quote-form" id="quote-form" novalidate data-reveal>
+          <div class="hp-trap" aria-hidden="true">
+            <label for="website_url_trap">Leave this field empty</label>
+            <input type="text" id="website_url_trap" name="website_url_trap" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-row-two">
+            <div class="form-field">
+              <label for="quote-name">Your name</label>
+              <input class="field-input" type="text" id="quote-name" name="name" required minlength="2" maxlength="80" autocomplete="name" placeholder="Alex Morgan">
+            </div>
+            <div class="form-field">
+              <label for="quote-contact">Phone or email</label>
+              <input class="field-input" type="text" id="quote-contact" name="contact" required minlength="5" maxlength="80" placeholder="(360) 555-0148">
+            </div>
+          </div>
+
+          <div class="form-row-two">
+            <div class="form-field">
+              <label for="quote-city">City</label>
+              <select class="field-select" id="quote-city" name="city">
+                <option value="Auburn">Auburn, WA</option>
+                <option value="Ravensdale">Ravensdale, WA</option>
+                <option value="Maple Valley">Maple Valley, WA</option>
+                <option value="Issaquah">Issaquah, WA</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="quote-service">Service needed</label>
+              <select class="field-select" id="quote-service" name="service">
+                <option value="No-Start &amp; Alternator">No-Start &amp; Alternator</option>
+                <option value="Check Engine Diagnostics">Check Engine Diagnostics</option>
+                <option value="Brakes &amp; Suspension">Brakes &amp; Suspension</option>
+                <option value="Tune-Up &amp; Maintenance">Tune-Up &amp; Maintenance</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="quote-details">Vehicle year, make, model, and symptoms</label>
+            <textarea class="field-textarea" id="quote-details" name="details" rows="4" required minlength="8" maxlength="600" placeholder="Example: 2016 Honda Pilot, clicks when turning the key in Auburn driveway."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Open email request</button>
+
+          <div class="form-status" id="form-status" hidden aria-live="polite">
+            <div id="form-status-text"></div>
+            <div class="form-fallback" id="form-fallback" hidden>
+              <button type="button" class="inline-utility-btn" id="copy-request-btn">Copy request text</button>
+              <a class="inline-utility-btn" href="tel:+13607710645" style="text-decoration:none;">Call (360) 771-0645</a>
+            </div>
+          </div>
         </form>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
+    <div class="wrap">
+      <div class="footer-inner">
         <div>
-          <strong style="color: var(--white); font-family: 'Sora', sans-serif;">Dr D Mobile Mechanic LLC</strong>
-          <div style="font-size: 0.88rem; margin-top: 4px;">Auburn &amp; Ravensdale, WA | Mon-Sat: 8:00 AM - 6:00 PM</div>
+          <div class="footer-brand">Dr D Mobile Mechanic LLC</div>
+          <div class="footer-meta tabular">Licensed &amp; Bonded WA LLC &middot; Mon-Sat: 8:00 AM - 6:00 PM &middot; Auburn, Ravensdale, Maple Valley &amp; Issaquah, WA</div>
         </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.9rem;">
-          <a href="tel:+13607710645" style="color: var(--sky-400); font-weight: 600;">(360) 771-0645</a>
+        <div class="footer-links tabular">
+          <a href="tel:+13607710645">(360) 771-0645</a>
           <a href="mailto:drdmobilemechanic@gmail.com">drdmobilemechanic@gmail.com</a>
+          <a href="#services">Services</a>
+          <a href="#estimator">Estimator</a>
+          <a href="#book">Book</a>
         </div>
       </div>
-      <div class="footer-preview-banner">Custom starting preview designed for Dr D Mobile Mechanic LLC. Ready to customize with your real job photos, logo, and domain.</div>
+      <p class="footer-note">Custom starting preview crafted for Dr D Mobile Mechanic LLC. Ready to customize with your real job photos, logo, and domain.</p>
     </div>
   </footer>
 
-  <div class="mobile-bottom-bar" aria-label="Quick contact actions">
-    <a href="tel:+13607710645" class="btn btn-secondary btn-sm">Call (360) 771-0645</a>
-    <a href="#quote" class="btn btn-primary btn-sm">Free Quote</a>
+  <div class="mobile-bar" role="region" aria-label="Quick contact actions">
+    <a href="tel:+13607710645" class="mobile-bar-call tabular">Call (360) 771-0645</a>
+    <a href="#book" class="mobile-bar-book">Book Visit</a>
   </div>
 
   <script>
     (function () {
       'use strict';
+
       var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var progressBar = document.getElementById('scrollProgressBar');
-      var siteHeader = document.getElementById('siteHeader');
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('js-reveal');
+      }
+
+      var header = document.getElementById('site-header');
+      var progress = document.getElementById('scroll-progress');
       var ticking = false;
 
       function updateScrollUI() {
-        var scrollTop = window.pageYOffset || document.documentElement.scrollTop || 0;
+        var scrollY = window.scrollY || window.pageYOffset || 0;
         var docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        var pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
-        if (progressBar) progressBar.style.width = pct.toFixed(2) + '%';
-        if (siteHeader) siteHeader.classList.toggle('scrolled', scrollTop > 32);
+        var ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollY / docHeight)) : 0;
+        if (progress) {
+          progress.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        }
+        if (header) {
+          if (scrollY > 12) {
+            header.classList.add('is-scrolled');
+          } else {
+            header.classList.remove('is-scrolled');
+          }
+        }
         ticking = false;
       }
 
       window.addEventListener('scroll', function () {
-        if (!ticking) { window.requestAnimationFrame(updateScrollUI); ticking = true; }
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollUI);
+        }
       }, { passive: true });
       updateScrollUI();
 
-      var revealEls = document.querySelectorAll('.reveal');
-      var counterEls = document.querySelectorAll('.counter');
-      var countersStarted = false;
-
-      function animateCounter(el) {
-        var target = parseFloat(el.getAttribute('data-target')) || 0;
-        var decimals = parseInt(el.getAttribute('data-decimals'), 10) || 0;
-        if (prefersReduced) { el.textContent = target.toFixed(decimals); return; }
-        var duration = 900, start = performance.now();
-        function step(now) {
-          var t = Math.min(1, (now - start) / duration);
-          el.textContent = (target * (1 - Math.pow(1 - t, 3))).toFixed(decimals);
-          if (t < 1) window.requestAnimationFrame(step); else el.textContent = target.toFixed(decimals);
-        }
-        window.requestAnimationFrame(step);
-      }
-
-      if ('IntersectionObserver' in window && !prefersReduced) {
-        var revealObserver = new IntersectionObserver(function (entries) {
+      // Reveal observer
+      var revealTargets = document.querySelectorAll('[data-reveal]');
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
-              entry.target.classList.add('in-view');
-              if (entry.target.classList.contains('trust-stat') && !countersStarted) {
-                countersStarted = true;
-                counterEls.forEach(animateCounter);
-              }
-              revealObserver.unobserve(entry.target);
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.14, rootMargin: '0px 0px -24px 0px' });
-        revealEls.forEach(function (el) { revealObserver.observe(el); });
+        }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+        revealTargets.forEach(function (el) { io.observe(el); });
       } else {
-        revealEls.forEach(function (el) { el.classList.add('in-view'); });
-        counterEls.forEach(function (el) {
-          el.textContent = (parseFloat(el.getAttribute('data-target')) || 0).toFixed(parseInt(el.getAttribute('data-decimals'), 10) || 0);
-        });
+        revealTargets.forEach(function (el) { el.classList.add('is-visible'); });
       }
 
-      if (!prefersReduced) {
-        document.querySelectorAll('.spotlight-card').forEach(function (card) {
-          card.addEventListener('pointermove', function (e) {
-            var rect = card.getBoundingClientRect();
-            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-          });
-        });
-      }
-
-      var categoryData = {
-        'No-Start / Battery / Alternator': {
-          note: 'On-site testing for battery load, alternator output, starter draw, and terminal voltage without towing.',
-          checklist: [
-            'Vehicle year, make, model, and engine size if known',
-            'Does the engine crank slowly, click rapidly, or make no sound?',
-            'Any recent jump-starts, battery replacements, or dim dash lights?'
-          ]
-        },
-        'Check Engine / Electrical': {
-          note: 'Pinpoint check-engine codes, sensor faults, parasitic draws, and drivability issues right in your driveway.',
-          checklist: [
-            'Vehicle year, make, and model plus approximate mileage',
-            'Is the check-engine light steady or flashing, and any rough idle?',
-            'Any existing OBD-II code numbers if already scanned'
-          ]
-        },
-        'Brakes & Suspension': {
-          note: 'Complete brake pad, rotor, and caliper replacements plus routine steering and suspension repairs on-site.',
-          checklist: [
-            'Vehicle year, make, model, and front vs. rear wheel symptoms',
-            'Grinding, squealing, pedal pulsation, or pulling while braking',
-            'Flat driveway or safe off-street clearance for jacking'
-          ]
-        },
-        'Tune-Up / Maintenance': {
-          note: 'Spark plugs, fluid services, belts, hoses, and filter replacements completed cleanly on your schedule.',
-          checklist: [
-            'Vehicle year, make, model, and engine option',
-            'Specific items requested (plugs, fluids, belt, hose, or filters)',
-            'Preferred day and window (Mon-Sat, 8:00 AM - 6:00 PM)'
-          ]
-        }
+      // Estimator & Quote synchronization
+      var SERVICE_DATA = {
+        'No-Start & Alternator': 'Load-test the battery, verify starter draw and alternator output, and check major component wiring right where the car sits.',
+        'Check Engine Diagnostics': 'Run full OBD-II scan codes, inspect live sensor data, and isolate electrical or drivability faults without a shop tow.',
+        'Brakes & Suspension': 'Inspect brake pads, rotors, calipers, and routine steering or suspension parts with safe driveway jack-stand support.',
+        'Tune-Up & Maintenance': 'Replace spark plugs, belts, hoses, filters, and routine fluids cleanly on-site around your schedule.'
       };
 
-      var state = { category: 'No-Start / Battery / Alternator', location: 'Auburn' };
-      var categoryBtns = document.querySelectorAll('#categoryChips .chip-btn');
-      var locationBtns = document.querySelectorAll('#locationChips .chip-btn');
-      var outputTitle = document.getElementById('outputTitle');
-      var outputNote = document.getElementById('outputNote');
-      var outputChecklist = document.getElementById('outputChecklist');
-      var outputLocationBadge = document.getElementById('outputLocationBadge');
-      var selSummaryField = document.getElementById('selSummaryField');
-      var qService = document.getElementById('qService');
-      var qLocation = document.getElementById('qLocation');
-      var checkIcon = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+      var CITY_NOTES = {
+        'Auburn': 'Direct dispatch across Auburn driveways and residential parking. Mon-Sat: 8:00 AM - 6:00 PM.',
+        'Ravensdale': 'Mobile service van stocked for rural driveways and home garages in Ravensdale. Mon-Sat: 8:00 AM - 6:00 PM.',
+        'Maple Valley': 'Scheduled on-site service across Maple Valley neighborhoods with zero tow truck needed. Mon-Sat: 8:00 AM - 6:00 PM.',
+        'Issaquah': 'Full mobile diagnostic and repair coverage for home or workplace parking in Issaquah. Mon-Sat: 8:00 AM - 6:00 PM.'
+      };
 
-      function renderSelector() {
-        var info = categoryData[state.category];
-        if (!info) return;
-        categoryBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-category') === state.category ? 'true' : 'false'); });
-        locationBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-location') === state.location ? 'true' : 'false'); });
-        outputLocationBadge.textContent = 'Location: ' + state.location + ', WA';
-        outputTitle.textContent = state.category;
-        outputNote.textContent = info.note;
-        outputChecklist.innerHTML = info.checklist.map(function (item) { return '<li>' + checkIcon + '<span>' + item + '</span></li>'; }).join('');
-        selSummaryField.value = state.category + ' | ' + state.location + ', WA';
-        if (qService) qService.value = state.category;
-        if (qLocation) qLocation.value = state.location;
+      var estRadios = document.querySelectorAll('input[name="estimator_service"]');
+      var estCity = document.getElementById('estimator-city');
+      var readoutScope = document.getElementById('readout-scope');
+      var readoutPlan = document.getElementById('readout-plan');
+      var readoutNotes = document.getElementById('readout-notes');
+      var quoteService = document.getElementById('quote-service');
+      var quoteCity = document.getElementById('quote-city');
+      var applyEstimatorBtn = document.getElementById('apply-estimator-btn');
+
+      function getSelectedService() {
+        var selected = 'No-Start & Alternator';
+        estRadios.forEach(function (radio) {
+          if (radio.checked) {
+            selected = radio.value;
+          }
+        });
+        return selected;
       }
 
-      categoryBtns.forEach(function (b) { b.addEventListener('click', function () { state.category = b.getAttribute('data-category'); renderSelector(); }); });
-      locationBtns.forEach(function (b) { b.addEventListener('click', function () { state.location = b.getAttribute('data-location'); renderSelector(); }); });
-      document.querySelectorAll('[data-select-category]').forEach(function (b) {
-        b.addEventListener('click', function () {
-          state.category = b.getAttribute('data-select-category');
-          renderSelector();
-          var el = document.getElementById('diagnostic-selector');
-          if (el) el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+      function syncEstimatorToUI(syncForm) {
+        var service = getSelectedService();
+        var city = estCity ? estCity.value : 'Auburn';
+        if (readoutScope) {
+          readoutScope.textContent = service + ' in ' + city + ', WA';
+        }
+        if (readoutPlan) {
+          readoutPlan.textContent = SERVICE_DATA[service] || SERVICE_DATA['No-Start & Alternator'];
+        }
+        if (readoutNotes) {
+          readoutNotes.textContent = CITY_NOTES[city] || CITY_NOTES['Auburn'];
+        }
+        if (syncForm) {
+          if (quoteService) quoteService.value = service;
+          if (quoteCity) quoteCity.value = city;
+        }
+      }
+
+      estRadios.forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          syncEstimatorToUI(true);
         });
       });
-      renderSelector();
 
-      var selectorEstimateForm = document.getElementById('selectorEstimateForm');
-      var selVehicle = document.getElementById('selVehicle');
-      var selPhone = document.getElementById('selPhone');
-      var qVehicle = document.getElementById('qVehicle');
-      var qPhone = document.getElementById('qPhone');
-      var qName = document.getElementById('qName');
-      var qNotes = document.getElementById('qNotes');
-
-      if (selectorEstimateForm) {
-        selectorEstimateForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          if (qVehicle && selVehicle.value.trim()) qVehicle.value = selVehicle.value.trim();
-          if (qPhone && selPhone.value.trim()) qPhone.value = selPhone.value.trim();
-          if (qNotes && !qNotes.value.trim()) qNotes.value = 'Selected via Diagnostic Selector: ' + state.category + ' in ' + state.location + ', WA.';
-          var quoteEl = document.getElementById('quote');
-          if (quoteEl) quoteEl.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
-          if (qName) window.setTimeout(function () { qName.focus(); }, 300);
+      if (estCity) {
+        estCity.addEventListener('change', function () {
+          syncEstimatorToUI(true);
         });
       }
 
-      var faqItems = document.querySelectorAll('#faqAccordion .faq-item');
-      faqItems.forEach(function (item) {
-        var trigger = item.querySelector('.faq-trigger');
-        if (!trigger) return;
-        trigger.addEventListener('click', function () {
-          var isOpen = item.classList.contains('open');
-          faqItems.forEach(function (other) {
-            other.classList.remove('open');
-            var btn = other.querySelector('.faq-trigger');
-            if (btn) btn.setAttribute('aria-expanded', 'false');
+      if (quoteService) {
+        quoteService.addEventListener('change', function () {
+          estRadios.forEach(function (radio) {
+            radio.checked = (radio.value === quoteService.value);
           });
-          if (!isOpen) { item.classList.add('open'); trigger.setAttribute('aria-expanded', 'true'); }
+          syncEstimatorToUI(false);
+        });
+      }
+
+      if (quoteCity) {
+        quoteCity.addEventListener('change', function () {
+          if (estCity) {
+            estCity.value = quoteCity.value;
+          }
+          syncEstimatorToUI(false);
+        });
+      }
+
+      // Service Ledger "Include in request" buttons
+      var servicePickButtons = document.querySelectorAll('[data-select-service]');
+      servicePickButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetService = btn.getAttribute('data-select-service');
+          estRadios.forEach(function (radio) {
+            radio.checked = (radio.value === targetService);
+          });
+          syncEstimatorToUI(true);
+          var bookSection = document.getElementById('book');
+          if (bookSection) {
+            bookSection.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+          }
+          var nameInput = document.getElementById('quote-name');
+          if (nameInput) {
+            window.setTimeout(function () { nameInput.focus({ preventScroll: true }); }, 220);
+          }
         });
       });
 
-      var smartQuoteForm = document.getElementById('smartQuoteForm');
-      var quoteFeedback = document.getElementById('quoteFeedback');
-      var copyQuoteBtn = document.getElementById('copyQuoteBtn');
-
-      function buildQuoteSummary() {
-        return {
-          subject: 'Mobile Repair Estimate: ' + (qService ? qService.value : state.category) + ' (' + (qLocation ? qLocation.value : state.location) + ', WA)',
-          body: [
-            'Business: Dr D Mobile Mechanic LLC',
-            'Customer Name: ' + ((qName && qName.value.trim()) || 'Not provided'),
-            'Phone: ' + ((qPhone && qPhone.value.trim()) || 'Not provided'),
-            'Location: ' + (qLocation ? qLocation.value : state.location) + ', WA',
-            'Service Category: ' + (qService ? qService.value : state.category),
-            'Vehicle: ' + ((qVehicle && qVehicle.value.trim()) || 'Not provided'),
-            'Details / Notes: ' + ((qNotes && qNotes.value.trim()) || 'Please contact me with availability and estimate details.')
-          ].join('\n')
-        };
-      }
-
-      if (smartQuoteForm) {
-        smartQuoteForm.addEventListener('submit', function (e) {
-          e.preventDefault();
-          var data = buildQuoteSummary();
-          quoteFeedback.textContent = 'Opening your email app addressed to drdmobilemechanic@gmail.com. You can also call (360) 771-0645 directly.';
-          quoteFeedback.classList.add('visible');
-          window.location.href = 'mailto:drdmobilemechanic@gmail.com?subject=' + encodeURIComponent(data.subject) + '&body=' + encodeURIComponent(data.body);
+      if (applyEstimatorBtn) {
+        applyEstimatorBtn.addEventListener('click', function () {
+          syncEstimatorToUI(true);
+          var bookSection = document.getElementById('book');
+          if (bookSection) {
+            bookSection.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+          }
+          var detailsInput = document.getElementById('quote-details');
+          if (detailsInput) {
+            window.setTimeout(function () { detailsInput.focus({ preventScroll: true }); }, 220);
+          }
         });
       }
 
-      if (copyQuoteBtn) {
-        copyQuoteBtn.addEventListener('click', function () {
-          var data = buildQuoteSummary();
-          var text = data.subject + '\n\n' + data.body;
+      syncEstimatorToUI(true);
+
+      // FAQ Accordion
+      var faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          var panelId = trigger.getAttribute('aria-controls');
+          var panel = panelId ? document.getElementById(panelId) : null;
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          if (panel) {
+            panel.classList.toggle('is-open', !isExpanded);
+          }
+        });
+      });
+
+      // Copy email button
+      var copyEmailBtn = document.getElementById('copy-email-btn');
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', function () {
+          var email = 'drdmobilemechanic@gmail.com';
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(function () {
-              quoteFeedback.textContent = 'Estimate summary copied. Paste it into an email to drdmobilemechanic@gmail.com or call (360) 771-0645.';
-              quoteFeedback.classList.add('visible');
+            navigator.clipboard.writeText(email).then(function () {
+              copyEmailBtn.textContent = 'Copied';
+              window.setTimeout(function () { copyEmailBtn.textContent = 'Copy email'; }, 2000);
             }).catch(function () {
-              quoteFeedback.textContent = 'Ready to send to drdmobilemechanic@gmail.com or call (360) 771-0645.';
-              quoteFeedback.classList.add('visible');
+              copyEmailBtn.textContent = email;
             });
           } else {
-            quoteFeedback.textContent = 'Ready to send to drdmobilemechanic@gmail.com or call (360) 771-0645.';
-            quoteFeedback.classList.add('visible');
+            copyEmailBtn.textContent = email;
+          }
+        });
+      }
+
+      // Quote form with honeypot check and safe mailto composition (textContent only)
+      var quoteForm = document.getElementById('quote-form');
+      var formStatus = document.getElementById('form-status');
+      var formStatusText = document.getElementById('form-status-text');
+      var formFallback = document.getElementById('form-fallback');
+      var copyRequestBtn = document.getElementById('copy-request-btn');
+      var lastComposedBody = '';
+
+      function showFormMessage(message, isError, showFallback) {
+        if (!formStatus || !formStatusText) return;
+        formStatus.hidden = false;
+        formStatus.classList.toggle('is-error', Boolean(isError));
+        formStatusText.textContent = message;
+        if (formFallback) {
+          formFallback.hidden = !showFallback;
+        }
+      }
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          var trap = document.getElementById('website_url_trap');
+          if (trap && trap.value.trim() !== '') {
+            showFormMessage('Unable to process request. Please call (360) 771-0645 directly.', true, false);
+            return;
+          }
+
+          var name = (document.getElementById('quote-name').value || '').trim();
+          var contact = (document.getElementById('quote-contact').value || '').trim();
+          var city = (document.getElementById('quote-city').value || 'Auburn').trim();
+          var service = (document.getElementById('quote-service').value || 'No-Start & Alternator').trim();
+          var details = (document.getElementById('quote-details').value || '').trim();
+
+          if (name.length < 2 || name.length > 80) {
+            showFormMessage('Please enter your name (2 to 80 characters).', true, false);
+            return;
+          }
+          if (contact.length < 5 || contact.length > 80) {
+            showFormMessage('Please enter a valid phone number or email address.', true, false);
+            return;
+          }
+          if (details.length < 8 || details.length > 600) {
+            showFormMessage('Please include your vehicle year, make, model, and symptoms (at least 8 characters).', true, false);
+            return;
+          }
+
+          var subject = 'Mobile Repair Request: ' + service + ' (' + city + ', WA)';
+          var bodyLines = [
+            'Name: ' + name,
+            'Reply Phone/Email: ' + contact,
+            'City: ' + city + ', WA',
+            'Service Needed: ' + service,
+            'Vehicle & Symptoms: ' + details
+          ];
+          lastComposedBody = bodyLines.join('\n');
+
+          var mailtoHref = 'mailto:drdmobilemechanic@gmail.com?subject=' +
+            encodeURIComponent(subject) +
+            '&body=' +
+            encodeURIComponent(lastComposedBody);
+
+          showFormMessage(
+            'Your email app is opening with your ' + service + ' request for ' + city + ', WA. If no email app opens, copy the summary below or call (360) 771-0645.',
+            false,
+            true
+          );
+
+          window.location.href = mailtoHref;
+        });
+      }
+
+      if (copyRequestBtn) {
+        copyRequestBtn.addEventListener('click', function () {
+          if (!lastComposedBody) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastComposedBody).then(function () {
+              copyRequestBtn.textContent = 'Request copied';
+              window.setTimeout(function () { copyRequestBtn.textContent = 'Copy request text'; }, 2200);
+            }).catch(function () {
+              copyRequestBtn.textContent = 'Clipboard unavailable';
+            });
+          } else {
+            copyRequestBtn.textContent = 'Clipboard unavailable';
           }
         });
       }
