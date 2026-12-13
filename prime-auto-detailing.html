@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prime Auto Detailing | Auto Detailing in Aberdeen &amp; Brown County, SD</title>
+  <meta name="description" content="Prime Auto Detailing provides auto detailing in Aberdeen &amp; Brown County, SD. Call (605) 290-9230 or request a fast free quote online.">
+  <meta name="robots" content="noindex, nofollow">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Prime Auto Detailing","description":"Auto Detailing serving Aberdeen & Brown County, SD. 5-star interior and exterior auto detailing for cars, trucks, SUVs, and vans in Aberdeen and Brown County.","telephone":"(605) 290-9230","email":"primemotivedetailing@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Aberdeen & Brown County","addressRegion":"SD"},"areaServed":"Aberdeen & Brown County, SD","openingHours":"Mon-Sat: 8:00 AM - 6:00 PM"}</script>
+  <style>
+    :root {
+      --accent: #0f766e;
+      --accent-dark: #005a52;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand small {
+      display: block;
+      font-weight: 600;
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .hero {
+      padding: 56px 0 44px;
+      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+    }
+    .trust-pill {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.9rem, 4.4vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      max-width: 780px;
+    }
+    .hero p.lead {
+      margin: 0 0 26px;
+      color: #cbd5e1;
+      font-size: 1.08rem;
+      max-width: 660px;
+    }
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .highlights {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 26px;
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+    .highlights .check {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      margin-right: 6px;
+      font-size: 0.8rem;
+    }
+    section {
+      padding: 52px 0;
+    }
+    .section-head {
+      margin-bottom: 28px;
+    }
+    .section-head h2 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      letter-spacing: -0.02em;
+    }
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 620px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .card-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .info-box, .form-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+    }
+    .info-row {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-label {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+    .info-val {
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      word-break: break-word;
+    }
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font: inherit;
+      font-size: 0.94rem;
+      margin-bottom: 14px;
+      background: #ffffff;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+    .form-status {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+    .preview-banner {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 16px 20px;
+      font-size: 0.88rem;
+      text-align: center;
+      border-top: 3px solid var(--accent);
+    }
+    .preview-banner strong { color: #ffffff; }
+    @media (max-width: 600px) {
+      .nav-actions .btn-outline { display: none; }
+      .hero { padding: 40px 0 34px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#">
+        Prime Auto Detailing
+        <small>Auto Detailing | Aberdeen &amp; Brown County, SD</small>
+      </a>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#quote">Free Quote</a>
+        <a class="btn btn-primary" href="tel:6052909230">Call (605) 290-9230</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="trust-pill">5.0 Star Rated</span>
+        <h1>Trusted Auto Detailing in Aberdeen &amp; Brown County, SD</h1>
+        <p class="lead">5-star interior and exterior auto detailing for cars, trucks, SUVs, and vans in Aberdeen and Brown County.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:6052909230">Call (605) 290-9230</a>
+          <a class="btn btn-outline" href="#quote">Request a Free Quote</a>
+        </div>
+        <ul class="highlights">
+          <li><span class="check" aria-hidden="true">+</span> 5.0 Star Rated on Yelp</li>
+<li><span class="check" aria-hidden="true">+</span> 703 S State St, Ste 2, Aberdeen</li>
+<li><span class="check" aria-hidden="true">+</span> Cars, Trucks, SUVs &amp; Vans</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services We Provide</h2>
+          <p>Direct local work from Prime Auto Detailing across Aberdeen &amp; Brown County, SD.</p>
+        </div>
+        <div class="grid">
+          
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3>Full Interior Restoration</h3>
+          <p>Deep vacuuming, steam sanitation, stain lifting, leather conditioning, and streak-free glass care.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3>Exterior Wash &amp; Paint Protection</h3>
+          <p>Careful hand wash, bug and tar removal, wheel brightening, and protective sealant finish.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3>SUV, Truck &amp; Van Packages</h3>
+          <p>Tailored multi-row and family vehicle detailing built to reset heavily used cabins.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-num">04</div>
+          <h3>Easy Direct Booking</h3>
+          <p>Simple scheduling by phone or online request with transparent package pricing.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" style="background:#ffffff; border-top:1px solid var(--border);">
+      <div class="container split">
+        <div class="info-box">
+          <div class="section-head" style="margin-bottom:16px;">
+            <h2>Contact &amp; Service Area</h2>
+            <p>Reach out directly by phone or email for availability and upfront estimates.</p>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Business</span>
+            <span class="info-val">Prime Auto Detailing</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Phone</span>
+            <a class="info-val" href="tel:6052909230">(605) 290-9230</a>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Email</span>
+            <a class="info-val" href="mailto:primemotivedetailing@gmail.com">primemotivedetailing@gmail.com</a>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Service Area</span>
+            <span class="info-val">Aberdeen &amp; Brown County, SD &amp; surrounding communities</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Hours</span>
+            <span class="info-val">Mon-Sat: 8:00 AM - 6:00 PM</span>
+          </div>
+        </div>
+
+        <div class="form-box">
+          <div class="section-head" style="margin-bottom:16px;">
+            <h2>Request an Estimate</h2>
+            <p>Tell us what you need and we will follow up promptly.</p>
+          </div>
+          <form id="quote-form">
+            <label for="q-name">Your Name</label>
+            <input id="q-name" name="name" type="text" required placeholder="Jane Smith">
+            <label for="q-phone">Phone Number</label>
+            <input id="q-phone" name="phone" type="tel" required placeholder="(555) 123-4567">
+            <label for="q-service">Service Needed</label>
+            <select id="q-service" name="service">
+              <option value="Full Interior Restoration">Full Interior Restoration</option>
+<option value="Exterior Wash &amp; Paint Protection">Exterior Wash &amp; Paint Protection</option>
+<option value="SUV, Truck &amp; Van Packages">SUV, Truck &amp; Van Packages</option>
+<option value="Easy Direct Booking">Easy Direct Booking</option>
+            </select>
+            <label for="q-notes">Project Details</label>
+            <textarea id="q-notes" name="notes" rows="3" placeholder="Address, preferred day, or brief details..."></textarea>
+            <button class="btn btn-primary" type="submit" style="width:100%;">Send Quote Request</button>
+            <p class="form-status" id="quote-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="preview-banner">
+    <strong>Custom preview prepared for Prime Auto Detailing.</strong> Ready to connect to your own domain with zero monthly platform fees.
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('quote-form');
+      var status = document.getElementById('quote-status');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('q-name').value.trim();
+        var phone = document.getElementById('q-phone').value.trim();
+        var service = document.getElementById('q-service').value;
+        var notes = document.getElementById('q-notes').value.trim();
+        var subject = encodeURIComponent('Quote Request from ' + name + ' (' + service + ')');
+        var body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nService: ' + service + '\nDetails: ' + notes);
+        window.location.href = 'mailto:primemotivedetailing@gmail.com?subject=' + subject + '&body=' + body;
+        status.textContent = 'Opening your email app to send this quote request directly to Prime Auto Detailing.';
+      });
+    })();
+  </script>
+</body>
+</html>
