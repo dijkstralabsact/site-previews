@@ -1,422 +1,832 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>King&#39;s Mobile Mechanic Service | Mobile Auto Repair in Houston &amp; DFW, TX</title>
-  <meta name="description" content="King&#39;s Mobile Mechanic Service provides mobile auto repair in Houston &amp; DFW, TX. Call (346) 331-0662 or request a fast free quote online.">
-  <meta name="robots" content="noindex, nofollow">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"King's Mobile Mechanic Service","description":"Mobile Auto Repair serving Houston & DFW, TX. On-site diagnostics, engine work, and honest mobile auto repair brought straight to your driveway in Houston and DFW.","telephone":"(346) 331-0662","email":"Isaacrsali@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Houston & DFW","addressRegion":"TX"},"areaServed":"Houston & DFW, TX","openingHours":"Mon-Sat: 8:00 AM - 6:00 PM"}</script>
-  <style>
-    :root {
-      --accent: #b91c1c;
-      --accent-dark: #9d0000;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
-    }
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      min-height: 68px;
-    }
-    .brand {
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      text-decoration: none;
-    }
-    .brand small {
-      display: block;
-      font-weight: 600;
-      font-size: 0.72rem;
-      color: var(--muted);
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      transform: translateY(-1px);
-    }
-    .btn-outline {
-      background: #ffffff;
-      color: var(--ink);
-      border-color: var(--border);
-    }
-    .btn-outline:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .hero {
-      padding: 56px 0 44px;
-      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-    }
-    .trust-pill {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .hero h1 {
-      margin: 0 0 14px;
-      font-size: clamp(1.9rem, 4.4vw, 3rem);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      max-width: 780px;
-    }
-    .hero p.lead {
-      margin: 0 0 26px;
-      color: #cbd5e1;
-      font-size: 1.08rem;
-      max-width: 660px;
-    }
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-    .highlights {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 26px;
-      color: #e2e8f0;
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-    .highlights .check {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 800;
-      margin-right: 6px;
-      font-size: 0.8rem;
-    }
-    section {
-      padding: 52px 0;
-    }
-    .section-head {
-      margin-bottom: 28px;
-    }
-    .section-head h2 {
-      margin: 0 0 8px;
-      font-size: 1.65rem;
-      letter-spacing: -0.02em;
-    }
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      max-width: 620px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .card-num {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-    .split {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-      align-items: start;
-    }
-    .info-box, .form-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-    }
-    .info-row {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .info-row:last-child { border-bottom: none; }
-    .info-label {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 700;
-      margin-bottom: 3px;
-    }
-    .info-val {
-      font-weight: 600;
-      color: var(--ink);
-      text-decoration: none;
-      word-break: break-word;
-    }
-    label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--ink);
-    }
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font: inherit;
-      font-size: 0.94rem;
-      margin-bottom: 14px;
-      background: #ffffff;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-    .form-status {
-      margin-top: 10px;
-      font-size: 0.88rem;
-      color: var(--accent-dark);
-      font-weight: 600;
-    }
-    .preview-banner {
-      background: #0f172a;
-      color: #e2e8f0;
-      padding: 16px 20px;
-      font-size: 0.88rem;
-      text-align: center;
-      border-top: 3px solid var(--accent);
-    }
-    .preview-banner strong { color: #ffffff; }
-    @media (max-width: 600px) {
-      .nav-actions .btn-outline { display: none; }
-      .hero { padding: 40px 0 34px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>King's Mobile Mechanic Service | Mobile Auto Repair in Houston &amp; DFW, TX</title>
+<meta name="description" content="On-site diagnostics, engine work, and honest mobile auto repair brought straight to your driveway in Houston and DFW. Call (346) 331-0662.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["AutoRepair", "LocalBusiness"],
+  "name": "King's Mobile Mechanic Service",
+  "description": "On-site diagnostics, engine work, and honest mobile auto repair brought straight to your driveway in Houston and DFW.",
+  "telephone": "+1-346-331-0662",
+  "email": "Isaacrsali@gmail.com",
+  "areaServed": [
+    {"@type": "City", "name": "Houston", "addressRegion": "TX", "addressCountry": "US"},
+    {"@type": "Place", "name": "Dallas-Fort Worth, TX"}
+  ],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "08:00",
+    "closes": "18:00"
+  }],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Mobile Auto Repair Services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Engine & Misfire Diagnostics", "description": "Deep troubleshooting for ignition coils, injectors, valvetrain issues, and check-engine lights right at your vehicle."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Alternators, Starters & Batteries", "description": "Fast no-start repairs so you do not have to pay for a tow truck or wait days at a dealership."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Brakes, Cooling & Maintenance", "description": "Pad and rotor replacements, water pumps, thermostats, belts, and scheduled preventative maintenance."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Broken Vehicle Cash Offers", "description": "Fair offers on cars or trucks needing major engine or transmission repairs across the metro."}}
+    ]
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#0a0b0e;
+  --surface:#14171f;
+  --surface-2:#1a1e29;
+  --crimson:#dc2626;
+  --crimson-hi:#ef4444;
+  --steel-1:#f1f5f9;
+  --steel-2:#cbd5e1;
+  --steel-3:#94a3b8;
+  --border:rgba(148,163,184,0.16);
+  --border-hi:rgba(203,213,225,0.28);
+  --ease:cubic-bezier(0.22,1,0.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{
+  scroll-behavior:smooth;
+  background:var(--bg);
+  color:var(--steel-1);
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body{
+  background:
+    radial-gradient(circle at 12% 8%,rgba(220,38,38,0.12),transparent 36%),
+    radial-gradient(circle at 88% 22%,rgba(148,163,184,0.08),transparent 38%),
+    var(--bg);
+  min-height:100vh;
+}
+h1,h2,h3,h4,.display{font-family:'Space Grotesk',sans-serif;letter-spacing:-0.025em;line-height:1.12;}
+a{color:inherit;text-decoration:none;}
+button,input,select,textarea{font:inherit;color:inherit;}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 22px;}
+
+/* Scroll Progress */
+.progress-track{position:fixed;top:0;left:0;width:100%;height:3px;z-index:1000;background:rgba(255,255,255,0.04);pointer-events:none;}
+.progress-fill{height:100%;width:100%;transform-origin:left center;transform:scaleX(0);background:linear-gradient(90deg,var(--crimson),#f87171,var(--steel-2));box-shadow:0 0 12px rgba(220,38,38,0.4);will-change:transform;}
+
+/* Sticky Glassmorphic Header */
+.header{
+  position:sticky;top:0;z-index:900;
+  padding:16px 0;
+  background:rgba(10,11,14,0.74);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(148,163,184,0.1);
+  transition:padding .3s var(--ease),background .3s var(--ease),border-color .3s var(--ease),box-shadow .3s var(--ease);
+}
+.header.is-scrolled{padding:10px 0;background:rgba(10,11,14,0.92);border-bottom-color:rgba(148,163,184,0.2);box-shadow:0 12px 30px rgba(0,0,0,0.48);}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:18px;}
+.brand{display:inline-flex;align-items:center;gap:12px;min-width:0;}
+.brand-badge{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;flex-shrink:0;
+  background:linear-gradient(145deg,#1d222e,#0f1218);border:1px solid var(--border-hi);
+}
+.brand-name{display:block;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:0.98rem;color:#fff;white-space:nowrap;}
+.brand-sub{display:block;font-size:0.74rem;color:var(--steel-3);}
+.nav{display:flex;align-items:center;gap:24px;list-style:none;}
+.nav a{font-size:0.88rem;font-weight:500;color:var(--steel-2);transition:color .2s ease;}
+.nav a:hover{color:#fff;}
+.header-call{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;
+  background:var(--crimson);color:#fff;font-weight:600;font-size:0.86rem;white-space:nowrap;
+  border:1px solid rgba(255,255,255,0.14);box-shadow:0 6px 20px rgba(220,38,38,0.34);
+  transition:transform .2s var(--ease),background .2s ease;
+}
+.header-call:hover{background:var(--crimson-hi);transform:translateY(-1px);}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 21px;border-radius:10px;font-weight:600;font-size:0.94rem;
+  cursor:pointer;border:1px solid transparent;
+  transition:transform .22s var(--ease),background .22s ease,border-color .22s ease,box-shadow .22s ease;
+}
+.btn-crimson{
+  background:linear-gradient(135deg,var(--crimson),#b91c1c);color:#fff;
+  border-color:rgba(255,255,255,0.16);box-shadow:0 10px 26px rgba(220,38,38,0.3);
+}
+.btn-crimson:hover{transform:translateY(-2px);background:linear-gradient(135deg,var(--crimson-hi),var(--crimson));}
+.btn-steel{
+  background:linear-gradient(180deg,rgba(32,38,52,0.92),rgba(20,23,31,0.95));
+  color:var(--steel-1);border-color:var(--border-hi);
+}
+.btn-steel:hover{transform:translateY(-2px);border-color:rgba(226,232,240,0.45);}
+
+/* Reveal & Spotlight */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms);}
+.reveal.is-visible{opacity:1;transform:translateY(0);}
+.card{
+  position:relative;overflow:hidden;border-radius:18px;
+  background:linear-gradient(180deg,rgba(22,26,36,0.94),rgba(14,17,24,0.96));
+  border:1px solid var(--border);transition:border-color .25s ease;
+}
+.card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .28s ease;z-index:0;
+  background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(220,38,38,0.14),rgba(203,213,225,0.05) 38%,transparent 70%);
+}
+.card:hover::before{opacity:1;}
+.card:hover{border-color:var(--border-hi);}
+.card>*{position:relative;z-index:1;}
+
+/* Hero */
+.hero{padding:54px 0 56px;}
+.hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:center;}
+.pulse-pill{
+  display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;
+  background:rgba(20,23,31,0.94);border:1px solid rgba(220,38,38,0.42);
+  font-size:0.82rem;font-weight:600;color:var(--steel-2);margin-bottom:20px;
+}
+.pulse-dot{
+  width:9px;height:9px;border-radius:50%;background:var(--crimson-hi);
+  animation:pulse 2s infinite;flex-shrink:0;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(239,68,68,0.72);}
+  70%{box-shadow:0 0 0 9px rgba(239,68,68,0);}
+  100%{box-shadow:0 0 0 0 rgba(239,68,68,0);}
+}
+.hero h1{font-size:clamp(2.15rem,4.3vw,3.55rem);color:#fff;margin-bottom:16px;}
+.hero h1 span{color:var(--crimson-hi);}
+.hero-lead{font-size:1.06rem;color:var(--steel-2);max-width:56ch;margin-bottom:26px;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.chips{display:flex;flex-wrap:wrap;gap:10px;}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;
+  background:rgba(20,23,31,0.88);border:1px solid var(--border);font-size:0.82rem;color:var(--steel-2);
+}
+.chip svg{color:var(--crimson-hi);flex-shrink:0;}
+
+/* Hero Diagnostic Panel */
+.diag-box{
+  padding:18px;border-radius:20px;
+  background:linear-gradient(160deg,rgba(24,28,38,0.96),rgba(11,13,18,0.98));
+  border:1px solid var(--border-hi);box-shadow:0 24px 56px rgba(0,0,0,0.55);
+}
+.diag-top{
+  display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;margin-bottom:12px;
+  border-bottom:1px solid var(--border);font-family:'Space Grotesk',sans-serif;font-size:0.76rem;
+  letter-spacing:0.05em;text-transform:uppercase;color:var(--steel-3);
+}
+.diag-live{display:inline-flex;align-items:center;gap:6px;color:#fca5a5;font-weight:600;}
+.diag-svg{width:100%;height:auto;display:block;border-radius:12px;background:#090b0f;border:1px solid rgba(148,163,184,0.14);}
+.wave-anim{stroke-dasharray:420;animation:waveflow 4.4s linear infinite;}
+@keyframes waveflow{from{stroke-dashoffset:420;}to{stroke-dashoffset:0;}}
+.diag-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;}
+.diag-stat{padding:10px 12px;border-radius:10px;background:rgba(10,11,14,0.8);border:1px solid var(--border);}
+.diag-stat span{display:block;font-size:0.68rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--steel-3);}
+.diag-stat strong{font-family:'Space Grotesk',sans-serif;font-size:0.9rem;color:#fff;}
+
+/* Authority Strip */
+.authority{padding:8px 0 36px;}
+.auth-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.auth-card{padding:20px 18px;border-radius:14px;background:linear-gradient(180deg,rgba(20,23,31,0.95),rgba(14,16,22,0.95));border:1px solid var(--border);}
+.auth-num{display:block;font-family:'Space Grotesk',sans-serif;font-size:clamp(1.4rem,2.4vw,1.95rem);font-weight:700;color:#fff;}
+.auth-num.red{color:var(--crimson-hi);}
+.auth-lbl{font-size:0.84rem;color:var(--steel-3);}
+
+/* Sections */
+section{padding:60px 0;}
+.sec-head{max-width:660px;margin-bottom:32px;}
+.eyebrow{display:inline-block;font-family:'Space Grotesk',sans-serif;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;color:var(--crimson-hi);margin-bottom:8px;}
+.sec-head h2{font-size:clamp(1.7rem,3vw,2.4rem);color:#fff;margin-bottom:10px;}
+.sec-head p{color:var(--steel-2);font-size:0.98rem;}
+
+/* Symptom Picker */
+.picker{padding:28px;border-radius:20px;background:linear-gradient(165deg,rgba(22,26,36,0.96),rgba(12,14,19,0.98));border:1px solid var(--border-hi);}
+.picker-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:28px;align-items:start;}
+.step-lbl{display:flex;align-items:center;gap:8px;font-family:'Space Grotesk',sans-serif;font-size:0.82rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--steel-2);margin-bottom:10px;}
+.step-dot{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--crimson);color:#fff;font-size:0.74rem;}
+.btn-group{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px;}
+.opt-btn{
+  padding:10px 14px;border-radius:10px;background:rgba(10,11,14,0.75);border:1px solid var(--border);
+  color:var(--steel-2);font-size:0.89rem;font-weight:600;cursor:pointer;transition:all .2s var(--ease);
+}
+.opt-btn:hover{border-color:var(--border-hi);background:rgba(28,33,45,0.9);}
+.opt-btn.is-active{background:rgba(220,38,38,0.18);border-color:var(--crimson-hi);color:#fff;box-shadow:0 0 0 1px rgba(239,68,68,0.3);}
+.picker-out{padding:24px;border-radius:16px;background:rgba(10,11,14,0.86);border:1px solid rgba(203,213,225,0.2);display:flex;flex-direction:column;gap:14px;}
+.out-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--border);}
+.out-service{font-size:0.76rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#fca5a5;}
+.out-sync{font-size:0.74rem;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(148,163,184,0.12);border:1px solid var(--border);color:var(--steel-2);}
+.picker-out h3{font-size:1.22rem;color:#fff;}
+.picker-out p{font-size:0.92rem;color:var(--steel-2);}
+.checks{list-style:none;display:grid;gap:9px;}
+.checks li{display:flex;align-items:flex-start;gap:9px;font-size:0.9rem;color:var(--steel-1);}
+.checks svg{color:var(--crimson-hi);margin-top:3px;flex-shrink:0;}
+.out-actions{display:flex;flex-wrap:wrap;gap:10px;padding-top:4px;}
+
+/* Services & Timeline */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.svc-card{padding:26px;display:flex;flex-direction:column;justify-content:space-between;gap:16px;}
+.svc-icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px;background:rgba(220,38,38,0.16);border:1px solid rgba(220,38,38,0.34);color:#f87171;}
+.svc-card h3{font-size:1.24rem;color:#fff;margin-bottom:8px;}
+.svc-card p{font-size:0.94rem;color:var(--steel-2);}
+.svc-jump{display:inline-flex;align-items:center;gap:8px;background:none;border:none;color:#fff;font-weight:600;font-size:0.88rem;cursor:pointer;padding:0;transition:color .2s ease,gap .2s ease;}
+.svc-jump:hover{color:var(--crimson-hi);gap:12px;}
+
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.step-card{padding:26px 22px;}
+.step-tag{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(220,38,38,0.14);border:1px solid rgba(220,38,38,0.3);color:var(--crimson-hi);font-family:'Space Grotesk',sans-serif;font-size:0.8rem;font-weight:700;letter-spacing:0.08em;margin-bottom:12px;}
+.step-card h3{font-size:1.18rem;color:#fff;margin-bottom:8px;}
+.step-card p{font-size:0.92rem;color:var(--steel-2);}
+
+/* Smooth Accordion FAQ */
+.faq-list{display:grid;gap:12px;max-width:860px;}
+.faq-item{border-radius:14px;background:linear-gradient(180deg,rgba(20,23,31,0.94),rgba(14,16,22,0.96));border:1px solid var(--border);overflow:hidden;transition:border-color .24s ease;}
+.faq-item.is-open{border-color:var(--border-hi);}
+.faq-btn{width:100%;padding:18px 20px;background:none;border:none;display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;cursor:pointer;font-family:'Space Grotesk',sans-serif;font-size:1.04rem;font-weight:600;color:#fff;}
+.faq-ico{width:28px;height:28px;border-radius:50%;background:rgba(148,163,184,0.1);display:grid;place-items:center;flex-shrink:0;transition:transform .3s var(--ease),background .24s ease;}
+.faq-item.is-open .faq-ico{transform:rotate(180deg);background:rgba(220,38,38,0.2);color:#fca5a5;}
+.faq-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s var(--ease);}
+.faq-item.is-open .faq-body{grid-template-rows:1fr;}
+.faq-inner{overflow:hidden;}
+.faq-inner p{padding:0 20px 18px;font-size:0.94rem;color:var(--steel-2);}
+
+/* Contact & Dispatch Form */
+.dispatch-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:24px;align-items:start;}
+.contact-box,.form-box{padding:28px;}
+.contact-list{display:grid;gap:12px;margin-top:18px;}
+.contact-row{display:flex;align-items:flex-start;gap:12px;padding:13px;border-radius:12px;background:rgba(10,11,14,0.7);border:1px solid var(--border);}
+.contact-ico{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex-shrink:0;background:rgba(220,38,38,0.14);border:1px solid rgba(220,38,38,0.3);color:#f87171;}
+.contact-row small{display:block;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;color:var(--steel-3);}
+.contact-row strong,.contact-row a{font-size:0.95rem;font-weight:600;color:#fff;}
+.contact-row a:hover{color:#fca5a5;}
+
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.field{display:flex;flex-direction:column;gap:6px;}
+.field.full{grid-column:1/-1;}
+.field label{font-size:0.82rem;font-weight:600;color:var(--steel-2);}
+.field input,.field select,.field textarea{
+  width:100%;padding:11px 13px;border-radius:10px;background:rgba(10,11,14,0.88);
+  border:1px solid var(--border);color:#fff;font-size:0.93rem;transition:border-color .2s ease,box-shadow .2s ease;
+}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--crimson-hi);box-shadow:0 0 0 3px rgba(220,38,38,0.2);}
+.field textarea{min-height:105px;resize:vertical;}
+.form-actions{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;}
+.form-hint{font-size:0.79rem;color:var(--steel-3);}
+.confirm-box{margin-top:16px;padding:15px;border-radius:12px;background:rgba(220,38,38,0.1);border:1px solid rgba(220,38,38,0.35);display:none;flex-direction:column;gap:10px;}
+.confirm-box.is-shown{display:flex;}
+.confirm-box pre{white-space:pre-wrap;font-family:inherit;font-size:0.84rem;color:var(--steel-2);background:rgba(10,11,14,0.75);padding:11px;border-radius:8px;border:1px solid var(--border);}
+
+/* Footer */
+.footer{border-top:1px solid var(--border);background:#07080b;padding:36px 0 32px;margin-top:16px;}
+.footer-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-bottom:18px;border-bottom:1px solid var(--border);}
+.footer-links{display:flex;flex-wrap:wrap;gap:16px;font-size:0.86rem;color:var(--steel-2);}
+.footer-banner{margin-top:18px;padding:13px 16px;border-radius:10px;background:rgba(20,23,31,0.85);border:1px solid var(--border);font-size:0.84rem;color:var(--steel-2);text-align:center;}
+
+/* Mobile Bottom Bar (<768px) */
+.mobile-bar{display:none;}
+
+@media(max-width:960px){
+  .hero-grid,.picker-grid,.dispatch-grid,.steps-grid{grid-template-columns:1fr;}
+  .auth-grid{grid-template-columns:repeat(2,1fr);}
+  .nav{display:none;}
+}
+@media(max-width:767px){
+  body{padding-bottom:76px;}
+  .svc-grid,.form-grid,.auth-grid{grid-template-columns:1fr;}
+  .header-call{display:none;}
+  .picker,.contact-box,.form-box{padding:20px 16px;}
+  .mobile-bar{
+    position:fixed;left:0;right:0;bottom:0;z-index:950;
+    display:grid;grid-template-columns:1fr 1fr;gap:10px;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));
+    background:rgba(10,11,14,0.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-top:1px solid var(--border-hi);
+  }
+  .mobile-bar .btn{padding:11px 10px;font-size:0.85rem;}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .reveal{opacity:1;transform:none;transition:none;}
+  .pulse-dot,.wave-anim{animation:none;}
+  .btn,.card,.faq-body,.faq-ico,.header{transition:none;}
+}
+</style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#">
-        King&#39;s Mobile Mechanic Service
-        <small>Mobile Auto Repair | Houston &amp; DFW, TX</small>
-      </a>
-      <div class="nav-actions">
-        <a class="btn btn-outline" href="#quote">Free Quote</a>
-        <a class="btn btn-primary" href="tel:3463310662">Call (346) 331-0662</a>
+<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+<header class="header" id="siteHeader">
+  <div class="wrap header-row">
+    <a href="#top" class="brand" aria-label="King's Mobile Mechanic Service">
+      <span class="brand-badge" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      </span>
+      <span>
+        <span class="brand-name">King's Mobile Mechanic Service</span>
+        <span class="brand-sub">Houston &amp; DFW, TX | Mon-Sat: 8:00 AM - 6:00 PM</span>
+      </span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav">
+        <li><a href="#symptom-picker">Symptom Picker</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#dispatch">Dispatch</a></li>
+      </ul>
+    </nav>
+    <a href="tel:+13463310662" class="header-call">Call (346) 331-0662</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="reveal" style="--d:0ms;">
+        <div class="pulse-pill"><span class="pulse-dot" aria-hidden="true"></span>Mobile Dispatch Active: Houston &amp; DFW</div>
+        <h1>Skip the Tow Truck. <span>Driveway Repair</span> Done Right.</h1>
+        <p class="hero-lead">On-site diagnostics, engine work, and honest mobile auto repair brought straight to your driveway in Houston and DFW.</p>
+        <div class="hero-cta">
+          <a href="#dispatch" class="btn btn-crimson">Request Mobile Dispatch</a>
+          <a href="tel:+13463310662" class="btn btn-steel">Call (346) 331-0662</a>
+        </div>
+        <div class="chips">
+          <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>5,800+ Local Facebook Followers</span>
+          <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>On-Site Diagnostics at Home or Work</span>
+          <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Gas &amp; Diesel Trucks Welcomed</span>
+        </div>
+      </div>
+
+      <div class="diag-box reveal" style="--d:110ms;">
+        <div class="diag-top">
+          <span>OBD-II Live Waveform &amp; Mobile Bay</span>
+          <span class="diag-live"><span class="pulse-dot" style="width:7px;height:7px;"></span>Driveway Ready</span>
+        </div>
+        <svg class="diag-svg" viewBox="0 0 500 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="OBD-II ignition waveform and mobile mechanic wrench badge">
+          <defs>
+            <linearGradient id="cLine" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#dc2626" stop-opacity="0.35"/>
+              <stop offset="60%" stop-color="#ef4444"/>
+              <stop offset="100%" stop-color="#f87171"/>
+            </linearGradient>
+            <linearGradient id="hexSteel" x1="190" y1="70" x2="310" y2="200" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#334155"/><stop offset="100%" stop-color="#0f172a"/>
+            </linearGradient>
+            <linearGradient id="cFill" x1="0" y1="110" x2="0" y2="255" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#dc2626" stop-opacity="0.28"/><stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="rgba(148,163,184,0.12)" stroke-width="1">
+            <line x1="0" y1="56" x2="500" y2="56"/><line x1="0" y1="112" x2="500" y2="112"/>
+            <line x1="0" y1="168" x2="500" y2="168"/><line x1="0" y1="224" x2="500" y2="224"/>
+            <line x1="100" y1="0" x2="100" y2="280"/><line x1="200" y1="0" x2="200" y2="280"/>
+            <line x1="300" y1="0" x2="300" y2="280"/><line x1="400" y1="0" x2="400" y2="280"/>
+          </g>
+          <path d="M16 206 Q50 190 84 206 T152 206 T220 206 T288 206 T356 206 T424 206 T488 202" stroke="#64748b" stroke-width="1.6" stroke-dasharray="4 4"/>
+          <path d="M16 174 L66 174 L80 104 L92 200 L104 158 L130 174 L184 174 L198 92 L210 206 L222 156 L248 174 L302 174 L316 98 L328 202 L340 158 L370 174 L420 174 L434 106 L446 198 L458 162 L486 174 L486 254 L16 254 Z" fill="url(#cFill)"/>
+          <path class="wave-anim" d="M16 174 L66 174 L80 104 L92 200 L104 158 L130 174 L184 174 L198 92 L210 206 L222 156 L248 174 L302 174 L316 98 L328 202 L340 158 L370 174 L420 174 L434 106 L446 198 L458 162 L486 174" stroke="url(#cLine)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <g transform="translate(250,122)">
+            <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" fill="url(#hexSteel)" stroke="#cbd5e1" stroke-opacity="0.45" stroke-width="2"/>
+            <polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="none" stroke="#dc2626" stroke-opacity="0.7" stroke-width="1.5"/>
+            <path d="M9 -17a10 10 0 0 0-11.5 13.5l-14 14a3.8 3.8 0 1 0 5.4 5.4l14-14A10 10 0 0 0 16.5 -10.5l-5 5-4.8-1.3-1.3-4.8 3.6-5.4z" fill="none" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <rect x="16" y="14" width="146" height="26" rx="6" fill="#14171f" stroke="rgba(148,163,184,0.28)"/>
+          <text x="27" y="31" fill="#e2e8f0" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">OBD-II COIL / FUEL</text>
+          <rect x="348" y="14" width="136" height="26" rx="6" fill="#14171f" stroke="rgba(220,38,38,0.45)"/>
+          <text x="364" y="31" fill="#fca5a5" font-family="Space Grotesk,sans-serif" font-size="11" font-weight="600">HOUSTON &amp; DFW</text>
+        </svg>
+        <div class="diag-meta">
+          <div class="diag-stat"><span>Engines</span><strong>Gas &amp; Diesel</strong></div>
+          <div class="diag-stat"><span>Location</span><strong>Home or Work</strong></div>
+          <div class="diag-stat"><span>Hours</span><strong>Mon-Sat 8-6</strong></div>
+        </div>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <span class="trust-pill">Serving Houston &amp; DFW, TX</span>
-        <h1>Trusted Mobile Auto Repair in Houston &amp; DFW, TX</h1>
-        <p class="lead">On-site diagnostics, engine work, and honest mobile auto repair brought straight to your driveway in Houston and DFW.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="tel:3463310662">Call (346) 331-0662</a>
-          <a class="btn btn-outline" href="#quote">Request a Free Quote</a>
-        </div>
-        <ul class="highlights">
-          <li><span class="check" aria-hidden="true">+</span> 5,800+ Local Facebook Followers</li>
-<li><span class="check" aria-hidden="true">+</span> On-Site Diagnostics at Home or Work</li>
-<li><span class="check" aria-hidden="true">+</span> Gas &amp; Diesel Trucks Welcomed</li>
-        </ul>
+  <div class="authority">
+    <div class="wrap auth-grid">
+      <div class="auth-card reveal" style="--d:0ms;"><span class="auth-num red" data-count="5800" data-suffix="+">5,800+</span><span class="auth-lbl">Local Facebook Followers</span></div>
+      <div class="auth-card reveal" style="--d:70ms;"><span class="auth-num" data-count="0" data-suffix="">0</span><span class="auth-lbl">Tow Trucks Needed</span></div>
+      <div class="auth-card reveal" style="--d:140ms;"><span class="auth-num">Mon-Sat</span><span class="auth-lbl">Mobile Dispatch (8:00 AM - 6:00 PM)</span></div>
+      <div class="auth-card reveal" style="--d:210ms;"><span class="auth-num">Gas &amp; Diesel</span><span class="auth-lbl">Cars, SUVs &amp; Trucks Welcomed</span></div>
+    </div>
+  </div>
+
+  <section id="symptom-picker">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Interactive Diagnostics</span>
+        <h2>Roadside &amp; Driveway Symptom Picker</h2>
+        <p>Select your symptom and vehicle type to preview what we check on-site and auto-fill your dispatch request.</p>
       </div>
-    </section>
+      <div class="picker reveal" style="--d:70ms;">
+        <div class="picker-grid">
+          <div>
+            <div class="step-lbl"><span class="step-dot">1</span>Select Vehicle Symptom</div>
+            <div class="btn-group" role="group" aria-label="Symptom">
+              <button type="button" class="opt-btn is-active" data-symptom="wont-start">Won't Start / Clicking</button>
+              <button type="button" class="opt-btn" data-symptom="misfire">Check Engine / Misfire</button>
+              <button type="button" class="opt-btn" data-symptom="brakes">Brakes / Squealing</button>
+              <button type="button" class="opt-btn" data-symptom="overheating">Overheating / Cooling</button>
+              <button type="button" class="opt-btn" data-symptom="sell-broken">Sell Broken Vehicle</button>
+            </div>
+            <div class="step-lbl"><span class="step-dot">2</span>Select Vehicle Type</div>
+            <div class="btn-group" role="group" aria-label="Vehicle Type">
+              <button type="button" class="opt-btn is-active" data-vehicle="Sedan / Coupe">Sedan / Coupe</button>
+              <button type="button" class="opt-btn" data-vehicle="SUV / Crossover">SUV / Crossover</button>
+              <button type="button" class="opt-btn" data-vehicle="Gas Pickup">Gas Pickup</button>
+              <button type="button" class="opt-btn" data-vehicle="Diesel Truck">Diesel Truck</button>
+            </div>
+          </div>
 
-    <section id="services">
-      <div class="container">
-        <div class="section-head">
-          <h2>Services We Provide</h2>
-          <p>Direct local work from King&#39;s Mobile Mechanic Service across Houston &amp; DFW, TX.</p>
-        </div>
-        <div class="grid">
-          
-        <article class="card">
-          <div class="card-num">01</div>
-          <h3>Engine &amp; Misfire Diagnostics</h3>
-          <p>Deep troubleshooting for ignition coils, injectors, valvetrain issues, and check-engine lights right at your vehicle.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">02</div>
-          <h3>Alternators, Starters &amp; Batteries</h3>
-          <p>Fast no-start repairs so you do not have to pay for a tow truck or wait days at a dealership.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">03</div>
-          <h3>Brakes, Cooling &amp; Maintenance</h3>
-          <p>Pad and rotor replacements, water pumps, thermostats, belts, and scheduled preventative maintenance.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">04</div>
-          <h3>Broken Vehicle Cash Offers</h3>
-          <p>Fair offers on cars or trucks needing major engine or transmission repairs across the metro.</p>
-        </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="quote" style="background:#ffffff; border-top:1px solid var(--border);">
-      <div class="container split">
-        <div class="info-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Contact &amp; Service Area</h2>
-            <p>Reach out directly by phone or email for availability and upfront estimates.</p>
+          <div class="picker-out" aria-live="polite">
+            <div class="out-top">
+              <span class="out-service" id="outService">Alternators, Starters &amp; Batteries</span>
+              <span class="out-sync">Synced to Dispatch Form</span>
+            </div>
+            <h3 id="outTitle">What We Check On-Site</h3>
+            <p id="outSummary"></p>
+            <ul class="checks" id="outList"></ul>
+            <div class="out-actions">
+              <button type="button" class="btn btn-crimson" id="fillFormBtn">Auto-Fill Dispatch Request</button>
+              <a href="tel:+13463310662" class="btn btn-steel">Call (346) 331-0662</a>
+            </div>
           </div>
-          <div class="info-row">
-            <span class="info-label">Business</span>
-            <span class="info-val">King&#39;s Mobile Mechanic Service</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Phone</span>
-            <a class="info-val" href="tel:3463310662">(346) 331-0662</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Email</span>
-            <a class="info-val" href="mailto:Isaacrsali@gmail.com">Isaacrsali@gmail.com</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Service Area</span>
-            <span class="info-val">Houston &amp; DFW, TX &amp; surrounding communities</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Hours</span>
-            <span class="info-val">Mon-Sat: 8:00 AM - 6:00 PM</span>
-          </div>
-        </div>
-
-        <div class="form-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Request an Estimate</h2>
-            <p>Tell us what you need and we will follow up promptly.</p>
-          </div>
-          <form id="quote-form">
-            <label for="q-name">Your Name</label>
-            <input id="q-name" name="name" type="text" required placeholder="Jane Smith">
-            <label for="q-phone">Phone Number</label>
-            <input id="q-phone" name="phone" type="tel" required placeholder="(555) 123-4567">
-            <label for="q-service">Service Needed</label>
-            <select id="q-service" name="service">
-              <option value="Engine &amp; Misfire Diagnostics">Engine &amp; Misfire Diagnostics</option>
-<option value="Alternators, Starters &amp; Batteries">Alternators, Starters &amp; Batteries</option>
-<option value="Brakes, Cooling &amp; Maintenance">Brakes, Cooling &amp; Maintenance</option>
-<option value="Broken Vehicle Cash Offers">Broken Vehicle Cash Offers</option>
-            </select>
-            <label for="q-notes">Project Details</label>
-            <textarea id="q-notes" name="notes" rows="3" placeholder="Address, preferred day, or brief details..."></textarea>
-            <button class="btn btn-primary" type="submit" style="width:100%;">Send Quote Request</button>
-            <p class="form-status" id="quote-status" aria-live="polite"></p>
-          </form>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <footer class="preview-banner">
-    <strong>Custom preview prepared for King&#39;s Mobile Mechanic Service.</strong> Ready to connect to your own domain with zero monthly platform fees.
-  </footer>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Mobile Services</span>
+        <h2>Built for Driveway &amp; Workplace Repair</h2>
+        <p>Honest mobile auto repair across Houston and DFW without paying for a tow truck or waiting at a dealership.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="card svc-card reveal" style="--d:0ms;">
+          <div>
+            <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+            <h3>Engine &amp; Misfire Diagnostics</h3>
+            <p>Deep troubleshooting for ignition coils, injectors, valvetrain issues, and check-engine lights right at your vehicle.</p>
+          </div>
+          <button type="button" class="svc-jump" data-jump="misfire">Check this symptom on-site &rarr;</button>
+        </article>
+        <article class="card svc-card reveal" style="--d:70ms;">
+          <div>
+            <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+            <h3>Alternators, Starters &amp; Batteries</h3>
+            <p>Fast no-start repairs so you do not have to pay for a tow truck or wait days at a dealership.</p>
+          </div>
+          <button type="button" class="svc-jump" data-jump="wont-start">Check no-start dispatch &rarr;</button>
+        </article>
+        <article class="card svc-card reveal" style="--d:140ms;">
+          <div>
+            <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Brakes, Cooling &amp; Maintenance</h3>
+            <p>Pad and rotor replacements, water pumps, thermostats, belts, and scheduled preventative maintenance.</p>
+          </div>
+          <button type="button" class="svc-jump" data-jump="brakes">Request brake or cooling quote &rarr;</button>
+        </article>
+        <article class="card svc-card reveal" style="--d:210ms;">
+          <div>
+            <div class="svc-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            <h3>Broken Vehicle Cash Offers</h3>
+            <p>Fair offers on cars or trucks needing major engine or transmission repairs across the metro.</p>
+          </div>
+          <button type="button" class="svc-jump" data-jump="sell-broken">Get a broken vehicle offer &rarr;</button>
+        </article>
+      </div>
+    </div>
+  </section>
 
-  <script>
-    (function () {
-      var form = document.getElementById('quote-form');
-      var status = document.getElementById('quote-status');
-      if (!form) return;
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('q-name').value.trim();
-        var phone = document.getElementById('q-phone').value.trim();
-        var service = document.getElementById('q-service').value;
-        var notes = document.getElementById('q-notes').value.trim();
-        var subject = encodeURIComponent('Quote Request from ' + name + ' (' + service + ')');
-        var body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nService: ' + service + '\nDetails: ' + notes);
-        window.location.href = 'mailto:Isaacrsali@gmail.com?subject=' + subject + '&body=' + body;
-        status.textContent = 'Opening your email app to send this quote request directly to King&#39;s Mobile Mechanic Service.';
+  <section id="how-it-works">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">3-Step Process</span>
+        <h2>Skip the Tow Truck</h2>
+        <p>Simple mobile dispatch designed to check and repair your vehicle right where it is parked.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="card step-card reveal" style="--d:0ms;">
+          <span class="step-tag">STEP 01</span>
+          <h3>Call or Send Your Symptom</h3>
+          <p>Call (346) 331-0662 or send your vehicle details and Houston or DFW location through the dispatch form.</p>
+        </div>
+        <div class="card step-card reveal" style="--d:90ms;">
+          <span class="step-tag">STEP 02</span>
+          <h3>On-Site Diagnostics</h3>
+          <p>We come to your home driveway, workplace, or parking area to pinpoint the true mechanical or electrical fault.</p>
+        </div>
+        <div class="card step-card reveal" style="--d:180ms;">
+          <span class="step-tag">STEP 03</span>
+          <h3>Honest Repair or Cash Offer</h3>
+          <p>Approve the on-site repair plan, or get a fair cash offer if the vehicle needs major engine or transmission work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2>Mobile Mechanic Questions</h2>
+        <p>Clear answers before scheduling mobile service in Houston or DFW.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item is-open reveal" style="--d:0ms;">
+          <button type="button" class="faq-btn" aria-expanded="true"><span>Where in Houston and DFW do you travel for mobile repairs?</span><span class="faq-ico" aria-hidden="true">&#9662;</span></button>
+          <div class="faq-body"><div class="faq-inner"><p>King's Mobile Mechanic Service operates across Houston and DFW, TX, Monday through Saturday from 8:00 AM to 6:00 PM. We service vehicles at home driveways, workplaces, and safe parking lots.</p></div></div>
+        </div>
+        <div class="faq-item reveal" style="--d:60ms;">
+          <button type="button" class="faq-btn" aria-expanded="false"><span>Do I need a tow truck before booking diagnostics or no-start repairs?</span><span class="faq-ico" aria-hidden="true">&#9662;</span></button>
+          <div class="faq-body"><div class="faq-inner"><p>No. We bring diagnostic gear and mobile repair tools to your vehicle for alternators, starters, batteries, misfires, brakes, and cooling issues so you skip the tow bill.</p></div></div>
+        </div>
+        <div class="faq-item reveal" style="--d:120ms;">
+          <button type="button" class="faq-btn" aria-expanded="false"><span>Do you work on both gas pickups and diesel trucks?</span><span class="faq-ico" aria-hidden="true">&#9662;</span></button>
+          <div class="faq-body"><div class="faq-inner"><p>Yes. Gas sedans, SUVs, pickups, and diesel trucks are welcomed for on-site diagnostics, engine work, charging systems, brakes, and cooling maintenance.</p></div></div>
+        </div>
+        <div class="faq-item reveal" style="--d:180ms;">
+          <button type="button" class="faq-btn" aria-expanded="false"><span>What if my car or truck needs major engine or transmission work?</span><span class="faq-ico" aria-hidden="true">&#9662;</span></button>
+          <div class="faq-body"><div class="faq-inner"><p>Once we inspect the vehicle on-site, we explain your options clearly. If you prefer not to repair major engine or transmission damage, we can make a fair cash offer for the broken vehicle.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dispatch">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Direct Dispatch</span>
+        <h2>Request Mobile Dispatch or a Quote</h2>
+        <p>Call directly or send your vehicle info below. Your Symptom Picker choices sync right into this request.</p>
+      </div>
+      <div class="dispatch-grid">
+        <div class="card contact-box reveal" style="--d:0ms;">
+          <h3>King's Mobile Mechanic Service</h3>
+          <p style="font-size:0.92rem;color:var(--steel-2);margin-top:8px;">Honest mobile auto repair brought straight to your driveway across Houston and DFW.</p>
+          <div class="contact-list">
+            <div class="contact-row"><span class="contact-ico" aria-hidden="true">&#9742;</span><div><small>Phone</small><a href="tel:+13463310662">(346) 331-0662</a></div></div>
+            <div class="contact-row"><span class="contact-ico" aria-hidden="true">&#9993;</span><div><small>Email</small><a href="mailto:Isaacrsali@gmail.com">Isaacrsali@gmail.com</a></div></div>
+            <div class="contact-row"><span class="contact-ico" aria-hidden="true">&#9201;</span><div><small>Hours</small><strong>Mon-Sat: 8:00 AM - 6:00 PM</strong></div></div>
+            <div class="contact-row"><span class="contact-ico" aria-hidden="true">&#9873;</span><div><small>Coverage &amp; Community</small><strong>Houston &amp; DFW, TX (5,800+ Local Facebook Followers)</strong></div></div>
+          </div>
+        </div>
+
+        <form class="card form-box reveal" style="--d:90ms;" id="dispatchForm">
+          <div class="form-grid">
+            <div class="field"><label for="cName">Your Name</label><input id="cName" type="text" placeholder="Your name" required></div>
+            <div class="field"><label for="cPhone">Callback Phone</label><input id="cPhone" type="tel" placeholder="(xxx) xxx-xxxx" required></div>
+            <div class="field"><label for="cMetro">Metro Area</label><select id="cMetro"><option value="Houston, TX">Houston, TX</option><option value="DFW, TX">DFW, TX</option></select></div>
+            <div class="field"><label for="cVehicle">Vehicle Year, Make &amp; Model</label><input id="cVehicle" type="text" placeholder="e.g. 2018 Ford F-150" required></div>
+            <div class="field"><label for="fSymptom">Primary Symptom</label><select id="fSymptom"><option>Won't Start / Clicking</option><option>Check Engine / Misfire</option><option>Brakes / Squealing</option><option>Overheating / Cooling</option><option>Sell Broken Vehicle</option></select></div>
+            <div class="field"><label for="fType">Vehicle Type</label><select id="fType"><option>Sedan / Coupe</option><option>SUV / Crossover</option><option>Gas Pickup</option><option>Diesel Truck</option></select></div>
+            <div class="field full"><label for="cNotes">Issue Notes &amp; Cross Streets / Zip</label><textarea id="cNotes" placeholder="Describe what happened and where the vehicle is parked."></textarea></div>
+          </div>
+          <div class="form-actions">
+            <span class="form-hint">Prepares email to Isaacrsali@gmail.com</span>
+            <button type="submit" class="btn btn-crimson">Send Dispatch Request</button>
+          </div>
+          <div class="confirm-box" id="confirmBox" aria-live="polite">
+            <strong>Dispatch Request Prepared</strong>
+            <span style="font-size:0.84rem;color:var(--steel-2);">Your mail app should open to Isaacrsali@gmail.com. You can also copy this summary or call (346) 331-0662.</span>
+            <pre id="summaryPre"></pre>
+            <div><button type="button" class="btn btn-steel" id="copyBtn" style="padding:8px 13px;font-size:0.82rem;">Copy Dispatch Summary</button></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div><strong class="display" style="color:#fff;">King's Mobile Mechanic Service</strong><div style="font-size:0.84rem;color:var(--steel-3);">Mobile Auto Repair | Houston &amp; DFW, TX</div></div>
+      <div class="footer-links">
+        <a href="tel:+13463310662">(346) 331-0662</a>
+        <a href="mailto:Isaacrsali@gmail.com">Isaacrsali@gmail.com</a>
+        <span>Mon-Sat: 8:00 AM - 6:00 PM</span>
+      </div>
+    </div>
+    <div class="footer-banner">Custom starting preview designed for King's Mobile Mechanic Service. Ready to customize with your real job photos, logo, and domain.</div>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="Quick Mobile Actions">
+  <a href="tel:+13463310662" class="btn btn-steel">Call (346) 331-0662</a>
+  <a href="#dispatch" class="btn btn-crimson">Request Dispatch</a>
+</div>
+
+<script>
+(function(){
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fill = document.getElementById('progressFill');
+  const header = document.getElementById('siteHeader');
+  let rafPending = false;
+
+  function onScrollFrame(){
+    const y = window.scrollY || window.pageYOffset;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if(fill) fill.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, Math.max(0, y / h)) : 0).toFixed(4) + ')';
+    if(header) header.classList.toggle('is-scrolled', y > 36);
+    rafPending = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!rafPending){ requestAnimationFrame(onScrollFrame); rafPending = true; }
+  }, {passive:true});
+  onScrollFrame();
+
+  function runCounter(el){
+    const target = parseInt(el.getAttribute('data-count'), 10);
+    const suffix = el.getAttribute('data-suffix') || '';
+    if(isNaN(target)) return;
+    if(reduced || target === 0){ el.textContent = target.toLocaleString() + suffix; return; }
+    const start = performance.now(), dur = 1100;
+    function tick(now){
+      const p = Math.min(1, (now - start) / dur);
+      const val = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      el.textContent = val.toLocaleString() + suffix;
+      if(p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduced){
+    const io = new IntersectionObserver(function(entries, obs){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('is-visible');
+          e.target.querySelectorAll('[data-count]').forEach(runCounter);
+          obs.unobserve(e.target);
+        }
       });
-    })();
-  </script>
+    }, {threshold:0.14, rootMargin:'0px 0px -20px 0px'});
+    reveals.forEach(function(n){ io.observe(n); });
+  } else {
+    reveals.forEach(function(n){ n.classList.add('is-visible'); });
+    document.querySelectorAll('[data-count]').forEach(runCounter);
+  }
+
+  document.querySelectorAll('.card').forEach(function(c){
+    c.addEventListener('mousemove', function(e){
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (((e.clientX - r.left) / r.width) * 100).toFixed(1) + '%');
+      c.style.setProperty('--my', (((e.clientY - r.top) / r.height) * 100).toFixed(1) + '%');
+    });
+  });
+
+  const data = {
+    'wont-start':{
+      label:"Won't Start / Clicking", service:'Alternators, Starters & Batteries',
+      summary:'On-site starting and charging circuit diagnosis so you skip the tow truck and parts guesswork.',
+      checks:{
+        'Sedan / Coupe':['Battery load test and terminal voltage-drop inspection','Starter solenoid signal and cranking current draw check','Alternator charging output and AC ripple test'],
+        'SUV / Crossover':['Battery health, ground strap, and parasitic draw check','Starter relay, ignition switch, and solenoid engagement test','Alternator output under full accessory load'],
+        'Gas Pickup':['Heavy battery load test and cable corrosion inspection','High-torque starter circuit and crank trigger check','Alternator charging voltage across idle and RPM'],
+        'Diesel Truck':['Dual-battery bank load test and crossover cable check','Glow plug relay, intake heater draw, and starter RPM check','High-output alternator and fuel lift pump prime verification']
+      }
+    },
+    'misfire':{
+      label:'Check Engine / Misfire', service:'Engine & Misfire Diagnostics',
+      summary:'Deep troubleshooting for ignition coils, injectors, valvetrain issues, and check-engine lights at your vehicle.',
+      checks:{
+        'Sedan / Coupe':['OBD-II fault scan with live cylinder misfire and fuel trim data','Ignition coil, spark plug, and boot resistance inspection','Fuel injector pulse test and vacuum leak check'],
+        'SUV / Crossover':['Live cylinder-specific misfire, O2, and cam/crank sync scan','Coil pack and fuel injector balance testing','Intake air leak, PCV, and valvetrain inspection'],
+        'Gas Pickup':['Cylinder contribution balance and live fuel trim analysis','Ignition coil and injector circuit waveform verification','Valvetrain noise, lifter, and compression testing'],
+        'Diesel Truck':['Diesel fault scan, rail pressure, and injector balance rates','Turbo boost/EGR sensor readings and fuel filter check','Glow plug circuit and cylinder compression check']
+      }
+    },
+    'brakes':{
+      label:'Brakes / Squealing', service:'Brakes, Cooling & Maintenance',
+      summary:'Pad and rotor replacements and hardware service right in your driveway before worn pads damage calipers.',
+      checks:{
+        'Sedan / Coupe':['Pad thickness, rotor surface scoring, and slide pin check','Caliper piston travel and brake hose inspection','Brake fluid level/condition check and lug torque'],
+        'SUV / Crossover':['Front and rear pad wear and rotor heat-spot inspection','Caliper slide pins and electronic parking brake check','Hydraulic line, booster, and fluid inspection'],
+        'Gas Pickup':['Heavy-duty pad/rotor measurement and hub play check','Rear disc/drum hardware and parking brake inspection','Master cylinder and brake line inspection'],
+        'Diesel Truck':['Heavy-load pad, rotor, and dual-piston caliper inspection','Hydro-boost pressure and hydraulic line inspection','Hub bearing play and wheel torque verification']
+      }
+    },
+    'overheating':{
+      label:'Overheating / Cooling', service:'Brakes, Cooling & Maintenance',
+      summary:'Water pumps, thermostats, belts, and pressurized leak checks on-site before overheating damages the engine.',
+      checks:{
+        'Sedan / Coupe':['Cooling pressure test for radiator, hose, or tank leaks','Thermostat opening and radiator fan relay operation check','Water pump weep-hole, belt, and coolant inspection'],
+        'SUV / Crossover':['Pressurized test across heater tees, hoses, and radiator','Dual cooling fan operation and temp sensor verification','Water pump bearing, belt tension, and air-bleed check'],
+        'Gas Pickup':['Pressure test for water pump, intake, and radiator leaks','Fan clutch or electric fan and thermostat verification','Serpentine belt, tensioner, and hose inspection'],
+        'Diesel Truck':['High-capacity pressure test, degas cap, and cooler check','Viscous fan clutch, thermostat, and water pump inspection','Heavy-duty belt, idler pulley, and coolant check']
+      }
+    },
+    'sell-broken':{
+      label:'Sell Broken Vehicle', service:'Broken Vehicle Cash Offers',
+      summary:'Fair offers on cars or trucks needing major engine or transmission repairs across Houston and DFW.',
+      checks:{
+        'Sedan / Coupe':['On-site evaluation of engine or transmission issue without towing','Walkaround of body, title, and mechanical condition','Clear cash offer if major repairs outweigh keeping the car'],
+        'SUV / Crossover':['Honest assessment of major engine or transmission failure','Convenient driveway valuation without shop haul fees','Fair cash offer option across the metro'],
+        'Gas Pickup':['On-site check of engine, drivetrain, or transmission faults','Fair valuation factoring pickup trim and body condition','Direct cash offer if you prefer not to rebuild'],
+        'Diesel Truck':['On-site check of diesel powertrain or transmission damage','Straight repair-vs-sell comparison on the spot','Fair cash offer for broken gas or diesel trucks']
+      }
+    }
+  };
+
+  let curSym = 'wont-start', curVeh = 'Sedan / Coupe', editedNotes = false;
+  const fSym = document.getElementById('fSymptom'), fType = document.getElementById('fType'), cNotes = document.getElementById('cNotes');
+  if(cNotes) cNotes.addEventListener('input', function(){ editedNotes = cNotes.value.trim().length > 0; });
+
+  function syncForm(force){
+    const d = data[curSym]; if(!d) return;
+    if(fSym) fSym.value = d.label;
+    if(fType) fType.value = curVeh;
+    if(cNotes && (force || !editedNotes)){
+      cNotes.value = 'Symptom: ' + d.label + ' (' + curVeh + ')\nService: ' + d.service + '\nCheck: ' + d.checks[curVeh][0] + '.';
+    }
+  }
+
+  function renderPicker(force){
+    const d = data[curSym]; if(!d) return;
+    document.getElementById('outService').textContent = d.service;
+    document.getElementById('outTitle').textContent = 'What We Check On-Site: ' + d.label + ' (' + curVeh + ')';
+    document.getElementById('outSummary').textContent = d.summary;
+    const ul = document.getElementById('outList'); ul.innerHTML = '';
+    d.checks[curVeh].forEach(function(txt){
+      const li = document.createElement('li');
+      li.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span></span>';
+      li.querySelector('span').textContent = txt;
+      ul.appendChild(li);
+    });
+    document.querySelectorAll('[data-symptom]').forEach(function(b){ b.classList.toggle('is-active', b.getAttribute('data-symptom') === curSym); });
+    document.querySelectorAll('[data-vehicle]').forEach(function(b){ b.classList.toggle('is-active', b.getAttribute('data-vehicle') === curVeh); });
+    syncForm(force);
+  }
+
+  document.querySelectorAll('[data-symptom]').forEach(function(b){
+    b.addEventListener('click', function(){ curSym = b.getAttribute('data-symptom'); renderPicker(false); });
+  });
+  document.querySelectorAll('[data-vehicle]').forEach(function(b){
+    b.addEventListener('click', function(){ curVeh = b.getAttribute('data-vehicle'); renderPicker(false); });
+  });
+  document.querySelectorAll('[data-jump]').forEach(function(b){
+    b.addEventListener('click', function(){
+      curSym = b.getAttribute('data-jump'); renderPicker(true);
+      document.getElementById('symptom-picker').scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
+    });
+  });
+  document.getElementById('fillFormBtn').addEventListener('click', function(){
+    syncForm(true);
+    document.getElementById('dispatch').scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
+    setTimeout(function(){ document.getElementById('cVehicle').focus(); }, 320);
+  });
+  renderPicker(false);
+
+  const faqs = document.querySelectorAll('.faq-item');
+  faqs.forEach(function(item){
+    item.querySelector('.faq-btn').addEventListener('click', function(){
+      const open = item.classList.contains('is-open');
+      faqs.forEach(function(x){ x.classList.remove('is-open'); x.querySelector('.faq-btn').setAttribute('aria-expanded','false'); });
+      if(!open){ item.classList.add('is-open'); item.querySelector('.faq-btn').setAttribute('aria-expanded','true'); }
+    });
+  });
+
+  document.getElementById('dispatchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const metro = document.getElementById('cMetro').value;
+    const sym = fSym.value;
+    const body = [
+      "King's Mobile Mechanic Service - Dispatch Request",
+      "Name: " + document.getElementById('cName').value.trim(),
+      "Phone: " + document.getElementById('cPhone').value.trim(),
+      "Metro Area: " + metro,
+      "Vehicle: " + document.getElementById('cVehicle').value.trim() + " (" + fType.value + ")",
+      "Symptom: " + sym,
+      "",
+      "Details / Location:",
+      cNotes.value.trim()
+    ].join("\n");
+    document.getElementById('summaryPre').textContent = body;
+    document.getElementById('confirmBox').classList.add('is-shown');
+    window.location.href = 'mailto:Isaacrsali@gmail.com?subject=' + encodeURIComponent('Mobile Dispatch Request: ' + sym + ' (' + metro + ')') + '&body=' + encodeURIComponent(body);
+  });
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    const txt = document.getElementById('summaryPre').textContent;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        const btn = document.getElementById('copyBtn');
+        btn.textContent = 'Copied to Clipboard';
+        setTimeout(function(){ btn.textContent = 'Copy Dispatch Summary'; }, 2000);
+      });
+    }
+  });
+})();
+</script>
 </body>
 </html>

@@ -3,106 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Local Business Website Previews</title>
+  <title>Custom Local Trade Site Previews</title>
   <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 40px 20px; }
-    .wrap { max-width: 860px; margin: 0 auto; }
-    h1 { margin: 0 0 8px; font-size: 1.6rem; color: #ffffff; }
-    p { margin: 0 0 24px; color: #94a3b8; }
-    table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 10px; overflow: hidden; }
-    th, td { text-align: left; padding: 14px 16px; border-bottom: 1px solid #334155; font-size: 0.92rem; }
-    th { background: #0b1120; color: #94a3b8; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 0.05em; }
-    a { color: #38bdf8; font-weight: 600; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+    :root { --bg:#070b14; --card:#101828; --border:#1e293b; --text:#f8fafc; --muted:#94a3b8; --accent:#38bdf8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:'Plus Jakarta Sans',system-ui,sans-serif; background:radial-gradient(circle at top right,#0f172a 0%,#070b14 55%); color:var(--text); min-height:100vh; padding:48px 20px 64px; }
+    .wrap { max-width:1060px; margin:0 auto; }
+    .pill { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border-radius:999px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.28); color:var(--accent); font-size:0.78rem; font-weight:700; margin-bottom:14px; }
+    h1 { margin:0 0 10px; font-size:clamp(1.75rem,3.6vw,2.5rem); letter-spacing:-0.03em; }
+    p.lead { margin:0 0 32px; color:var(--muted); max-width:640px; line-height:1.6; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; }
+    .card { display:flex; flex-direction:column; justify-content:space-between; background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; transition:transform .25s cubic-bezier(0.22,1,0.36,1),border-color .25s ease,box-shadow .25s ease; text-decoration:none; color:inherit; }
+    .card:hover { transform:translateY(-4px); border-color:rgba(56,189,248,0.5); box-shadow:0 16px 36px rgba(2,6,23,0.45); }
+    .trade { font-size:0.74rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent); font-weight:700; margin-bottom:6px; }
+    .name { font-size:1.12rem; font-weight:800; margin-bottom:6px; letter-spacing:-0.01em; }
+    .loc { font-size:0.88rem; color:var(--muted); margin-bottom:16px; }
+    .cta { font-size:0.86rem; font-weight:700; color:#e2e8f0; display:flex; align-items:center; justify-content:space-between; padding-top:14px; border-top:1px solid var(--border); }
+    .cta span { color:var(--accent); }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>Custom Site Previews</h1>
-    <p>Mobile-first single-page site previews generated for local trade businesses (10 total).</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Business</th>
-          <th>Trade</th>
-          <th>Location</th>
-          <th>Demo</th>
-        </tr>
-      </thead>
-      <tbody>
-        
-      <tr>
-        <td><strong>No Leaks Roofing Company</strong></td>
-        <td>Roofing &amp; Leak Repair</td>
-        <td>Los Angeles &amp; Tustin, CA</td>
-        <td><a href="./no-leaks-roofing.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>MGO Tree Services, LLC</strong></td>
-        <td>Tree Service &amp; Removal</td>
-        <td>Tucker, GA</td>
-        <td><a href="./mgo-tree-services.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>Everything Green Tree Service, LLC</strong></td>
-        <td>Tree Service &amp; Grading</td>
-        <td>Paisley &amp; Lake County, FL</td>
-        <td><a href="./everything-green-tree.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>Smith&#39;s Junk Removal LLC</strong></td>
-        <td>Junk Removal &amp; Light Demo</td>
-        <td>Elkins, WV</td>
-        <td><a href="./smiths-junk-removal.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>King&#39;s Mobile Mechanic Service</strong></td>
-        <td>Mobile Auto Repair</td>
-        <td>Houston &amp; DFW, TX</td>
-        <td><a href="./kings-mobile-mechanic.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>Dr D Mobile Mechanic LLC</strong></td>
-        <td>Mobile Auto Repair</td>
-        <td>Auburn &amp; Ravensdale, WA</td>
-        <td><a href="./dr-d-mobile-mechanic.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>Old York Pressure Washing</strong></td>
-        <td>Soft Washing &amp; Exterior Cleaning</td>
-        <td>Burlington &amp; Mercer County, NJ</td>
-        <td><a href="./old-york-pressure-washing.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>Grime Knight Pressure Washing</strong></td>
-        <td>Pressure Washing &amp; Soft Wash</td>
-        <td>Ooltewah &amp; Chattanooga, TN</td>
-        <td><a href="./grime-knight-pw.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>Prime Auto Detailing</strong></td>
-        <td>Auto Detailing</td>
-        <td>Aberdeen &amp; Brown County, SD</td>
-        <td><a href="./prime-auto-detailing.html">Open Preview</a></td>
-      </tr>
-
-      <tr>
-        <td><strong>White Stone Pressure Washing</strong></td>
-        <td>Residential &amp; Commercial Washing</td>
-        <td>Cincinnati Metro, OH</td>
-        <td><a href="./white-stone-pw.html">Open Preview</a></td>
-      </tr>
-      </tbody>
-    </table>
+    <div class="pill">10 Bespoke Mobile-First Previews</div>
+    <h1>Local Business Website Showcases</h1>
+    <p class="lead">Interactive, fast-loading starting previews crafted for real local trade businesses. Click any card to inspect the live mobile experience.</p>
+    <div class="grid">
+      <a class="card" href="./no-leaks-roofing.html"><div><div class="trade">Roofing &amp; Leak Repair</div><div class="name">No Leaks Roofing Company</div><div class="loc">Los Angeles &amp; Tustin, CA</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./mgo-tree-services.html"><div><div class="trade">Tree Service &amp; Removal</div><div class="name">MGO Tree Services, LLC</div><div class="loc">Tucker, GA</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./everything-green-tree.html"><div><div class="trade">Tree Service &amp; Grading</div><div class="name">Everything Green Tree Service, LLC</div><div class="loc">Paisley &amp; Lake County, FL</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./kings-mobile-mechanic.html"><div><div class="trade">Mobile Auto Repair</div><div class="name">King's Mobile Mechanic Service</div><div class="loc">Houston &amp; DFW, TX</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./smiths-junk-removal.html"><div><div class="trade">Junk Removal &amp; Light Demo</div><div class="name">Smith's Junk Removal LLC</div><div class="loc">Elkins, WV</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./dr-d-mobile-mechanic.html"><div><div class="trade">Mobile Auto Repair</div><div class="name">Dr D Mobile Mechanic LLC</div><div class="loc">Auburn &amp; Ravensdale, WA</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./old-york-pressure-washing.html"><div><div class="trade">Soft Washing &amp; Exterior Cleaning</div><div class="name">Old York Pressure Washing</div><div class="loc">Burlington &amp; Mercer County, NJ</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./grime-knight-pw.html"><div><div class="trade">Pressure Washing &amp; Soft Wash</div><div class="name">Grime Knight Pressure Washing</div><div class="loc">Ooltewah &amp; Chattanooga, TN</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./prime-auto-detailing.html"><div><div class="trade">Auto Detailing</div><div class="name">Prime Auto Detailing</div><div class="loc">Aberdeen &amp; Brown County, SD</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+      <a class="card" href="./white-stone-pw.html"><div><div class="trade">Residential &amp; Commercial Washing</div><div class="name">White Stone Pressure Washing</div><div class="loc">Cincinnati Metro, OH</div></div><div class="cta">Open Interactive Preview <span>&rarr;</span></div></a>
+    </div>
   </div>
 </body>
 </html>

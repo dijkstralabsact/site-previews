@@ -1,421 +1,867 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MGO Tree Services, LLC | Tree Service &amp; Removal in Tucker, GA</title>
-  <meta name="description" content="MGO Tree Services, LLC provides tree service &amp; removal in Tucker, GA. Call (470) 445-6142 or request a fast free quote online.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"MGO Tree Services, LLC","description":"Tree Service & Removal serving Tucker, GA. Dependable tree trimming, safe removals, and cleanups serving Tucker, Decatur, and Metro Atlanta.","telephone":"(470) 445-6142","email":"mgotreeservicesllc@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Tucker","addressRegion":"GA"},"areaServed":"Tucker, GA","openingHours":"Mon-Sat: 7:00 AM - 6:00 PM"}</script>
+  <title>MGO Tree Services, LLC | Tree Service &amp; Removal in Tucker, GA</title>
+  <meta name="description" content="Dependable tree trimming, safe removals, stump grinding, and storm cleanups serving Tucker, Decatur, and Metro Atlanta. Active USDOT #3937137. Call (470) 445-6142.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "MGO Tree Services, LLC",
+    "description": "Dependable tree trimming, safe removals, stump grinding, and emergency storm cleanups serving Tucker, Decatur, and Metro Atlanta.",
+    "telephone": "+1-470-445-6142",
+    "email": "mgotreeservicesllc@gmail.com",
+    "identifier": "USDOT 3937137",
+    "address": { "@type": "PostalAddress", "addressLocality": "Tucker", "addressRegion": "GA", "addressCountry": "US" },
+    "areaServed": [
+      { "@type": "City", "name": "Tucker" },
+      { "@type": "City", "name": "Decatur" },
+      { "@type": "Place", "name": "Metro Atlanta, GA" }
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "07:00",
+      "closes": "18:00"
+    }],
+    "paymentAccepted": "Credit Card",
+    "knowsAbout": [
+      "Tree Trimming & Pruning",
+      "Hazardous Tree Removal",
+      "Stump Grinding & Brush Clearing",
+      "Emergency Storm Cleanup"
+    ]
+  }
+  </script>
   <style>
     :root {
-      --accent: #15803d;
-      --accent-dark: #006421;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --bg-obsidian: #07140e;
+      --bg-canopy: #0c1f16;
+      --bg-surface: #11291d;
+      --bg-surface-hover: #163425;
+      --border-subtle: rgba(16, 185, 129, 0.16);
+      --border-strong: rgba(16, 185, 129, 0.36);
+      --emerald: #10b981;
+      --emerald-bright: #34d399;
+      --emerald-deep: #059669;
+      --amber: #f59e0b;
+      --amber-soft: #fbbf24;
+      --text-primary: #f2f7f4;
+      --text-secondary: #b7cbc0;
+      --text-muted: #849d90;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-card: 0 20px 50px -20px rgba(0, 0, 0, 0.65);
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg-obsidian); color: var(--text-primary); font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { margin: 0; background: radial-gradient(900px 540px at 85% -6%, rgba(16, 185, 129, 0.13), transparent 62%), radial-gradient(700px 460px at 8% 18%, rgba(245, 158, 11, 0.08), transparent 60%), linear-gradient(180deg, var(--bg-obsidian) 0%, var(--bg-canopy) 48%, var(--bg-obsidian) 100%); color: var(--text-primary); line-height: 1.6; overflow-x: hidden; }
+    h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; letter-spacing: -0.02em; line-height: 1.12; margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    .container { width: min(1160px, calc(100% - 2rem)); margin-inline: auto; }
+
+    .scroll-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 120; pointer-events: none; background: rgba(255, 255, 255, 0.04); }
+    .scroll-progress__bar { width: 100%; height: 100%; transform-origin: left center; transform: scaleX(0); background: linear-gradient(90deg, var(--emerald), var(--amber)); will-change: transform; }
+
+    .site-header { position: sticky; top: 0; z-index: 100; padding: 1rem 0; transition: padding 0.35s var(--ease-out-expo), background-color 0.35s var(--ease-out-expo), border-color 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo); border-bottom: 1px solid transparent; }
+    .site-header.is-scrolled { padding: 0.62rem 0; background: rgba(7, 20, 14, 0.84); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom-color: var(--border-subtle); box-shadow: 0 12px 32px -16px rgba(0, 0, 0, 0.7); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { display: inline-flex; align-items: center; gap: 0.72rem; min-width: 0; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(145deg, rgba(16, 185, 129, 0.2), rgba(245, 158, 11, 0.14)); border: 1px solid var(--border-strong); display: grid; place-items: center; flex-shrink: 0; transition: transform 0.35s var(--ease-out-expo); }
+    .site-header.is-scrolled .brand-mark { transform: scale(0.92); }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 1.03rem; color: var(--text-primary); white-space: nowrap; }
+    .brand-meta { font-size: 0.73rem; color: var(--emerald-bright); font-weight: 500; letter-spacing: 0.02em; }
+    .nav-links { display: none; align-items: center; gap: 1.5rem; font-size: 0.9rem; color: var(--text-secondary); font-weight: 500; }
+    .nav-links a { transition: color 0.2s ease; }
+    .nav-links a:hover { color: var(--emerald-bright); }
+    .header-actions { display: flex; align-items: center; gap: 0.65rem; }
+    .header-call { display: none; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.78rem 1.25rem; border-radius: 12px; font-weight: 600; font-size: 0.93rem; cursor: pointer; border: 1px solid transparent; transition: transform 0.25s var(--ease-out-expo), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; white-space: nowrap; }
+    .btn:active { transform: translateY(1px) scale(0.99); }
+    .btn-primary { background: linear-gradient(135deg, var(--emerald), var(--emerald-deep)); color: #04120b; box-shadow: 0 12px 26px -12px rgba(16, 185, 129, 0.75); }
+    .btn-primary:hover { background: linear-gradient(135deg, var(--emerald-bright), var(--emerald)); transform: translateY(-2px); box-shadow: 0 16px 32px -12px rgba(16, 185, 129, 0.85); }
+    .btn-amber { background: linear-gradient(135deg, var(--amber-soft), var(--amber)); color: #1a1002; box-shadow: 0 12px 26px -12px rgba(245, 158, 11, 0.6); }
+    .btn-amber:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -12px rgba(245, 158, 11, 0.75); }
+    .btn-ghost { background: rgba(17, 41, 29, 0.72); color: var(--text-primary); border-color: var(--border-subtle); }
+    .btn-ghost:hover { background: var(--bg-surface-hover); border-color: var(--border-strong); transform: translateY(-1px); }
+    .btn-sm { padding: 0.56rem 0.95rem; font-size: 0.85rem; border-radius: 10px; }
+
+    .hero { padding: 2.4rem 0 3.4rem; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 2.2rem; align-items: center; }
+    .pulse-pill { display: inline-flex; align-items: center; gap: 0.55rem; padding: 0.4rem 0.88rem; border-radius: 999px; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); color: var(--emerald-bright); font-size: 0.82rem; font-weight: 600; margin-bottom: 1.15rem; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald-bright); position: relative; }
+    .pulse-dot::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 1.5px solid var(--emerald-bright); animation: pulseRing 2.1s infinite ease-out; }
+    @keyframes pulseRing { 0% { transform: scale(0.75); opacity: 0.9; } 100% { transform: scale(2); opacity: 0; } }
+    .hero h1 { font-size: clamp(2.15rem, 4.6vw, 3.65rem); font-weight: 800; margin-bottom: 1rem; }
+    .hero h1 .accent { background: linear-gradient(120deg, var(--emerald-bright), var(--amber-soft)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero-sub { font-size: clamp(1rem, 1.4vw, 1.14rem); color: var(--text-secondary); max-width: 56ch; margin: 0 0 1.65rem; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.65rem; }
+    .hero-highlights { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .highlight-chip { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.42rem 0.78rem; border-radius: 999px; background: rgba(12, 31, 22, 0.9); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 0.8rem; font-weight: 500; }
+    .highlight-chip svg { color: var(--amber-soft); flex-shrink: 0; }
+
+    .hero-visual { position: relative; border-radius: var(--radius-lg); background: linear-gradient(160deg, rgba(17, 41, 29, 0.86), rgba(7, 20, 14, 0.95)); border: 1px solid var(--border-strong); padding: 1.15rem; box-shadow: var(--shadow-card); overflow: hidden; }
+    .hero-visual::before { content: ""; position: absolute; inset: -40% -20% auto auto; width: 280px; height: 280px; background: radial-gradient(circle, rgba(16, 185, 129, 0.2), transparent 70%); pointer-events: none; }
+    .hero-svg { width: 100%; height: auto; display: block; border-radius: 14px; }
+    .hero-visual-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-top: 0.9rem; padding-top: 0.85rem; border-top: 1px solid var(--border-subtle); font-size: 0.8rem; color: var(--text-secondary); }
+    .hero-visual-footer strong { color: var(--text-primary); }
+
+    .trust-strip { padding: 0.5rem 0 3.2rem; }
+    .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .spotlight-card { position: relative; background: linear-gradient(180deg, rgba(17, 41, 29, 0.85), rgba(12, 31, 22, 0.92)); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.3rem 1.35rem; overflow: hidden; transition: border-color 0.3s ease, transform 0.35s var(--ease-out-expo); }
+    .spotlight-card::before { content: ""; position: absolute; inset: 0; background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(16, 185, 129, 0.16), transparent 62%); opacity: 0; transition: opacity 0.3s ease; pointer-events: none; }
+    .spotlight-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+    .spotlight-card:hover::before { opacity: 1; }
+    .trust-value { font-family: 'Outfit', sans-serif; font-size: 1.65rem; font-weight: 800; color: var(--text-primary); display: flex; align-items: center; gap: 0.45rem; }
+    .trust-value .star { color: var(--amber-soft); }
+    .trust-label { margin-top: 0.25rem; font-size: 0.84rem; color: var(--text-secondary); }
+
+    section.band { padding: 3.4rem 0; }
+    .section-head { max-width: 660px; margin-bottom: 2rem; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--amber-soft); margin-bottom: 0.55rem; }
+    .section-head h2 { font-size: clamp(1.7rem, 3.1vw, 2.45rem); font-weight: 700; margin-bottom: 0.65rem; }
+    .section-head p { margin: 0; color: var(--text-secondary); font-size: 0.98rem; }
+
+    .scope-shell { background: linear-gradient(170deg, rgba(17, 41, 29, 0.92), rgba(7, 20, 14, 0.96)); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-card); }
+    .scope-layout { display: grid; grid-template-columns: 1fr; gap: 1.75rem; }
+    .scope-group { margin-bottom: 1.35rem; }
+    .scope-group:last-child { margin-bottom: 0; }
+    .scope-group-title { display: flex; align-items: center; justify-content: space-between; font-size: 0.86rem; font-weight: 700; color: var(--text-primary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.7rem; }
+    .scope-group-title span { color: var(--emerald-bright); font-size: 0.78rem; text-transform: none; letter-spacing: 0; font-weight: 600; }
+    .pill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
+    .scope-btn { text-align: left; padding: 0.78rem 0.9rem; border-radius: 12px; background: rgba(7, 20, 14, 0.7); border: 1px solid var(--border-subtle); color: var(--text-secondary); font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all 0.22s var(--ease-out-expo); display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+    .scope-btn:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    .scope-btn[aria-pressed="true"] { background: rgba(16, 185, 129, 0.16); border-color: var(--emerald); color: var(--text-primary); box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.35); }
+    .scope-btn .dot-ind { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--text-muted); flex-shrink: 0; transition: all 0.2s ease; }
+    .scope-btn[aria-pressed="true"] .dot-ind { border-color: var(--emerald-bright); background: var(--emerald-bright); box-shadow: 0 0 10px rgba(52, 211, 153, 0.7); }
+
+    .check-stack { display: grid; grid-template-columns: 1fr; gap: 0.55rem; }
+    .check-card { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 0.9rem; border-radius: 12px; background: rgba(7, 20, 14, 0.7); border: 1px solid var(--border-subtle); cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease; font-size: 0.9rem; font-weight: 500; color: var(--text-secondary); }
+    .check-card:hover { border-color: var(--border-strong); color: var(--text-primary); }
+    .check-card input { width: 18px; height: 18px; accent-color: var(--emerald); cursor: pointer; flex-shrink: 0; }
+    .check-card.is-checked { background: rgba(245, 158, 11, 0.1); border-color: rgba(245, 158, 11, 0.45); color: var(--text-primary); }
+
+    .scope-summary-panel { background: rgba(7, 20, 14, 0.85); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.35rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.15rem; }
+    .scope-badge { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.42rem 0.82rem; border-radius: 999px; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.36); color: var(--amber-soft); font-size: 0.8rem; font-weight: 700; width: fit-content; }
+    .scope-summary-title { font-family: 'Outfit', sans-serif; font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin: 0.55rem 0 0.45rem; }
+    .scope-summary-copy { font-size: 0.9rem; color: var(--text-secondary); margin: 0 0 0.9rem; }
+    .scope-tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .scope-tag { font-size: 0.76rem; font-weight: 600; padding: 0.3rem 0.65rem; border-radius: 8px; background: rgba(16, 185, 129, 0.14); color: var(--emerald-bright); border: 1px solid rgba(16, 185, 129, 0.28); }
+    .scope-tag--amber { background: rgba(245, 158, 11, 0.14); color: var(--amber-soft); border-color: rgba(245, 158, 11, 0.32); }
+    .scope-actions { display: flex; flex-direction: column; gap: 0.6rem; padding-top: 0.85rem; border-top: 1px solid var(--border-subtle); }
+    .scope-note { font-size: 0.78rem; color: var(--text-muted); margin: 0; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.15rem; }
+    .service-card { display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; padding: 1.5rem; }
+    .service-icon { width: 46px; height: 46px; border-radius: 12px; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.3); display: grid; place-items: center; color: var(--emerald-bright); margin-bottom: 0.9rem; }
+    .service-card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .service-card p { margin: 0; font-size: 0.92rem; color: var(--text-secondary); }
+    .service-pick { align-self: flex-start; font-size: 0.83rem; font-weight: 600; color: var(--emerald-bright); background: transparent; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; transition: color 0.2s ease, transform 0.2s ease; }
+    .service-pick:hover { color: var(--amber-soft); transform: translateX(3px); }
+
+    .timeline-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; }
+    .step-card { padding: 1.5rem; position: relative; }
+    .step-num { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(245, 158, 11, 0.18)); border: 1px solid var(--border-strong); font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.95rem; color: var(--amber-soft); margin-bottom: 0.95rem; }
+    .step-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.45rem; }
+    .step-card p { margin: 0; font-size: 0.91rem; color: var(--text-secondary); }
+
+    .faq-list { display: grid; gap: 0.85rem; max-width: 860px; }
+    .faq-item { background: linear-gradient(180deg, rgba(17, 41, 29, 0.85), rgba(12, 31, 22, 0.92)); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; transition: border-color 0.25s ease; }
+    .faq-item.is-open { border-color: var(--border-strong); }
+    .faq-trigger { width: 100%; background: transparent; border: 0; padding: 1.2rem 1.35rem; text-align: left; color: var(--text-primary); font-family: 'Outfit', sans-serif; font-size: 1.04rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; gap: 1rem; cursor: pointer; }
+    .faq-chevron { width: 28px; height: 28px; border-radius: 8px; background: rgba(16, 185, 129, 0.12); color: var(--emerald-bright); display: grid; place-items: center; flex-shrink: 0; transition: transform 0.32s var(--ease-out-expo), background-color 0.25s ease; }
+    .faq-item.is-open .faq-chevron { transform: rotate(180deg); background: rgba(245, 158, 11, 0.16); color: var(--amber-soft); }
+    .faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.34s var(--ease-out-expo); }
+    .faq-item.is-open .faq-panel { grid-template-rows: 1fr; }
+    .faq-panel-inner { overflow: hidden; }
+    .faq-panel-inner p { margin: 0; padding: 0 1.35rem 1.25rem; color: var(--text-secondary); font-size: 0.93rem; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+    .contact-panel { padding: 1.6rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.4rem; }
+    .info-list { display: grid; gap: 0.95rem; margin-top: 1.1rem; }
+    .info-row { display: flex; align-items: flex-start; gap: 0.85rem; }
+    .info-icon { width: 38px; height: 38px; border-radius: 10px; background: rgba(16, 185, 129, 0.12); border: 1px solid var(--border-subtle); color: var(--emerald-bright); display: grid; place-items: center; flex-shrink: 0; }
+    .info-label { font-size: 0.77rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); font-weight: 600; }
+    .info-value { font-size: 0.97rem; font-weight: 600; color: var(--text-primary); word-break: break-word; }
+    .info-value a:hover { color: var(--emerald-bright); }
+
+    .quote-form-card { padding: 1.65rem; }
+    .form-scope-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; padding: 0.75rem 0.95rem; border-radius: 12px; background: rgba(16, 185, 129, 0.11); border: 1px solid rgba(16, 185, 129, 0.32); margin-bottom: 1.15rem; font-size: 0.84rem; }
+    .form-scope-banner strong { color: var(--emerald-bright); }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 0.95rem; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.38rem; }
+    .field input, .field select, .field textarea { width: 100%; padding: 0.78rem 0.92rem; border-radius: 11px; background: rgba(7, 20, 14, 0.85); border: 1px solid var(--border-subtle); color: var(--text-primary); font-size: 0.93rem; outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.16); }
+    .field textarea { min-height: 104px; resize: vertical; }
+    .form-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.85rem; margin-top: 1.1rem; }
+    .form-status { margin-top: 0.95rem; padding: 0.85rem 1rem; border-radius: 11px; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); font-size: 0.87rem; display: none; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; }
+    .form-status.is-visible { display: flex; }
+
+    .site-footer { border-top: 1px solid var(--border-subtle); background: rgba(5, 14, 10, 0.95); padding: 2.2rem 0 5.5rem; }
+    .preview-banner { padding: 0.95rem 1.15rem; border-radius: 12px; background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); color: var(--amber-soft); font-size: 0.88rem; font-weight: 500; margin-bottom: 1.25rem; }
+    .footer-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.85rem; font-size: 0.83rem; color: var(--text-muted); }
+
+    .mobile-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 110; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; padding: 0.65rem 0.85rem calc(0.65rem + env(safe-area-inset-bottom)); background: rgba(7, 20, 14, 0.92); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--border-strong); }
+    .mobile-bar .btn { width: 100%; padding: 0.72rem 0.75rem; font-size: 0.86rem; }
+
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s var(--ease-out-expo), transform 0.65s var(--ease-out-expo); transition-delay: var(--delay, 0ms); }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .header-call { display: inline-flex; }
+      .mobile-bar { display: none; }
+      .site-footer { padding-bottom: 2.2rem; }
+      .scope-layout { grid-template-columns: 1.28fr 0.92fr; }
+      .form-grid { grid-template-columns: 1fr 1fr; }
+      .field--full { grid-column: 1 / -1; }
     }
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 20px;
+    @media (min-width: 960px) {
+      .hero { padding: 3.3rem 0 4rem; }
+      .hero-grid { grid-template-columns: 1.08fr 0.92fr; gap: 2.8rem; }
+      .contact-grid { grid-template-columns: 0.88fr 1.12fr; }
     }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      min-height: 68px;
-    }
-    .brand {
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      text-decoration: none;
-    }
-    .brand small {
-      display: block;
-      font-weight: 600;
-      font-size: 0.72rem;
-      color: var(--muted);
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      transform: translateY(-1px);
-    }
-    .btn-outline {
-      background: #ffffff;
-      color: var(--ink);
-      border-color: var(--border);
-    }
-    .btn-outline:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .hero {
-      padding: 56px 0 44px;
-      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-    }
-    .trust-pill {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .hero h1 {
-      margin: 0 0 14px;
-      font-size: clamp(1.9rem, 4.4vw, 3rem);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      max-width: 780px;
-    }
-    .hero p.lead {
-      margin: 0 0 26px;
-      color: #cbd5e1;
-      font-size: 1.08rem;
-      max-width: 660px;
-    }
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-    .highlights {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 26px;
-      color: #e2e8f0;
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-    .highlights .check {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 800;
-      margin-right: 6px;
-      font-size: 0.8rem;
-    }
-    section {
-      padding: 52px 0;
-    }
-    .section-head {
-      margin-bottom: 28px;
-    }
-    .section-head h2 {
-      margin: 0 0 8px;
-      font-size: 1.65rem;
-      letter-spacing: -0.02em;
-    }
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      max-width: 620px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .card-num {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-    .split {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-      align-items: start;
-    }
-    .info-box, .form-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-    }
-    .info-row {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .info-row:last-child { border-bottom: none; }
-    .info-label {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 700;
-      margin-bottom: 3px;
-    }
-    .info-val {
-      font-weight: 600;
-      color: var(--ink);
-      text-decoration: none;
-      word-break: break-word;
-    }
-    label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--ink);
-    }
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font: inherit;
-      font-size: 0.94rem;
-      margin-bottom: 14px;
-      background: #ffffff;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-    .form-status {
-      margin-top: 10px;
-      font-size: 0.88rem;
-      color: var(--accent-dark);
-      font-weight: 600;
-    }
-    .preview-banner {
-      background: #0f172a;
-      color: #e2e8f0;
-      padding: 16px 20px;
-      font-size: 0.88rem;
-      text-align: center;
-      border-top: 3px solid var(--accent);
-    }
-    .preview-banner strong { color: #ffffff; }
-    @media (max-width: 600px) {
-      .nav-actions .btn-outline { display: none; }
-      .hero { padding: 40px 0 34px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .pulse-dot::after { animation: none; }
+      .btn, .spotlight-card, .faq-panel, .faq-chevron, .site-header { transition: none; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#">
-        MGO Tree Services, LLC
-        <small>Tree Service &amp; Removal | Tucker, GA</small>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scroll-progress-bar"></div></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="MGO Tree Services, LLC Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3L6.5 11H10L5.5 17H11V21H13V17H18.5L14 11H17.5L12 3Z" fill="#10b981"/><circle cx="18.5" cy="5.5" r="2" fill="#f59e0b"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">MGO Tree Services, LLC</span>
+          <span class="brand-meta">Tucker, GA &bull; USDOT #3937137</span>
+        </span>
       </a>
-      <div class="nav-actions">
-        <a class="btn btn-outline" href="#quote">Free Quote</a>
-        <a class="btn btn-primary" href="tel:4704456142">Call (470) 445-6142</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#scope-tool">Scope Selector</a>
+        <a href="#services">Services</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a href="#estimate">Estimate</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+14704456142" class="btn btn-ghost btn-sm header-call">Call (470) 445-6142</a>
+        <a href="#estimate" class="btn btn-primary btn-sm">Free Estimate</a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <section class="hero">
-      <div class="container">
-        <span class="trust-pill">5.0 Star Rated</span>
-        <h1>Trusted Tree Service &amp; Removal in Tucker, GA</h1>
-        <p class="lead">Dependable tree trimming, safe removals, and cleanups serving Tucker, Decatur, and Metro Atlanta.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="tel:4704456142">Call (470) 445-6142</a>
-          <a class="btn btn-outline" href="#quote">Request a Free Quote</a>
+      <div class="container hero-grid">
+        <div class="reveal" style="--delay: 0ms;">
+          <div class="pulse-pill"><span class="pulse-dot" aria-hidden="true"></span>Now Booking in Tucker &amp; Metro Atlanta</div>
+          <h1>Precision Tree Care &amp; <span class="accent">Safe Removals</span></h1>
+          <p class="hero-sub">Dependable tree trimming, safe removals, and cleanups serving Tucker, Decatur, and Metro Atlanta. Built for tight residential lots, roof clearances, and commercial properties.</p>
+          <div class="hero-ctas">
+            <a href="#estimate" class="btn btn-primary">Request Free Estimate</a>
+            <a href="tel:+14704456142" class="btn btn-amber">Call (470) 445-6142</a>
+          </div>
+          <div class="hero-highlights">
+            <span class="highlight-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l7 4v6c0 5-3.5 9.5-7 10-3.5-.5-7-5-7-10V6l7-4z"/></svg>Active Registered Carrier (DOT #3937137)</span>
+            <span class="highlight-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 21h18M5 21V7l7-4 7 4v14"/></svg>Residential &amp; Commercial Crews</span>
+            <span class="highlight-chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>Credit Cards Accepted</span>
+          </div>
         </div>
-        <ul class="highlights">
-          <li><span class="check" aria-hidden="true">+</span> Active Registered Carrier (DOT #3937137)</li>
-<li><span class="check" aria-hidden="true">+</span> Residential &amp; Commercial Crews</li>
-<li><span class="check" aria-hidden="true">+</span> Credit Cards Accepted</li>
-        </ul>
+
+        <div class="hero-visual reveal" style="--delay: 120ms;">
+          <svg class="hero-svg" viewBox="0 0 560 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arborist precision canopy and roof clearance illustration">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="560" y2="400" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#091b13"/><stop offset="100%" stop-color="#06110c"/></linearGradient>
+              <radialGradient id="canopyGlow" cx="0.5" cy="0.4" r="0.55"><stop offset="0%" stop-color="#10b981" stop-opacity="0.32"/><stop offset="100%" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+              <linearGradient id="trunkGrad" x1="255" y1="185" x2="255" y2="355" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#3f5e4d"/><stop offset="100%" stop-color="#1f3429"/></linearGradient>
+            </defs>
+            <rect width="560" height="400" rx="14" fill="url(#skyGrad)"/>
+            <circle cx="265" cy="155" r="155" fill="url(#canopyGlow)"/>
+            <circle cx="260" cy="175" r="138" stroke="#10b981" stroke-opacity="0.18" stroke-dasharray="6 6"/>
+            <circle cx="260" cy="175" r="98" stroke="#34d399" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+            <path d="M368 355V268L438 222L512 268V355H368Z" fill="#0d2419" stroke="#1e4632" stroke-width="1.5"/>
+            <rect x="415" y="290" width="44" height="36" rx="4" fill="#081710" stroke="#f59e0b" stroke-opacity="0.5"/>
+            <path d="M352 252C368 232 396 218 426 214" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5 5"/>
+            <circle cx="388" cy="227" r="5" fill="#f59e0b"/>
+            <path d="M24 355C140 342 395 342 536 355" stroke="#10b981" stroke-opacity="0.35" stroke-width="2"/>
+            <path d="M242 352C246 300 248 250 246 196L212 152L224 144L254 180L262 126L275 128L272 184L312 146L322 156L276 204C275 256 278 302 284 352H242Z" fill="url(#trunkGrad)"/>
+            <ellipse cx="262" cy="112" rx="92" ry="52" fill="#0f3926" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+            <ellipse cx="192" cy="152" rx="68" ry="42" fill="#13452e" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5"/>
+            <ellipse cx="326" cy="148" rx="64" ry="40" fill="#13452e" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5"/>
+            <ellipse cx="264" cy="144" rx="74" ry="44" fill="#165236" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.5"/>
+            <circle cx="322" cy="156" r="6" fill="#07140e" stroke="#f59e0b" stroke-width="2.5"/>
+            <circle cx="204" cy="150" r="5" fill="#07140e" stroke="#34d399" stroke-width="2.5"/>
+            <rect x="26" y="24" width="176" height="44" rx="10" fill="#07140e" fill-opacity="0.88" stroke="#10b981" stroke-opacity="0.35"/>
+            <text x="40" y="43" fill="#849d90" font-family="Inter, sans-serif" font-size="10" font-weight="600">CLEARANCE ZONE</text>
+            <text x="40" y="59" fill="#f2f7f4" font-family="Outfit, sans-serif" font-size="13" font-weight="700">Roof &amp; Line Safe</text>
+            <rect x="366" y="24" width="168" height="44" rx="10" fill="#07140e" fill-opacity="0.88" stroke="#f59e0b" stroke-opacity="0.4"/>
+            <text x="380" y="43" fill="#849d90" font-family="Inter, sans-serif" font-size="10" font-weight="600">SERVICE COVERAGE</text>
+            <text x="380" y="59" fill="#fbbf24" font-family="Outfit, sans-serif" font-size="13" font-weight="700">Tucker &bull; Decatur &bull; ATL</text>
+          </svg>
+          <div class="hero-visual-footer">
+            <span><strong>Mon-Sat:</strong> 7:00 AM - 6:00 PM</span>
+            <span><strong>Direct Line:</strong> (470) 445-6142</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="services">
-      <div class="container">
-        <div class="section-head">
-          <h2>Services We Provide</h2>
-          <p>Direct local work from MGO Tree Services, LLC across Tucker, GA.</p>
+    <section class="trust-strip" aria-label="Verified Business Credentials">
+      <div class="container trust-grid">
+        <div class="spotlight-card reveal" style="--delay: 0ms;">
+          <div class="trust-value"><span class="star" aria-hidden="true">&#9733;</span><span id="counter-rating">5.0</span></div>
+          <div class="trust-label">Verified Yelp Star Rating</div>
         </div>
-        <div class="grid">
-          
-        <article class="card">
-          <div class="card-num">01</div>
-          <h3>Tree Trimming &amp; Pruning</h3>
-          <p>Clean canopy thinning and deadwood removal to keep limbs clear of roofs, driveways, and utility lines.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">02</div>
-          <h3>Hazardous Tree Removal</h3>
-          <p>Controlled takedowns of leaning, diseased, or storm-damaged trees with thorough yard cleanup afterward.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">03</div>
-          <h3>Stump Grinding &amp; Brush Clearing</h3>
-          <p>Complete stump grinding and debris hauling so your lawn is ready for seeding, sod, or landscaping.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">04</div>
-          <h3>Emergency Storm Cleanup</h3>
-          <p>Rapid response clearing for fallen trees and heavy branches after Georgia windstorms.</p>
-        </article>
+        <div class="spotlight-card reveal" style="--delay: 80ms;">
+          <div class="trust-value" id="counter-dot">DOT #3937137</div>
+          <div class="trust-label">Active USDOT Registered Carrier</div>
+        </div>
+        <div class="spotlight-card reveal" style="--delay: 160ms;">
+          <div class="trust-value" id="counter-days">6 Days/Wk</div>
+          <div class="trust-label">Mon-Sat: 7:00 AM - 6:00 PM</div>
+        </div>
+        <div class="spotlight-card reveal" style="--delay: 240ms;">
+          <div class="trust-value">Tucker, GA</div>
+          <div class="trust-label">Residential, Commercial &amp; Credit Cards</div>
         </div>
       </div>
     </section>
 
-    <section id="quote" style="background:#ffffff; border-top:1px solid var(--border);">
-      <div class="container split">
-        <div class="info-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Contact &amp; Service Area</h2>
-            <p>Reach out directly by phone or email for availability and upfront estimates.</p>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Business</span>
-            <span class="info-val">MGO Tree Services, LLC</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Phone</span>
-            <a class="info-val" href="tel:4704456142">(470) 445-6142</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Email</span>
-            <a class="info-val" href="mailto:mgotreeservicesllc@gmail.com">mgotreeservicesllc@gmail.com</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Service Area</span>
-            <span class="info-val">Tucker, GA &amp; surrounding communities</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Hours</span>
-            <span class="info-val">Mon-Sat: 7:00 AM - 6:00 PM</span>
-          </div>
+    <section class="band" id="scope-tool">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Interactive Scope Builder</div>
+          <h2>Tree Risk &amp; Scope Selector</h2>
+          <p>Select your job type, tree count, and site obstacles below. Your custom scope summary updates live and pre-fills the free estimate form.</p>
         </div>
 
-        <div class="form-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Request an Estimate</h2>
-            <p>Tell us what you need and we will follow up promptly.</p>
+        <div class="scope-shell reveal" style="--delay: 90ms;">
+          <div class="scope-layout">
+            <div>
+              <div class="scope-group">
+                <div class="scope-group-title">1. Job Type <span id="active-job-label">Hazardous Removal</span></div>
+                <div class="pill-grid" role="group" aria-label="Select Job Type">
+                  <button type="button" class="scope-btn" data-job="Hazardous Removal" aria-pressed="true"><span>Hazardous Removal</span><span class="dot-ind" aria-hidden="true"></span></button>
+                  <button type="button" class="scope-btn" data-job="Trimming & Pruning" aria-pressed="false"><span>Trimming &amp; Pruning</span><span class="dot-ind" aria-hidden="true"></span></button>
+                  <button type="button" class="scope-btn" data-job="Stump Grinding" aria-pressed="false"><span>Stump Grinding</span><span class="dot-ind" aria-hidden="true"></span></button>
+                  <button type="button" class="scope-btn" data-job="Storm Cleanup" aria-pressed="false"><span>Storm Cleanup</span><span class="dot-ind" aria-hidden="true"></span></button>
+                </div>
+              </div>
+
+              <div class="scope-group">
+                <div class="scope-group-title">2. Tree Count <span id="active-count-label">1 Tree</span></div>
+                <div class="pill-grid" role="group" aria-label="Select Tree Count">
+                  <button type="button" class="scope-btn" data-count="1 Tree" aria-pressed="true"><span>1 Tree</span><span class="dot-ind" aria-hidden="true"></span></button>
+                  <button type="button" class="scope-btn" data-count="2-3 Trees" aria-pressed="false"><span>2-3 Trees</span><span class="dot-ind" aria-hidden="true"></span></button>
+                  <button type="button" class="scope-btn" data-count="4+ / Lot" aria-pressed="false"><span>4+ / Lot</span><span class="dot-ind" aria-hidden="true"></span></button>
+                </div>
+              </div>
+
+              <div class="scope-group">
+                <div class="scope-group-title">3. Site Proximity &amp; Cleanup Options <span>Select all that apply</span></div>
+                <div class="check-stack">
+                  <label class="check-card" for="chk-roof"><input type="checkbox" id="chk-roof" data-flag="Near Roof / Structure"><span>Near Roof / Structure (tight drop zone or fence clearance)</span></label>
+                  <label class="check-card" for="chk-power"><input type="checkbox" id="chk-power" data-flag="Near Power Lines"><span>Near Power Lines (limbs close to service drops or poles)</span></label>
+                  <label class="check-card" for="chk-stump"><input type="checkbox" id="chk-stump" data-flag="Include Stump Grinding & Haul-Away"><span>Include Stump Grinding &amp; Haul-Away (lawn-ready finish)</span></label>
+                </div>
+              </div>
+            </div>
+
+            <aside class="scope-summary-panel" aria-live="polite">
+              <div>
+                <div class="scope-badge" id="scope-summary-badge">Hazardous Removal &bull; 1 Tree</div>
+                <h3 class="scope-summary-title" id="scope-summary-heading">Controlled Takedown &amp; Yard Cleanup</h3>
+                <p class="scope-summary-copy" id="scope-summary-desc">Structured for single-tree takedowns with careful limb lowering and full debris removal afterward.</p>
+                <div class="scope-tags" id="scope-tags"><span class="scope-tag">Hazardous Removal</span><span class="scope-tag">1 Tree</span></div>
+              </div>
+              <div class="scope-actions">
+                <a href="#estimate" class="btn btn-primary" id="apply-scope-btn">Use This Scope for Free Estimate</a>
+                <p class="scope-note">Selections sync straight to the quote form below. No obligation, no hidden fees.</p>
+              </div>
+            </aside>
           </div>
-          <form id="quote-form">
-            <label for="q-name">Your Name</label>
-            <input id="q-name" name="name" type="text" required placeholder="Jane Smith">
-            <label for="q-phone">Phone Number</label>
-            <input id="q-phone" name="phone" type="tel" required placeholder="(555) 123-4567">
-            <label for="q-service">Service Needed</label>
-            <select id="q-service" name="service">
-              <option value="Tree Trimming &amp; Pruning">Tree Trimming &amp; Pruning</option>
-<option value="Hazardous Tree Removal">Hazardous Tree Removal</option>
-<option value="Stump Grinding &amp; Brush Clearing">Stump Grinding &amp; Brush Clearing</option>
-<option value="Emergency Storm Cleanup">Emergency Storm Cleanup</option>
-            </select>
-            <label for="q-notes">Project Details</label>
-            <textarea id="q-notes" name="notes" rows="3" placeholder="Address, preferred day, or brief details..."></textarea>
-            <button class="btn btn-primary" type="submit" style="width:100%;">Send Quote Request</button>
-            <p class="form-status" id="quote-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Core Capabilities</div>
+          <h2>Tree Services Built for Metro Atlanta Lots</h2>
+          <p>From tall Georgia pines over roofs to storm-split hardwoods, our residential and commercial crew handles every stage safely and leaves the property clean.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="spotlight-card service-card reveal" style="--delay: 0ms;">
+            <div>
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M7 8l5-5 5 5M5 14l7-5 7 5"/></svg></div>
+              <h3>Tree Trimming &amp; Pruning</h3>
+              <p>Clean canopy thinning and deadwood removal to keep limbs clear of roofs, driveways, and utility lines.</p>
+            </div>
+            <button type="button" class="service-pick" data-pick-job="Trimming & Pruning">Select for quote &rarr;</button>
+          </article>
+
+          <article class="spotlight-card service-card reveal" style="--delay: 80ms;">
+            <div>
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 20h16L12 2zM12 9v4M12 17h.01"/></svg></div>
+              <h3>Hazardous Tree Removal</h3>
+              <p>Controlled takedowns of leaning, diseased, or storm-damaged trees with thorough yard cleanup afterward.</p>
+            </div>
+            <button type="button" class="service-pick" data-pick-job="Hazardous Removal">Select for quote &rarr;</button>
+          </article>
+
+          <article class="spotlight-card service-card reveal" style="--delay: 160ms;">
+            <div>
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></div>
+              <h3>Stump Grinding &amp; Brush Clearing</h3>
+              <p>Complete stump grinding and debris hauling so your lawn is ready for seeding, sod, or landscaping.</p>
+            </div>
+            <button type="button" class="service-pick" data-pick-job="Stump Grinding">Select for quote &rarr;</button>
+          </article>
+
+          <article class="spotlight-card service-card reveal" style="--delay: 240ms;">
+            <div>
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
+              <h3>Emergency Storm Cleanup</h3>
+              <p>Rapid response clearing for fallen trees and heavy branches after Georgia windstorms.</p>
+            </div>
+            <button type="button" class="service-pick" data-pick-job="Storm Cleanup">Select for quote &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">How It Works</div>
+          <h2>Three Straightforward Steps From Call to Clean Lawn</h2>
+          <p>Clear communication and punctual arrivals during our Monday through Saturday operating hours.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="spotlight-card step-card reveal" style="--delay: 0ms;">
+            <div class="step-num">01</div>
+            <h3>Share Your Tree Scope</h3>
+            <p>Use the Scope Selector above or call (470) 445-6142 to let us know the tree count, location in Tucker or Metro Atlanta, and any roof or line clearances.</p>
+          </div>
+          <div class="spotlight-card step-card reveal" style="--delay: 100ms;">
+            <div class="step-num">02</div>
+            <h3>On-Site Assessment &amp; Clear Quote</h3>
+            <p>We walk the property, check access routes and drop zones, and give you a plain-English scope and price before any work starts.</p>
+          </div>
+          <div class="spotlight-card step-card reveal" style="--delay: 200ms;">
+            <div class="step-num">03</div>
+            <h3>Safe Execution &amp; Full Cleanup</h3>
+            <p>Our crew completes the trimming, removal, or stump grinding, hauls off brush and logs, and leaves your driveway and lawn clean.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Common Questions</div>
+          <h2>Tree Service Answers for Homeowners &amp; Property Managers</h2>
+          <p>Practical answers on scheduling, tight clearances, debris cleanup, and payments.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal" style="--delay: 0ms;">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+              <span>How do I get an accurate estimate for tree removal or trimming?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-panel-inner">
+              <p>Tree height, trunk condition, yard access, and proximity to roofs or fences all affect the safe equipment plan. Submit your scope below or call (470) 445-6142 to schedule a free on-site walkthrough in Tucker, Decatur, or surrounding Metro Atlanta neighborhoods.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal" style="--delay: 70ms;">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+              <span>Can you handle trees leaning near roofs, garages, or power lines?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-panel-inner">
+              <p>Yes. Tight residential lots are routine for our crew. We assess branch weight and drop zones on site and dismantle hazardous limbs in controlled sections to protect shingles, gutters, fencing, and landscaping. Check the proximity boxes in the Scope Selector so we arrive prepared.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal" style="--delay: 140ms;">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+              <span>Do you haul away branches and grind the stump afterward?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-panel-inner">
+              <p>Yes. We haul away cut limbs and brush as part of standard cleanup, and you can add stump grinding so the spot is level and ready for grass seed, sod, or new landscaping.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item reveal" style="--delay: 210ms;">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+              <span>What are your hours, and what payment methods do you accept?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+            <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-panel-inner">
+              <p>MGO Tree Services, LLC operates Monday through Saturday from 7:00 AM to 6:00 PM across Tucker, Decatur, and Metro Atlanta. We serve both residential and commercial properties and accept credit cards for convenient payment after the job is complete.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="estimate">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">Request a Quote</div>
+          <h2>Book Your Free On-Site Estimate</h2>
+          <p>Call directly or send your pre-filled scope to MGO Tree Services, LLC.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="spotlight-card contact-panel reveal" style="--delay: 0ms;">
+            <div>
+              <h3>Direct Dispatch &amp; Service Info</h3>
+              <div class="info-list">
+                <div class="info-row">
+                  <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.12.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+                  <div><div class="info-label">Phone</div><div class="info-value"><a href="tel:+14704456142">(470) 445-6142</a></div></div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
+                  <div><div class="info-label">Email</div><div class="info-value"><a href="mailto:mgotreeservicesllc@gmail.com">mgotreeservicesllc@gmail.com</a></div></div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+                  <div><div class="info-label">Service Area</div><div class="info-value">Tucker, Decatur &amp; Metro Atlanta, GA</div></div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                  <div><div class="info-label">Hours</div><div class="info-value">Mon-Sat: 7:00 AM - 6:00 PM</div></div>
+                </div>
+                <div class="info-row">
+                  <div class="info-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 9.5-7 10-3.5-.5-7-5-7-10V6l7-4z"/></svg></div>
+                  <div><div class="info-label">Registration &amp; Rating</div><div class="info-value">Active USDOT #3937137 &bull; 5.0 Stars (Yelp)</div></div>
+                </div>
+              </div>
+            </div>
+            <a href="tel:+14704456142" class="btn btn-amber">Call Now: (470) 445-6142</a>
+          </div>
+
+          <form class="spotlight-card quote-form-card reveal" id="quote-form" style="--delay: 90ms;">
+            <div class="form-scope-banner">
+              <span>Selected Scope: <strong id="form-scope-readout">Hazardous Removal &bull; 1 Tree</strong></span>
+              <a href="#scope-tool" style="color: var(--amber-soft); font-weight: 600;">Edit Scope</a>
+            </div>
+            <div class="form-grid">
+              <div class="field"><label for="quote-name">Your Name</label><input type="text" id="quote-name" name="name" placeholder="Homeowner or Property Manager" required></div>
+              <div class="field"><label for="quote-phone">Phone Number</label><input type="tel" id="quote-phone" name="phone" placeholder="(470) 555-0199" required></div>
+              <div class="field"><label for="quote-city">City / Neighborhood</label><input type="text" id="quote-city" name="city" placeholder="Tucker, Decatur, or Metro Atlanta" value="Tucker, GA"></div>
+              <div class="field">
+                <label for="quote-service">Service Needed</label>
+                <select id="quote-service" name="service">
+                  <option value="Hazardous Removal">Hazardous Removal</option>
+                  <option value="Trimming & Pruning">Trimming &amp; Pruning</option>
+                  <option value="Stump Grinding">Stump Grinding</option>
+                  <option value="Storm Cleanup">Storm Cleanup</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="quote-count">Estimated Tree Count</label>
+                <select id="quote-count" name="count">
+                  <option value="1 Tree">1 Tree</option>
+                  <option value="2-3 Trees">2-3 Trees</option>
+                  <option value="4+ / Lot">4+ / Lot</option>
+                </select>
+              </div>
+              <div class="field"><label for="quote-flags">Proximity / Add-Ons (from Selector)</label><input type="text" id="quote-flags" name="flags" readonly value="Standard yard access"></div>
+              <div class="field field--full"><label for="quote-notes">Project Details &amp; Preferred Callback Time</label><textarea id="quote-notes" name="notes" placeholder="Describe tree location (front yard, backyard, near roof or driveway) and best time to reach you."></textarea></div>
+            </div>
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary">Send Estimate Email</button>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Opens your email app addressed to mgotreeservicesllc@gmail.com</span>
+            </div>
+            <div class="form-status" id="form-status" role="status">
+              <span id="form-status-text">Estimate draft prepared for mgotreeservicesllc@gmail.com.</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="copy-quote-btn">Copy Summary</button>
+            </div>
           </form>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="preview-banner">
-    <strong>Custom preview prepared for MGO Tree Services, LLC.</strong> Ready to connect to your own domain with zero monthly platform fees.
+  <footer class="site-footer">
+    <div class="container">
+      <div class="preview-banner">Custom starting preview designed for MGO Tree Services, LLC. Ready to customize with your real job photos, logo, and domain.</div>
+      <div class="footer-meta">
+        <span>MGO Tree Services, LLC &bull; Tucker, GA &bull; Active USDOT #3937137</span>
+        <span>(470) 445-6142 &bull; mgotreeservicesllc@gmail.com &bull; Mon-Sat: 7:00 AM - 6:00 PM</span>
+      </div>
+    </div>
   </footer>
+
+  <div class="mobile-bar" aria-label="Quick Mobile Actions">
+    <a href="tel:+14704456142" class="btn btn-amber">Call (470) 445-6142</a>
+    <a href="#estimate" class="btn btn-primary">Free Estimate</a>
+  </div>
 
   <script>
     (function () {
-      var form = document.getElementById('quote-form');
-      var status = document.getElementById('quote-status');
-      if (!form) return;
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('q-name').value.trim();
-        var phone = document.getElementById('q-phone').value.trim();
-        var service = document.getElementById('q-service').value;
-        var notes = document.getElementById('q-notes').value.trim();
-        var subject = encodeURIComponent('Quote Request from ' + name + ' (' + service + ')');
-        var body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nService: ' + service + '\nDetails: ' + notes);
-        window.location.href = 'mailto:mgotreeservicesllc@gmail.com?subject=' + subject + '&body=' + body;
-        status.textContent = 'Opening your email app to send this quote request directly to MGO Tree Services, LLC.';
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const progressBar = document.getElementById('scroll-progress-bar');
+      const header = document.getElementById('site-header');
+      let scrollTicking = false;
+
+      function updateScrollUI() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, scrollTop / maxScroll)) : 0;
+        if (progressBar) progressBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        if (header) header.classList.toggle('is-scrolled', scrollTop > 24);
+        scrollTicking = false;
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(updateScrollUI);
+          scrollTicking = true;
+        }
+      }, { passive: true });
+      updateScrollUI();
+
+      const reveals = document.querySelectorAll('.reveal');
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        const revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -24px 0px' });
+        reveals.forEach(function (el) { revealObserver.observe(el); });
+      }
+
+      if (!reducedMotion) {
+        document.querySelectorAll('.spotlight-card').forEach(function (card) {
+          card.addEventListener('pointermove', function (e) {
+            const rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+          });
+        });
+      }
+
+      const ratingEl = document.getElementById('counter-rating');
+      const dotEl = document.getElementById('counter-dot');
+      const daysEl = document.getElementById('counter-days');
+      let countersRan = false;
+
+      function animateValue(duration, onStep, onDone) {
+        if (reducedMotion) { onDone(); return; }
+        const start = performance.now();
+        function frame(now) {
+          const t = Math.min(1, (now - start) / duration);
+          onStep(1 - Math.pow(1 - t, 3));
+          if (t < 1) requestAnimationFrame(frame); else onDone();
+        }
+        requestAnimationFrame(frame);
+      }
+
+      function runCounters() {
+        if (countersRan) return;
+        countersRan = true;
+        animateValue(950, function (p) {
+          if (ratingEl) ratingEl.textContent = (5.0 * p).toFixed(1);
+          if (dotEl) dotEl.textContent = 'DOT #' + Math.round(3930000 + (7137 * p));
+          if (daysEl) daysEl.textContent = Math.max(1, Math.round(6 * p)) + ' Days/Wk';
+        }, function () {
+          if (ratingEl) ratingEl.textContent = '5.0';
+          if (dotEl) dotEl.textContent = 'DOT #3937137';
+          if (daysEl) daysEl.textContent = '6 Days/Wk';
+        });
+      }
+
+      const trustStrip = document.querySelector('.trust-strip');
+      if (trustStrip && 'IntersectionObserver' in window && !reducedMotion) {
+        const trustObs = new IntersectionObserver(function (entries, observer) {
+          if (entries[0].isIntersecting) { runCounters(); observer.disconnect(); }
+        }, { threshold: 0.25 });
+        trustObs.observe(trustStrip);
+      } else {
+        runCounters();
+      }
+
+      const state = { job: 'Hazardous Removal', count: '1 Tree', flags: new Set() };
+      const jobGuidance = {
+        'Hazardous Removal': { title: 'Controlled Takedown & Yard Cleanup', desc: 'Structured for leaning, diseased, or damaged trees with sectional rigging and full debris haul-away.' },
+        'Trimming & Pruning': { title: 'Canopy Thinning & Clearance Pruning', desc: 'Focused on lifting low limbs, clearing deadwood, and keeping branches safely off roofs and driveways.' },
+        'Stump Grinding': { title: 'Stump Grinding & Brush Clearing', desc: 'Grinds stumps below grade and clears brush so your lawn is ready for seed, sod, or landscaping.' },
+        'Storm Cleanup': { title: 'Rapid Georgia Storm Debris Clearing', desc: 'Priority clearing for fallen limbs, split trunks, and blocked driveways after heavy windstorms.' }
+      };
+
+      const jobButtons = document.querySelectorAll('[data-job]');
+      const countButtons = document.querySelectorAll('[data-count]');
+      const flagCheckboxes = document.querySelectorAll('[data-flag]');
+      const activeJobLabel = document.getElementById('active-job-label');
+      const activeCountLabel = document.getElementById('active-count-label');
+      const summaryBadge = document.getElementById('scope-summary-badge');
+      const summaryHeading = document.getElementById('scope-summary-heading');
+      const summaryDesc = document.getElementById('scope-summary-desc');
+      const scopeTags = document.getElementById('scope-tags');
+      const quoteService = document.getElementById('quote-service');
+      const quoteCount = document.getElementById('quote-count');
+      const quoteFlags = document.getElementById('quote-flags');
+      const formScopeReadout = document.getElementById('form-scope-readout');
+
+      function renderScope() {
+        jobButtons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.job === state.job ? 'true' : 'false'); });
+        countButtons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.count === state.count ? 'true' : 'false'); });
+        flagCheckboxes.forEach(function (c) {
+          const checked = state.flags.has(c.dataset.flag);
+          c.checked = checked;
+          const card = c.closest('.check-card');
+          if (card) card.classList.toggle('is-checked', checked);
+        });
+
+        const flagsList = Array.from(state.flags);
+        const guide = jobGuidance[state.job] || jobGuidance['Hazardous Removal'];
+        const hasHazard = state.flags.has('Near Roof / Structure') || state.flags.has('Near Power Lines');
+
+        if (activeJobLabel) activeJobLabel.textContent = state.job;
+        if (activeCountLabel) activeCountLabel.textContent = state.count;
+        if (summaryBadge) summaryBadge.textContent = state.job + ' \u2022 ' + state.count + (flagsList.length ? ' \u2022 ' + flagsList.length + ' Flag' + (flagsList.length > 1 ? 's' : '') : '');
+        if (summaryHeading) summaryHeading.textContent = guide.title;
+        if (summaryDesc) {
+          let extra = '';
+          if (hasHazard) extra = ' Tight-clearance rigging plan noted for structures or lines.';
+          else if (state.count === '4+ / Lot') extra = ' Multi-tree lot walkthrough recommended for staging and haul-away.';
+          summaryDesc.textContent = guide.desc + extra;
+        }
+        if (scopeTags) {
+          scopeTags.innerHTML = '';
+          [state.job, state.count].forEach(function (txt) {
+            const s = document.createElement('span'); s.className = 'scope-tag'; s.textContent = txt; scopeTags.appendChild(s);
+          });
+          flagsList.forEach(function (flag) {
+            const s = document.createElement('span'); s.className = 'scope-tag scope-tag--amber'; s.textContent = flag; scopeTags.appendChild(s);
+          });
+        }
+
+        if (quoteService) quoteService.value = state.job;
+        if (quoteCount) quoteCount.value = state.count;
+        const flagsSummary = flagsList.length ? flagsList.join(', ') : 'Standard yard access';
+        if (quoteFlags) quoteFlags.value = flagsSummary;
+        if (formScopeReadout) formScopeReadout.textContent = state.job + ' \u2022 ' + state.count + (flagsList.length ? ' (' + flagsSummary + ')' : '');
+      }
+
+      jobButtons.forEach(function (b) { b.addEventListener('click', function () { state.job = b.dataset.job; renderScope(); }); });
+      countButtons.forEach(function (b) { b.addEventListener('click', function () { state.count = b.dataset.count; renderScope(); }); });
+      flagCheckboxes.forEach(function (c) {
+        c.addEventListener('change', function () {
+          if (c.checked) state.flags.add(c.dataset.flag); else state.flags.delete(c.dataset.flag);
+          renderScope();
+        });
       });
+
+      document.querySelectorAll('[data-pick-job]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          state.job = b.dataset.pickJob;
+          renderScope();
+          const target = document.getElementById('estimate');
+          if (target) target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+        });
+      });
+
+      if (quoteService) quoteService.addEventListener('change', function () { state.job = quoteService.value; renderScope(); });
+      if (quoteCount) quoteCount.addEventListener('change', function () { state.count = quoteCount.value; renderScope(); });
+      renderScope();
+
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        const trigger = item.querySelector('.faq-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function () {
+          const isOpen = item.classList.contains('is-open');
+          faqItems.forEach(function (other) {
+            other.classList.remove('is-open');
+            const btn = other.querySelector('.faq-trigger');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) { item.classList.add('is-open'); trigger.setAttribute('aria-expanded', 'true'); }
+        });
+      });
+
+      const quoteForm = document.getElementById('quote-form');
+      const formStatus = document.getElementById('form-status');
+      const formStatusText = document.getElementById('form-status-text');
+      const copyQuoteBtn = document.getElementById('copy-quote-btn');
+      let lastDraftText = '';
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('quote-name').value.trim();
+          const phone = document.getElementById('quote-phone').value.trim();
+          const city = document.getElementById('quote-city').value.trim() || 'Tucker / Metro Atlanta';
+          const service = quoteService ? quoteService.value : state.job;
+          const count = quoteCount ? quoteCount.value : state.count;
+          const flags = quoteFlags ? quoteFlags.value : 'Standard yard access';
+          const notes = document.getElementById('quote-notes').value.trim() || 'None provided';
+
+          const subject = 'Free Estimate Request: ' + service + ' (' + count + ') - ' + city;
+          lastDraftText = [
+            'Hello MGO Tree Services, LLC,',
+            '',
+            'Please contact me regarding a free tree service estimate:',
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'City / Area: ' + city,
+            'Service Needed: ' + service,
+            'Tree Count: ' + count,
+            'Site Scope Flags: ' + flags,
+            'Notes: ' + notes
+          ].join('\n');
+
+          if (formStatus && formStatusText) {
+            formStatusText.textContent = 'Opening your email app for mgotreeservicesllc@gmail.com (or copy your scope summary).';
+            formStatus.classList.add('is-visible');
+          }
+          window.location.href = 'mailto:mgotreeservicesllc@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastDraftText);
+        });
+      }
+
+      if (copyQuoteBtn) {
+        copyQuoteBtn.addEventListener('click', function () {
+          if (!lastDraftText || !navigator.clipboard) return;
+          navigator.clipboard.writeText(lastDraftText).then(function () {
+            copyQuoteBtn.textContent = 'Copied';
+            setTimeout(function () { copyQuoteBtn.textContent = 'Copy Summary'; }, 2000);
+          });
+        });
+      }
     })();
   </script>
 </body>

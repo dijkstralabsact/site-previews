@@ -1,421 +1,897 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>No Leaks Roofing Company | Roofing &amp; Leak Repair in Los Angeles &amp; Tustin, CA</title>
-  <meta name="description" content="No Leaks Roofing Company provides roofing &amp; leak repair in Los Angeles &amp; Tustin, CA. Call (213) 315-8715 or request a fast free quote online.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"No Leaks Roofing Company","description":"Roofing & Leak Repair serving Los Angeles & Tustin, CA. Licensed, insured, and fully bonded residential and commercial roofing across Greater Los Angeles and Orange County.","telephone":"(213) 315-8715","email":"noleaksroofingla@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Los Angeles & Tustin","addressRegion":"CA"},"areaServed":"Los Angeles & Tustin, CA","openingHours":"Mon-Fri: 7:00 AM - 7:00 PM | Sat: 7:00 AM - 5:00 PM"}</script>
+  <title>No Leaks Roofing Company | Roof Repair &amp; Leak Detection in Los Angeles &amp; Tustin, CA</title>
+  <meta name="description" content="Licensed, insured, and fully bonded residential and commercial roofing across Greater Los Angeles and Orange County. Free leak inspections. Call (213) 315-8715.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "RoofingContractor"],
+    "name": "No Leaks Roofing Company",
+    "description": "Licensed, insured, and fully bonded residential and commercial roofing across Greater Los Angeles and Orange County.",
+    "telephone": "+1-213-315-8715",
+    "email": "noleaksroofingla@gmail.com",
+    "areaServed": [
+      {"@type": "City", "name": "Los Angeles", "containedInPlace": {"@type": "State", "name": "California"}},
+      {"@type": "City", "name": "Tustin", "containedInPlace": {"@type": "State", "name": "California"}},
+      {"@type": "AdministrativeArea", "name": "Greater Los Angeles & Orange County"}
+    ],
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "19:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "07:00", "closes": "17:00"}
+    ],
+    "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "47", "bestRating": "5", "worstRating": "1"},
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Roofing & Leak Repair Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Roof Leak Detection & Repair", "description": "Fast roof leak pinpointing and repair around flashing, skylights, chimneys, and storm-damaged shingles."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Shingle, Tile & Metal Roofing", "description": "Full installations and replacements for asphalt shingles, clay tile, and standing seam metal roofs."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Flat Roof TPO & Torch Systems", "description": "Commercial and residential flat roofing repairs, torch-down installations, and waterproof PVC/TPO membranes."}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Home Buyer Roof Inspections", "description": "Detailed roof condition assessments and preventative maintenance reports before closing or winter rainstorms."}}
+      ]
+    }
+  }
+  </script>
   <style>
     :root {
-      --accent: #b45309;
-      --accent-dark: #983700;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --bg-deep: #0b0f17;
+      --bg-slate: #111827;
+      --bg-card: #151e2e;
+      --ivory: #f9f6f0;
+      --ivory-muted: #d6cfc2;
+      --slate-muted: #94a3b8;
+      --copper: #d97706;
+      --copper-bright: #f59e0b;
+      --copper-soft: rgba(245, 158, 11, 0.14);
+      --copper-border: rgba(245, 158, 11, 0.34);
+      --border-subtle: rgba(249, 246, 240, 0.1);
+      --border-strong: rgba(249, 246, 240, 0.18);
+      --success: #34d399;
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --max-w: 1180px;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; background: var(--bg-deep); color: var(--ivory); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
+      background:
+        radial-gradient(900px 520px at 85% -6%, rgba(217, 119, 6, 0.14), transparent 65%),
+        radial-gradient(760px 440px at 10% 18%, rgba(245, 158, 11, 0.06), transparent 60%),
+        var(--bg-deep);
+      color: var(--ivory);
+      line-height: 1.62;
+      overflow-x: hidden;
     }
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 20px;
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+    :focus-visible { outline: 2px solid var(--copper-bright); outline-offset: 3px; }
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+    /* Top Scroll Progress Bar */
+    .scroll-progress { position: fixed; top: 0; left: 0; width: 100%; height: 3px; z-index: 120; pointer-events: none; background: rgba(249, 246, 240, 0.05); }
+    .scroll-progress__bar { width: 100%; height: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--copper), var(--copper-bright), #fde68a); will-change: transform; }
+
+    /* Sticky Glassmorphic Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 90; padding: 16px 0;
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      background: rgba(11, 15, 23, 0.72); border-bottom: 1px solid rgba(249, 246, 240, 0.08);
+      transition: padding 0.35s var(--ease), background 0.35s var(--ease), border-color 0.35s var(--ease), box-shadow 0.35s var(--ease);
     }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
+    .site-header.is-scrolled { padding: 10px 0; background: rgba(11, 15, 23, 0.92); border-bottom-color: rgba(245, 158, 11, 0.24); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.38); }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-mark { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; background: linear-gradient(145deg, rgba(245, 158, 11, 0.22), rgba(217, 119, 6, 0.08)); border: 1px solid var(--copper-border); flex-shrink: 0; transition: transform 0.3s var(--ease); }
+    .site-header.is-scrolled .brand-mark { transform: scale(0.92); }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-family: var(--font-display); font-weight: 600; font-size: 1.08rem; letter-spacing: -0.01em; color: var(--ivory); }
+    .brand-sub { font-size: 0.74rem; color: var(--slate-muted); letter-spacing: 0.04em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.9rem; font-weight: 500; color: var(--ivory-muted); }
+    .nav-links a { position: relative; padding: 4px 0; transition: color 0.2s ease; }
+    .nav-links a::after { content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 1.5px; background: var(--copper-bright); transform: scaleX(0); transform-origin: right; transition: transform 0.28s var(--ease); }
+    .nav-links a:hover { color: var(--ivory); }
+    .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+    .header-actions { display: flex; align-items: center; gap: 10px; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 0.92rem; border: 1px solid transparent; cursor: pointer; transition: transform 0.24s var(--ease), background 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease; white-space: nowrap; }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: linear-gradient(135deg, var(--copper-bright), var(--copper)); color: #0b0f17; box-shadow: 0 8px 24px rgba(217, 119, 6, 0.28); }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 28px rgba(245, 158, 11, 0.36); }
+    .btn-secondary { background: rgba(249, 246, 240, 0.05); color: var(--ivory); border-color: var(--border-strong); }
+    .btn-secondary:hover { background: rgba(249, 246, 240, 0.1); border-color: rgba(245, 158, 11, 0.45); }
+    .btn-sm { padding: 9px 15px; font-size: 0.85rem; }
+
+    /* Section Typography */
+    section { padding: 78px 0; position: relative; }
+    .section-kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; color: var(--copper-bright); margin-bottom: 12px; }
+    .section-title { font-family: var(--font-display); font-size: clamp(1.9rem, 3.2vw, 2.75rem); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 14px; color: var(--ivory); }
+    .section-lead { font-size: 1.03rem; color: var(--ivory-muted); max-width: 64ch; margin: 0; }
+
+    /* Hero */
+    .hero { padding: 64px 0 54px; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: center; }
+    .booking-pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border-radius: 999px; background: rgba(245, 158, 11, 0.1); border: 1px solid var(--copper-border); color: #fde68a; font-size: 0.82rem; font-weight: 600; margin-bottom: 22px; }
+    .pulse-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--copper-bright); box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); animation: pulseRing 2.1s infinite; flex-shrink: 0; }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.65); }
+      70% { box-shadow: 0 0 0 9px rgba(245, 158, 11, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
     }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      min-height: 68px;
+    .hero h1 { font-family: var(--font-display); font-size: clamp(2.35rem, 4.6vw, 3.85rem); line-height: 1.06; letter-spacing: -0.025em; margin: 0 0 20px; color: var(--ivory); }
+    .hero h1 .accent { color: var(--copper-bright); font-style: italic; font-weight: 600; }
+    .hero-tagline { font-size: 1.1rem; color: var(--ivory-muted); max-width: 56ch; margin: 0 0 28px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+    .hero-highlights { display: flex; flex-wrap: wrap; gap: 12px 22px; padding-top: 18px; border-top: 1px solid var(--border-subtle); font-size: 0.88rem; color: var(--ivory-muted); }
+    .hero-highlight { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-highlight svg { color: var(--copper-bright); flex-shrink: 0; }
+
+    .hero-visual { position: relative; border-radius: 24px; background: linear-gradient(165deg, #162033 0%, #0e1420 100%); border: 1px solid var(--border-strong); padding: 26px; box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45); overflow: hidden; }
+    .hero-visual::before { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 80% 15%, rgba(245, 158, 11, 0.16), transparent 52%); pointer-events: none; }
+    .hero-svg-frame { position: relative; border-radius: 16px; background: rgba(11, 15, 23, 0.68); border: 1px solid rgba(249, 246, 240, 0.08); padding: 18px; margin-bottom: 18px; }
+    .hero-svg-frame svg { width: 100%; height: auto; display: block; }
+    .hero-card-meta { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; position: relative; }
+    .meta-chip { background: rgba(249, 246, 240, 0.04); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 12px 14px; }
+    .meta-chip__label { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--slate-muted); margin-bottom: 3px; }
+    .meta-chip__val { font-size: 0.92rem; font-weight: 600; color: var(--ivory); }
+
+    /* Trust Strip */
+    .trust-strip { padding: 22px 0 42px; }
+    .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; background: linear-gradient(180deg, rgba(21, 30, 46, 0.9), rgba(17, 24, 39, 0.9)); border: 1px solid var(--border-strong); border-radius: 16px; padding: 24px; }
+    .stat-box { padding: 6px 12px; border-right: 1px solid var(--border-subtle); }
+    .stat-box:last-child { border-right: none; }
+    .stat-value { font-family: var(--font-display); font-size: clamp(1.65rem, 2.5vw, 2.2rem); font-weight: 700; color: var(--copper-bright); line-height: 1.1; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+    .stat-label { font-size: 0.85rem; color: var(--ivory-muted); font-weight: 500; }
+
+    /* Roof Issue Triage Selector */
+    .triage-section { background: linear-gradient(180deg, rgba(17, 24, 39, 0.45), rgba(11, 15, 23, 0.2)); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+    .triage-shell { margin-top: 32px; display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 24px; align-items: start; }
+    .triage-controls { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 24px; }
+    .triage-group-label { display: flex; align-items: center; justify-content: space-between; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--ivory-muted); margin-bottom: 12px; }
+    .triage-step-num { color: var(--copper-bright); }
+    .triage-options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .triage-options--3 { grid-template-columns: repeat(3, 1fr); }
+    .triage-btn { text-align: left; padding: 13px 15px; border-radius: 12px; background: rgba(11, 15, 23, 0.65); border: 1px solid var(--border-subtle); color: var(--ivory-muted); font-size: 0.9rem; font-weight: 500; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; transition: all 0.22s var(--ease); }
+    .triage-btn:hover { border-color: rgba(245, 158, 11, 0.45); color: var(--ivory); background: rgba(28, 38, 56, 0.75); }
+    .triage-btn.is-active { background: var(--copper-soft); border-color: var(--copper-bright); color: var(--ivory); box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35), 0 10px 24px rgba(217, 119, 6, 0.14); }
+    .triage-dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--slate-muted); flex-shrink: 0; transition: all 0.2s ease; }
+    .triage-btn.is-active .triage-dot { border-color: var(--copper-bright); background: var(--copper-bright); box-shadow: 0 0 10px rgba(245, 158, 11, 0.7); }
+    .triage-result { background: linear-gradient(160deg, #1a2335 0%, #111827 100%); border: 1px solid var(--copper-border); border-radius: 24px; padding: 28px; position: sticky; top: 86px; box-shadow: 0 22px 48px rgba(0, 0, 0, 0.35); }
+    .response-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: rgba(245, 158, 11, 0.16); border: 1px solid rgba(245, 158, 11, 0.4); color: #fde68a; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 16px; }
+    .triage-result h3 { font-family: var(--font-display); font-size: 1.45rem; line-height: 1.22; margin: 0 0 10px; color: var(--ivory); }
+    .triage-summary-text { font-size: 0.94rem; color: var(--ivory-muted); margin: 0 0 18px; }
+    .triage-specs { list-style: none; padding: 14px 0; margin: 0 0 20px; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); display: grid; gap: 9px; font-size: 0.88rem; }
+    .triage-specs li { display: flex; justify-content: space-between; gap: 12px; }
+    .triage-specs span { color: var(--slate-muted); }
+    .triage-specs strong { color: var(--ivory); text-align: right; }
+    .triage-actions { display: grid; gap: 10px; }
+
+    /* Services Grid */
+    .services-grid { margin-top: 36px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .service-card { position: relative; border-radius: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); padding: 28px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; transition: transform 0.3s var(--ease), border-color 0.3s ease; --mx: 50%; --my: 50%; }
+    .service-card::before { content: ""; position: absolute; inset: 0; background: radial-gradient(420px circle at var(--mx) var(--my), rgba(245, 158, 11, 0.14), transparent 62%); opacity: 0; transition: opacity 0.3s ease; pointer-events: none; }
+    .service-card:hover { transform: translateY(-3px); border-color: var(--copper-border); }
+    .service-card:hover::before { opacity: 1; }
+    .service-card.is-selected { border-color: var(--copper-bright); box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.4), 0 18px 36px rgba(0, 0, 0, 0.35); }
+    .service-top { position: relative; z-index: 1; }
+    .service-icon { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--copper-soft); border: 1px solid var(--copper-border); color: var(--copper-bright); margin-bottom: 18px; }
+    .service-card h3 { font-family: var(--font-display); font-size: 1.38rem; line-height: 1.25; margin: 0 0 10px; color: var(--ivory); }
+    .service-card p { margin: 0; color: var(--ivory-muted); font-size: 0.95rem; }
+    .service-footer { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid var(--border-subtle); }
+    .service-tag { font-size: 0.78rem; color: var(--slate-muted); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+
+    /* 3-Step Timeline */
+    .timeline-grid { margin-top: 38px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .timeline-step { background: var(--bg-slate); border: 1px solid var(--border-strong); border-radius: 16px; padding: 28px 24px; }
+    .step-badge { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 999px; background: linear-gradient(135deg, var(--copper-bright), var(--copper)); color: #0b0f17; font-family: var(--font-display); font-weight: 700; font-size: 1rem; margin-bottom: 16px; }
+    .timeline-step h3 { font-family: var(--font-display); font-size: 1.25rem; margin: 0 0 8px; color: var(--ivory); }
+    .timeline-step p { margin: 0; font-size: 0.93rem; color: var(--ivory-muted); }
+
+    /* FAQ */
+    .faq-section { background: rgba(17, 24, 39, 0.38); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
+    .faq-layout { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 38px; align-items: start; }
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 16px; overflow: hidden; transition: border-color 0.25s ease; }
+    .faq-item.is-open { border-color: var(--copper-border); }
+    .faq-trigger { width: 100%; background: none; border: none; padding: 20px 22px; color: var(--ivory); text-align: left; font-size: 1rem; font-weight: 600; display: flex; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; }
+    .faq-icon { width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border-strong); display: grid; place-items: center; flex-shrink: 0; color: var(--copper-bright); transition: transform 0.35s var(--ease), background 0.25s ease; }
+    .faq-item.is-open .faq-icon { transform: rotate(45deg); background: var(--copper-soft); border-color: var(--copper-border); }
+    .faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.38s var(--ease); }
+    .faq-item.is-open .faq-panel { grid-template-rows: 1fr; }
+    .faq-panel-inner { overflow: hidden; }
+    .faq-answer { padding: 0 22px 20px; color: var(--ivory-muted); font-size: 0.94rem; margin: 0; }
+
+    /* Contact & Smart Quote Form */
+    .quote-grid { margin-top: 34px; display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 28px; align-items: stretch; }
+    .contact-panel { background: linear-gradient(165deg, #162033 0%, #0f1623 100%); border: 1px solid var(--border-strong); border-radius: 24px; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .contact-list { display: grid; gap: 16px; margin-top: 18px; }
+    .contact-row { display: flex; align-items: flex-start; gap: 14px; padding: 14px; border-radius: 12px; background: rgba(249, 246, 240, 0.04); border: 1px solid var(--border-subtle); }
+    .contact-row svg { color: var(--copper-bright); flex-shrink: 0; margin-top: 2px; }
+    .contact-row small { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--slate-muted); margin-bottom: 2px; }
+    .contact-row strong, .contact-row a { font-size: 0.96rem; color: var(--ivory); font-weight: 600; word-break: break-word; }
+    .quote-form-card { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 24px; padding: 30px; }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .field { display: flex; flex-direction: column; gap: 7px; }
+    .field--full { grid-column: 1 / -1; }
+    .field label { font-size: 0.83rem; font-weight: 600; color: var(--ivory-muted); }
+    .field input, .field select, .field textarea { width: 100%; padding: 12px 14px; border-radius: 10px; background: #0b0f17; border: 1px solid var(--border-strong); color: var(--ivory); font-size: 0.94rem; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--copper-bright); box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.16); }
+    .field textarea { min-height: 104px; resize: vertical; }
+    .form-footer { margin-top: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .form-note { font-size: 0.82rem; color: var(--slate-muted); }
+    .form-confirmation { display: none; margin-top: 18px; padding: 18px; border-radius: 14px; background: rgba(52, 211, 153, 0.08); border: 1px solid rgba(52, 211, 153, 0.35); color: var(--ivory); font-size: 0.9rem; }
+    .form-confirmation.is-visible { display: block; }
+    .form-confirmation-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+
+    /* Footer */
+    .site-footer { border-top: 1px solid var(--border-subtle); padding: 40px 0 36px; background: #080b11; }
+    .footer-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid var(--border-subtle); }
+    .footer-banner { margin-top: 22px; padding: 16px 20px; border-radius: 12px; background: rgba(245, 158, 11, 0.08); border: 1px solid var(--copper-border); color: var(--ivory-muted); font-size: 0.88rem; text-align: center; }
+
+    /* Mobile Sticky CTA Bar */
+    .mobile-cta-bar { display: none; }
+
+    /* Staggered Reveal Motion */
+    [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity 0.65s var(--ease), transform 0.65s var(--ease); transition-delay: var(--reveal-delay, 0ms); }
+    [data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 980px) {
+      .hero-grid, .triage-shell, .faq-layout, .quote-grid, .timeline-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat-box:nth-child(2) { border-right: none; }
+      .triage-result { position: static; }
     }
-    .brand {
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      text-decoration: none;
+    @media (max-width: 767px) {
+      body { padding-bottom: 84px; }
+      .nav-links, .header-actions .btn-secondary { display: none; }
+      section { padding: 58px 0; }
+      .hero { padding: 40px 0 36px; }
+      .services-grid, .form-grid, .triage-options, .triage-options--3, .trust-grid { grid-template-columns: 1fr; }
+      .stat-box { border-right: none; border-bottom: 1px solid var(--border-subtle); padding: 12px 4px; }
+      .stat-box:last-child { border-bottom: none; }
+      .mobile-cta-bar {
+        position: fixed; bottom: 0; left: 0; right: 0; z-index: 110;
+        display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+        background: rgba(11, 15, 23, 0.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+        border-top: 1px solid var(--copper-border); box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.45);
+      }
+      .mobile-cta-bar .btn { padding: 12px 10px; font-size: 0.86rem; width: 100%; }
     }
-    .brand small {
-      display: block;
-      font-weight: 600;
-      font-size: 0.72rem;
-      color: var(--muted);
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      transform: translateY(-1px);
-    }
-    .btn-outline {
-      background: #ffffff;
-      color: var(--ink);
-      border-color: var(--border);
-    }
-    .btn-outline:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .hero {
-      padding: 56px 0 44px;
-      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-    }
-    .trust-pill {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .hero h1 {
-      margin: 0 0 14px;
-      font-size: clamp(1.9rem, 4.4vw, 3rem);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      max-width: 780px;
-    }
-    .hero p.lead {
-      margin: 0 0 26px;
-      color: #cbd5e1;
-      font-size: 1.08rem;
-      max-width: 660px;
-    }
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-    .highlights {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 26px;
-      color: #e2e8f0;
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-    .highlights .check {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 800;
-      margin-right: 6px;
-      font-size: 0.8rem;
-    }
-    section {
-      padding: 52px 0;
-    }
-    .section-head {
-      margin-bottom: 28px;
-    }
-    .section-head h2 {
-      margin: 0 0 8px;
-      font-size: 1.65rem;
-      letter-spacing: -0.02em;
-    }
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      max-width: 620px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .card-num {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-    .split {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-      align-items: start;
-    }
-    .info-box, .form-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-    }
-    .info-row {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .info-row:last-child { border-bottom: none; }
-    .info-label {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 700;
-      margin-bottom: 3px;
-    }
-    .info-val {
-      font-weight: 600;
-      color: var(--ink);
-      text-decoration: none;
-      word-break: break-word;
-    }
-    label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--ink);
-    }
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font: inherit;
-      font-size: 0.94rem;
-      margin-bottom: 14px;
-      background: #ffffff;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-    .form-status {
-      margin-top: 10px;
-      font-size: 0.88rem;
-      color: var(--accent-dark);
-      font-weight: 600;
-    }
-    .preview-banner {
-      background: #0f172a;
-      color: #e2e8f0;
-      padding: 16px 20px;
-      font-size: 0.88rem;
-      text-align: center;
-      border-top: 3px solid var(--accent);
-    }
-    .preview-banner strong { color: #ffffff; }
-    @media (max-width: 600px) {
-      .nav-actions .btn-outline { display: none; }
-      .hero { padding: 40px 0 34px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .pulse-dot { animation: none; }
+      [data-reveal] { opacity: 1; transform: none; transition: none; }
+      .service-card, .btn, .faq-panel, .faq-icon, .site-header { transition: none; }
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#">
-        No Leaks Roofing Company
-        <small>Roofing &amp; Leak Repair | Los Angeles &amp; Tustin, CA</small>
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar" id="scrollProgressBar"></div></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="No Leaks Roofing Company Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M3 11.5L12 4L21 11.5" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6.5 11.5V19.5H17.5V11.5" stroke="#f9f6f0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 12.5C12 12.5 9.8 14.9 9.8 16.4C9.8 17.6 10.8 18.5 12 18.5C13.2 18.5 14.2 17.6 14.2 16.4C14.2 14.9 12 12.5 12 12.5Z" fill="#f59e0b"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">No Leaks Roofing Company</span>
+          <span class="brand-sub">Los Angeles &amp; Tustin, CA</span>
+        </span>
       </a>
-      <div class="nav-actions">
-        <a class="btn btn-outline" href="#quote">Free Quote</a>
-        <a class="btn btn-primary" href="tel:2133158715">Call (213) 315-8715</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#triage">Issue Triage</a>
+        <a href="#services">Services</a>
+        <a href="#process">How It Works</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+12133158715" class="btn btn-secondary btn-sm">Call (213) 315-8715</a>
+        <a href="#quote" class="btn btn-primary btn-sm">Free Inspection</a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <section class="hero">
-      <div class="container">
-        <span class="trust-pill">5.0 Star Rated (47 reviews)</span>
-        <h1>Trusted Roofing &amp; Leak Repair in Los Angeles &amp; Tustin, CA</h1>
-        <p class="lead">Licensed, insured, and fully bonded residential and commercial roofing across Greater Los Angeles and Orange County.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="tel:2133158715">Call (213) 315-8715</a>
-          <a class="btn btn-outline" href="#quote">Request a Free Quote</a>
+      <div class="container hero-grid">
+        <div>
+          <div class="booking-pill" data-reveal>
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Now Booking in Los Angeles &amp; Tustin</span>
+          </div>
+          <h1 data-reveal style="--reveal-delay: 70ms;">Precision Roofing &amp; <span class="accent">Zero-Leak</span> Protection.</h1>
+          <p class="hero-tagline" data-reveal style="--reveal-delay: 140ms;">
+            Licensed, insured, and fully bonded residential and commercial roofing across Greater Los Angeles and Orange County.
+          </p>
+          <div class="hero-cta" data-reveal style="--reveal-delay: 200ms;">
+            <a href="tel:+12133158715" class="btn btn-primary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Call (213) 315-8715
+            </a>
+            <a href="#triage" class="btn btn-secondary">
+              Diagnose Roof Issue
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <div class="hero-highlights" data-reveal style="--reveal-delay: 250ms;">
+            <span class="hero-highlight">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Licensed, Insured &amp; Bonded
+            </span>
+            <span class="hero-highlight">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Residential &amp; Commercial Roofs
+            </span>
+            <span class="hero-highlight">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              Free Leak Inspections
+            </span>
+          </div>
         </div>
-        <ul class="highlights">
-          <li><span class="check" aria-hidden="true">+</span> Licensed, Insured &amp; Bonded</li>
-<li><span class="check" aria-hidden="true">+</span> Residential &amp; Commercial Roofs</li>
-<li><span class="check" aria-hidden="true">+</span> Free Leak Inspections</li>
-        </ul>
+
+        <div class="hero-visual" data-reveal style="--reveal-delay: 160ms;">
+          <div class="hero-svg-frame">
+            <svg viewBox="0 0 460 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geometric architectural roofline and copper protection shield illustration">
+              <defs>
+                <linearGradient id="copperGrad" x1="60" y1="30" x2="390" y2="270" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#fbbf24"/><stop offset="55%" stop-color="#d97706"/><stop offset="100%" stop-color="#92400e"/>
+                </linearGradient>
+                <linearGradient id="slateGrad" x1="80" y1="80" x2="380" y2="280" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#1e293b"/><stop offset="100%" stop-color="#0f172a"/>
+                </linearGradient>
+                <linearGradient id="shieldGlow" x1="230" y1="108" x2="230" y2="250" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/><stop offset="100%" stop-color="#d97706" stop-opacity="0.04"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#f9f6f0" stroke-opacity="0.06" stroke-width="1">
+                <line x1="24" y1="56" x2="436" y2="56"/><line x1="24" y1="112" x2="436" y2="112"/><line x1="24" y1="168" x2="436" y2="168"/><line x1="24" y1="224" x2="436" y2="224"/><line x1="24" y1="280" x2="436" y2="280"/>
+                <line x1="76" y1="20" x2="76" y2="300"/><line x1="153" y1="20" x2="153" y2="300"/><line x1="230" y1="20" x2="230" y2="300"/><line x1="307" y1="20" x2="307" y2="300"/><line x1="384" y1="20" x2="384" y2="300"/>
+              </g>
+              <path d="M52 134 C118 46, 342 46, 408 134" stroke="url(#copperGrad)" stroke-width="1.5" stroke-dasharray="5 6" opacity="0.7"/>
+              <path d="M268 188 H402 V264 H268 Z" fill="url(#slateGrad)" stroke="#f9f6f0" stroke-opacity="0.2" stroke-width="1.5"/>
+              <path d="M260 188 H410" stroke="url(#copperGrad)" stroke-width="4" stroke-linecap="round"/>
+              <line x1="288" y1="210" x2="382" y2="210" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="1.5"/>
+              <line x1="288" y1="228" x2="382" y2="228" stroke="#94a3b8" stroke-opacity="0.25" stroke-width="1.5"/>
+              <path d="M74 166 L190 78 L306 166 V264 H74 V166 Z" fill="url(#slateGrad)" stroke="#f9f6f0" stroke-opacity="0.25" stroke-width="1.6"/>
+              <line x1="190" y1="78" x2="190" y2="166" stroke="#f9f6f0" stroke-opacity="0.18" stroke-width="1.4"/>
+              <line x1="150" y1="108" x2="150" y2="166" stroke="#f9f6f0" stroke-opacity="0.14" stroke-width="1.2"/>
+              <line x1="230" y1="108" x2="230" y2="166" stroke="#f9f6f0" stroke-opacity="0.14" stroke-width="1.2"/>
+              <path d="M54 176 L190 72 L326 176" stroke="url(#copperGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="112" y="88" width="22" height="36" rx="2" fill="#1e293b" stroke="#f9f6f0" stroke-opacity="0.3" stroke-width="1.4"/>
+              <path d="M108 124 L138 102" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M230 112 L286 135 V178 C286 216 262 243 230 256 C198 243 174 216 174 178 V135 L230 112 Z" fill="#0b0f17" stroke="url(#copperGrad)" stroke-width="2.6"/>
+              <path d="M230 120 L278 140 V177 C278 210 257 234 230 246 C203 234 182 210 182 177 V140 L230 120 Z" fill="url(#shieldGlow)"/>
+              <path d="M210 182 L224 196 L252 164" stroke="#fbbf24" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="190" cy="72" r="5" fill="#f59e0b"/>
+              <circle cx="335" cy="188" r="4.5" fill="#f59e0b"/>
+              <text x="28" y="294" fill="#94a3b8" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" letter-spacing="1.4">SHINGLE · CLAY TILE · TPO FLAT · STANDING SEAM</text>
+            </svg>
+          </div>
+          <div class="hero-card-meta">
+            <div class="meta-chip"><span class="meta-chip__label">Service Footprint</span><span class="meta-chip__val">Greater LA &amp; Orange County</span></div>
+            <div class="meta-chip"><span class="meta-chip__label">Hours of Operation</span><span class="meta-chip__val">Mon-Sat · 7:00 AM Start</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Verified Trust Metrics">
+      <div class="container">
+        <div class="trust-grid" data-reveal>
+          <div class="stat-box"><div class="stat-value" data-counter="rating">5.0</div><div class="stat-label">Verified Star Rating</div></div>
+          <div class="stat-box"><div class="stat-value" data-counter="reviews">47</div><div class="stat-label">Verified Customer Reviews</div></div>
+          <div class="stat-box"><div class="stat-value" data-counter="hours">7am-7pm</div><div class="stat-label">Mon-Fri (Sat 7am-5pm)</div></div>
+          <div class="stat-box"><div class="stat-value">Free</div><div class="stat-label">On-Site Leak Inspections</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="triage-section" id="triage">
+      <div class="container">
+        <span class="section-kicker" data-reveal>Interactive Roof Assessment</span>
+        <h2 class="section-title" data-reveal>Roof Issue Triage Selector</h2>
+        <p class="section-lead" data-reveal>
+          Pinpoint what your roof needs in seconds. Select your issue, roof material, and timeline to update your inspection plan and pre-fill your quote request below.
+        </p>
+
+        <div class="triage-shell">
+          <div class="triage-controls" data-reveal>
+            <div>
+              <div class="triage-group-label"><span>1. What are you seeing?</span><span class="triage-step-num">Issue Type</span></div>
+              <div class="triage-options" role="group" aria-label="Issue Type">
+                <button type="button" class="triage-btn is-active" data-group="issue" data-value="Active Rain Leak"><span>Active Rain Leak</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="issue" data-value="Missing/Damaged Shingles or Tile"><span>Missing/Damaged Shingles or Tile</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="issue" data-value="Flat/TPO Commercial Roof"><span>Flat/TPO Commercial Roof</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="issue" data-value="Pre-Purchase Inspection"><span>Pre-Purchase Inspection</span><span class="triage-dot" aria-hidden="true"></span></button>
+              </div>
+            </div>
+
+            <div>
+              <div class="triage-group-label"><span>2. Roof Material</span><span class="triage-step-num">Surface System</span></div>
+              <div class="triage-options" role="group" aria-label="Roof Material">
+                <button type="button" class="triage-btn is-active" data-group="material" data-value="Shingle"><span>Shingle</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="material" data-value="Clay/Concrete Tile"><span>Clay/Concrete Tile</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="material" data-value="Flat TPO/Torch"><span>Flat TPO/Torch</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="material" data-value="Standing Seam Metal"><span>Standing Seam Metal</span><span class="triage-dot" aria-hidden="true"></span></button>
+              </div>
+            </div>
+
+            <div>
+              <div class="triage-group-label"><span>3. Scheduling Urgency</span><span class="triage-step-num">Timeline</span></div>
+              <div class="triage-options triage-options--3" role="group" aria-label="Urgency">
+                <button type="button" class="triage-btn is-active" data-group="urgency" data-value="Emergency Leak"><span>Emergency Leak</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="urgency" data-value="This Week"><span>This Week</span><span class="triage-dot" aria-hidden="true"></span></button>
+                <button type="button" class="triage-btn" data-group="urgency" data-value="Planning Ahead"><span>Planning Ahead</span><span class="triage-dot" aria-hidden="true"></span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="triage-result" aria-live="polite" data-reveal style="--reveal-delay: 120ms;">
+            <span class="response-badge" id="triageBadge">Priority Leak Dispatch</span>
+            <h3 id="triageHeading">Roof Leak Detection &amp; Repair</h3>
+            <p class="triage-summary-text" id="triageAdvice">
+              Targeted moisture tracing around flashing, skylights, valleys, and penetrations on your shingle roof, paired with immediate leak-stop repair recommendations.
+            </p>
+            <ul class="triage-specs">
+              <li><span>Selected Issue</span><strong id="specIssue">Active Rain Leak</strong></li>
+              <li><span>Roof Material</span><strong id="specMaterial">Shingle</strong></li>
+              <li><span>Urgency</span><strong id="specUrgency">Emergency Leak</strong></li>
+              <li><span>Inspection Fee</span><strong>$0 Free Estimate</strong></li>
+            </ul>
+            <div class="triage-actions">
+              <a href="#quote" class="btn btn-primary">Use This Selection in Quote Form</a>
+              <a href="tel:+12133158715" class="btn btn-secondary">Speak With Roofing Team Now</a>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
     <section id="services">
       <div class="container">
-        <div class="section-head">
-          <h2>Services We Provide</h2>
-          <p>Direct local work from No Leaks Roofing Company across Los Angeles &amp; Tustin, CA.</p>
-        </div>
-        <div class="grid">
-          
-        <article class="card">
-          <div class="card-num">01</div>
-          <h3>Roof Leak Detection &amp; Repair</h3>
-          <p>Fast roof leak pinpointing and repair around flashing, skylights, chimneys, and storm-damaged shingles.</p>
-        </article>
+        <span class="section-kicker" data-reveal>Core Capabilities</span>
+        <h2 class="section-title" data-reveal>Residential &amp; Commercial Roofing Services</h2>
+        <p class="section-lead" data-reveal>
+          Click any service below to pre-select it for your free estimate across Los Angeles, Tustin, and surrounding Orange County neighborhoods.
+        </p>
 
-        <article class="card">
-          <div class="card-num">02</div>
-          <h3>Shingle, Tile &amp; Metal Roofing</h3>
-          <p>Full installations and replacements for asphalt shingles, clay tile, and standing seam metal roofs.</p>
-        </article>
+        <div class="services-grid">
+          <article class="service-card" data-service-card data-issue-map="Active Rain Leak" data-reveal>
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+              <h3>Roof Leak Detection &amp; Repair</h3>
+              <p>Fast roof leak pinpointing and repair around flashing, skylights, chimneys, and storm-damaged shingles.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-tag">Pinpoint Diagnostics</span>
+              <button type="button" class="btn btn-secondary btn-sm select-service-btn" data-select-issue="Active Rain Leak">Select for Quote</button>
+            </div>
+          </article>
 
-        <article class="card">
-          <div class="card-num">03</div>
-          <h3>Flat Roof TPO &amp; Torch Systems</h3>
-          <p>Commercial and residential flat roofing repairs, torch-down installations, and waterproof PVC/TPO membranes.</p>
-        </article>
+          <article class="service-card" data-service-card data-issue-map="Missing/Damaged Shingles or Tile" data-reveal style="--reveal-delay: 80ms;">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 10.5L12 3l9 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 10v10h14V10" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+              <h3>Shingle, Tile &amp; Metal Roofing</h3>
+              <p>Full installations and replacements for asphalt shingles, clay tile, and standing seam metal roofs.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-tag">Install &amp; Replace</span>
+              <button type="button" class="btn btn-secondary btn-sm select-service-btn" data-select-issue="Missing/Damaged Shingles or Tile">Select for Quote</button>
+            </div>
+          </article>
 
-        <article class="card">
-          <div class="card-num">04</div>
-          <h3>Home Buyer Roof Inspections</h3>
-          <p>Detailed roof condition assessments and preventative maintenance reports before closing or winter rainstorms.</p>
-        </article>
+          <article class="service-card" data-service-card data-issue-map="Flat/TPO Commercial Roof" data-reveal style="--reveal-delay: 140ms;">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 11h18" stroke="currentColor" stroke-width="2"/></svg></div>
+              <h3>Flat Roof TPO &amp; Torch Systems</h3>
+              <p>Commercial and residential flat roofing repairs, torch-down installations, and waterproof PVC/TPO membranes.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-tag">Low-Slope &amp; Commercial</span>
+              <button type="button" class="btn btn-secondary btn-sm select-service-btn" data-select-issue="Flat/TPO Commercial Roof">Select for Quote</button>
+            </div>
+          </article>
+
+          <article class="service-card" data-service-card data-issue-map="Pre-Purchase Inspection" data-reveal style="--reveal-delay: 200ms;">
+            <div class="service-top">
+              <div class="service-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+              <h3>Home Buyer Roof Inspections</h3>
+              <p>Detailed roof condition assessments and preventative maintenance reports before closing or winter rainstorms.</p>
+            </div>
+            <div class="service-footer">
+              <span class="service-tag">Pre-Closing Reports</span>
+              <button type="button" class="btn btn-secondary btn-sm select-service-btn" data-select-issue="Pre-Purchase Inspection">Select for Quote</button>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="quote" style="background:#ffffff; border-top:1px solid var(--border);">
-      <div class="container split">
-        <div class="info-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Contact &amp; Service Area</h2>
-            <p>Reach out directly by phone or email for availability and upfront estimates.</p>
+    <section id="process">
+      <div class="container">
+        <span class="section-kicker" data-reveal>Simple Process</span>
+        <h2 class="section-title" data-reveal>How It Works</h2>
+        <p class="section-lead" data-reveal>Clear communication from your first call to a dry, watertight roof.</p>
+
+        <div class="timeline-grid">
+          <div class="timeline-step" data-reveal>
+            <div class="step-badge">1</div>
+            <h3>Free Roof Inspection</h3>
+            <p>Call (213) 315-8715 or submit the quote form. We inspect flashing, valleys, underlayment, or flat membranes to locate the true leak source.</p>
           </div>
-          <div class="info-row">
-            <span class="info-label">Business</span>
-            <span class="info-val">No Leaks Roofing Company</span>
+          <div class="timeline-step" data-reveal style="--reveal-delay: 100ms;">
+            <div class="step-badge">2</div>
+            <h3>Clear Scope &amp; Estimate</h3>
+            <p>You receive a straightforward breakdown of repair vs. replacement options matched to your shingle, clay tile, metal, or TPO/torch system.</p>
           </div>
-          <div class="info-row">
-            <span class="info-label">Phone</span>
-            <a class="info-val" href="tel:2133158715">(213) 315-8715</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Email</span>
-            <a class="info-val" href="mailto:noleaksroofingla@gmail.com">noleaksroofingla@gmail.com</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Service Area</span>
-            <span class="info-val">Los Angeles &amp; Tustin, CA &amp; surrounding communities</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Hours</span>
-            <span class="info-val">Mon-Fri: 7:00 AM - 7:00 PM | Sat: 7:00 AM - 5:00 PM</span>
+          <div class="timeline-step" data-reveal style="--reveal-delay: 180ms;">
+            <div class="step-badge">3</div>
+            <h3>Licensed &amp; Bonded Execution</h3>
+            <p>Our licensed, insured, and fully bonded crew completes the job cleanly and leaves your residential or commercial property protected.</p>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="form-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Request an Estimate</h2>
-            <p>Tell us what you need and we will follow up promptly.</p>
+    <section class="faq-section" id="faq">
+      <div class="container faq-layout">
+        <div data-reveal>
+          <span class="section-kicker">Common Questions</span>
+          <h2 class="section-title">Straight Answers Before We Climb Up</h2>
+          <p class="section-lead">Have an active leak or planning a roof assessment in Los Angeles or Orange County? Here is what property owners ask most.</p>
+        </div>
+
+        <div class="faq-list" data-reveal style="--reveal-delay: 90ms;">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true"><span>Do you charge for roof leak inspections?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p class="faq-answer">No. No Leaks Roofing Company provides free leak inspections for residential and commercial properties across Los Angeles, Tustin, and surrounding areas, along with a clear scope of repair options.</p></div></div>
           </div>
-          <form id="quote-form">
-            <label for="q-name">Your Name</label>
-            <input id="q-name" name="name" type="text" required placeholder="Jane Smith">
-            <label for="q-phone">Phone Number</label>
-            <input id="q-phone" name="phone" type="tel" required placeholder="(555) 123-4567">
-            <label for="q-service">Service Needed</label>
-            <select id="q-service" name="service">
-              <option value="Roof Leak Detection &amp; Repair">Roof Leak Detection &amp; Repair</option>
-<option value="Shingle, Tile &amp; Metal Roofing">Shingle, Tile &amp; Metal Roofing</option>
-<option value="Flat Roof TPO &amp; Torch Systems">Flat Roof TPO &amp; Torch Systems</option>
-<option value="Home Buyer Roof Inspections">Home Buyer Roof Inspections</option>
-            </select>
-            <label for="q-notes">Project Details</label>
-            <textarea id="q-notes" name="notes" rows="3" placeholder="Address, preferred day, or brief details..."></textarea>
-            <button class="btn btn-primary" type="submit" style="width:100%;">Send Quote Request</button>
-            <p class="form-status" id="quote-status" aria-live="polite"></p>
-          </form>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>Can you fix an active leak without replacing the entire roof?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p class="faq-answer">Yes, when the surrounding roof system is still sound. Many leaks start around flashing, skylights, chimneys, or localized storm damage and can be resolved with targeted repairs rather than a full tear-off.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>What flat and low-slope roofing systems do you work on?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p class="faq-answer">We handle both residential and commercial flat roofs, including waterproof TPO and PVC membranes as well as torch-down systems, diagnosing seam separations, ponding areas, and parapet flashing issues.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>What is included in a Home Buyer Roof Inspection?</span><span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-panel"><div class="faq-panel-inner"><p class="faq-answer">We perform a thorough roof condition assessment covering shingles, tiles, metal panels, flat membranes, flashing, and drainage points so you have an accurate preventative maintenance report before closing or winter rain.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote">
+      <div class="container">
+        <span class="section-kicker" data-reveal>Request Your Free Estimate</span>
+        <h2 class="section-title" data-reveal>Schedule a Free Leak Inspection or Roof Quote</h2>
+        <p class="section-lead" data-reveal>Your selections from the Roof Issue Triage Selector or Services cards automatically populate below.</p>
+
+        <div class="quote-grid">
+          <div class="contact-panel" data-reveal>
+            <div>
+              <h3 style="font-family: var(--font-display); font-size: 1.5rem; margin: 0 0 8px;">Direct Dispatch &amp; Office Info</h3>
+              <p style="margin: 0; color: var(--ivory-muted); font-size: 0.94rem;">Serving homeowners, property managers, and commercial buildings across Los Angeles &amp; Tustin, CA.</p>
+
+              <div class="contact-list">
+                <div class="contact-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <div><small>Phone</small><a href="tel:+12133158715">(213) 315-8715</a></div>
+                </div>
+                <div class="contact-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <div><small>Email</small><a href="mailto:noleaksroofingla@gmail.com">noleaksroofingla@gmail.com</a></div>
+                </div>
+                <div class="contact-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  <div><small>Hours</small><strong>Mon-Fri: 7:00 AM - 7:00 PM | Sat: 7:00 AM - 5:00 PM</strong></div>
+                </div>
+                <div class="contact-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg>
+                  <div><small>Service Area</small><strong>Los Angeles &amp; Tustin, CA (Greater LA &amp; OC)</strong></div>
+                </div>
+              </div>
+            </div>
+            <div style="padding-top: 16px; border-top: 1px solid var(--border-subtle); font-size: 0.86rem; color: var(--ivory-muted);">
+              Rated <strong style="color: var(--copper-bright);">5.0 stars</strong> across <strong style="color: var(--ivory);">47 verified reviews</strong> · Licensed, Insured &amp; Bonded.
+            </div>
+          </div>
+
+          <div class="quote-form-card" data-reveal style="--reveal-delay: 100ms;">
+            <form id="quoteForm">
+              <div class="form-grid">
+                <div class="field"><label for="qName">Your Name</label><input type="text" id="qName" name="name" placeholder="Full name" required></div>
+                <div class="field"><label for="qPhone">Phone Number</label><input type="tel" id="qPhone" name="phone" placeholder="(213) 000-0000" required></div>
+                <div class="field"><label for="qCity">City / Neighborhood</label><input type="text" id="qCity" name="city" placeholder="Los Angeles, Tustin, or nearby city" required></div>
+                <div class="field">
+                  <label for="qUrgency">Urgency</label>
+                  <select id="qUrgency" name="urgency">
+                    <option value="Emergency Leak">Emergency Leak</option>
+                    <option value="This Week">This Week</option>
+                    <option value="Planning Ahead">Planning Ahead</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="qIssue">Roof Service / Issue</label>
+                  <select id="qIssue" name="issue">
+                    <option value="Active Rain Leak">Active Rain Leak (Leak Detection &amp; Repair)</option>
+                    <option value="Missing/Damaged Shingles or Tile">Missing/Damaged Shingles or Tile</option>
+                    <option value="Flat/TPO Commercial Roof">Flat/TPO Commercial Roof</option>
+                    <option value="Pre-Purchase Inspection">Pre-Purchase Inspection</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="qMaterial">Roof Material</label>
+                  <select id="qMaterial" name="material">
+                    <option value="Shingle">Shingle</option>
+                    <option value="Clay/Concrete Tile">Clay/Concrete Tile</option>
+                    <option value="Flat TPO/Torch">Flat TPO/Torch</option>
+                    <option value="Standing Seam Metal">Standing Seam Metal</option>
+                  </select>
+                </div>
+                <div class="field field--full">
+                  <label for="qNotes">Project Details</label>
+                  <textarea id="qNotes" name="notes" placeholder="Describe where you noticed moisture, missing tiles/shingles, or inspection timing..."></textarea>
+                </div>
+              </div>
+              <div class="form-footer">
+                <span class="form-note">Opens your email client pre-addressed to noleaksroofingla@gmail.com</span>
+                <button type="submit" class="btn btn-primary">Send Free Quote Request</button>
+              </div>
+            </form>
+
+            <div class="form-confirmation" id="formConfirmation" role="status" aria-live="polite">
+              <strong style="color: var(--success);">Quote summary prepared for noleaksroofingla@gmail.com.</strong>
+              <p style="margin: 6px 0 0; color: var(--ivory-muted);">If your email app did not open automatically, click below to launch it, copy your request details, or call us directly at (213) 315-8715.</p>
+              <div class="form-confirmation-actions">
+                <a href="mailto:noleaksroofingla@gmail.com" id="manualMailtoLink" class="btn btn-primary btn-sm">Open Email App</a>
+                <button type="button" id="copySummaryBtn" class="btn btn-secondary btn-sm">Copy Request Details</button>
+                <a href="tel:+12133158715" class="btn btn-secondary btn-sm">Call (213) 315-8715</a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="preview-banner">
-    <strong>Custom preview prepared for No Leaks Roofing Company.</strong> Ready to connect to your own domain with zero monthly platform fees.
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <strong style="font-family: var(--font-display); font-size: 1.1rem;">No Leaks Roofing Company</strong>
+          <div style="font-size: 0.86rem; color: var(--slate-muted); margin-top: 4px;">Los Angeles &amp; Tustin, CA · (213) 315-8715 · noleaksroofingla@gmail.com</div>
+        </div>
+        <div style="font-size: 0.85rem; color: var(--ivory-muted);">Mon-Fri: 7:00 AM - 7:00 PM | Sat: 7:00 AM - 5:00 PM</div>
+      </div>
+      <div class="footer-banner">
+        Custom starting preview designed for No Leaks Roofing Company. Ready to customize with your real job photos, logo, and domain.
+      </div>
+    </div>
   </footer>
+
+  <div class="mobile-cta-bar" aria-label="Quick Mobile Actions">
+    <a href="tel:+12133158715" class="btn btn-secondary">Call (213) 315-8715</a>
+    <a href="#quote" class="btn btn-primary">Free Inspection</a>
+  </div>
 
   <script>
     (function () {
-      var form = document.getElementById('quote-form');
-      var status = document.getElementById('quote-status');
-      if (!form) return;
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('q-name').value.trim();
-        var phone = document.getElementById('q-phone').value.trim();
-        var service = document.getElementById('q-service').value;
-        var notes = document.getElementById('q-notes').value.trim();
-        var subject = encodeURIComponent('Quote Request from ' + name + ' (' + service + ')');
-        var body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nService: ' + service + '\nDetails: ' + notes);
-        window.location.href = 'mailto:noleaksroofingla@gmail.com?subject=' + subject + '&body=' + body;
-        status.textContent = 'Opening your email app to send this quote request directly to No Leaks Roofing Company.';
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const progressBar = document.getElementById('scrollProgressBar');
+      const header = document.getElementById('siteHeader');
+      let ticking = false;
+
+      function updateScrollUI() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        if (progressBar) progressBar.style.transform = 'scaleX(' + Math.min(1, Math.max(0, scrollTop / maxScroll)).toFixed(4) + ')';
+        if (header) header.classList.toggle('is-scrolled', scrollTop > 28);
+        ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { window.requestAnimationFrame(updateScrollUI); ticking = true; }
+      }, { passive: true });
+      updateScrollUI();
+
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if (reducedMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        const revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+        revealEls.forEach(function (el) { revealObserver.observe(el); });
+      }
+
+      const counterEls = document.querySelectorAll('[data-counter]');
+      function animateCounter(el) {
+        const kind = el.getAttribute('data-counter');
+        if (reducedMotion) {
+          el.textContent = kind === 'rating' ? '5.0' : kind === 'reviews' ? '47' : '7am-7pm';
+          return;
+        }
+        const duration = 900, start = performance.now();
+        function frame(now) {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          if (kind === 'rating') el.textContent = (5.0 * eased).toFixed(1);
+          else if (kind === 'reviews') el.textContent = String(Math.round(47 * eased));
+          else if (kind === 'hours') { const hr = Math.max(1, Math.round(7 * eased)); el.textContent = hr + 'am-' + hr + 'pm'; }
+          if (t < 1) requestAnimationFrame(frame);
+          else el.textContent = kind === 'rating' ? '5.0' : kind === 'reviews' ? '47' : '7am-7pm';
+        }
+        requestAnimationFrame(frame);
+      }
+      if ('IntersectionObserver' in window && !reducedMotion) {
+        const counterObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { animateCounter(entry.target); observer.unobserve(entry.target); }
+          });
+        }, { threshold: 0.35 });
+        counterEls.forEach(function (el) { counterObserver.observe(el); });
+      } else {
+        counterEls.forEach(animateCounter);
+      }
+
+      const serviceCards = document.querySelectorAll('[data-service-card]');
+      serviceCards.forEach(function (card) {
+        card.addEventListener('pointermove', function (e) {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (((e.clientX - rect.left) / rect.width) * 100).toFixed(1) + '%');
+          card.style.setProperty('--my', (((e.clientY - rect.top) / rect.height) * 100).toFixed(1) + '%');
+        });
       });
+
+      const triageState = { issue: 'Active Rain Leak', material: 'Shingle', urgency: 'Emergency Leak' };
+      const issueProfiles = {
+        'Active Rain Leak': {
+          title: 'Roof Leak Detection & Repair',
+          advice: 'Targeted moisture tracing around flashing, skylights, chimneys, and storm-damaged sections on your {{mat}} roof, with priority leak-stop repair.',
+          badgeEmergency: 'Priority Leak Dispatch', badgeStandard: 'Free Leak Inspection'
+        },
+        'Missing/Damaged Shingles or Tile': {
+          title: 'Shingle, Tile & Metal Roofing',
+          advice: 'Detailed structural evaluation for missing or weathered {{mat}} sections, matching repair vs. full replacement options cleanly.',
+          badgeEmergency: 'Storm Damage Assessment', badgeStandard: 'Repair & Replacement Quote'
+        },
+        'Flat/TPO Commercial Roof': {
+          title: 'Flat Roof TPO & Torch Systems',
+          advice: 'Low-slope seam, drainage, and waterproof membrane inspection tailored to {{mat}} residential and commercial roofs.',
+          badgeEmergency: 'Urgent Flat-Roof Check', badgeStandard: 'Commercial & Flat Quote'
+        },
+        'Pre-Purchase Inspection': {
+          title: 'Home Buyer Roof Inspections',
+          advice: 'Comprehensive {{mat}} condition assessment and preventative maintenance report prepared before escrow closing or winter rainstorms.',
+          badgeEmergency: 'Fast Escrow Turnaround', badgeStandard: 'Buyer Inspection Report'
+        }
+      };
+
+      const badgeEl = document.getElementById('triageBadge');
+      const headingEl = document.getElementById('triageHeading');
+      const adviceEl = document.getElementById('triageAdvice');
+      const specIssueEl = document.getElementById('specIssue');
+      const specMaterialEl = document.getElementById('specMaterial');
+      const specUrgencyEl = document.getElementById('specUrgency');
+      const qIssue = document.getElementById('qIssue');
+      const qMaterial = document.getElementById('qMaterial');
+      const qUrgency = document.getElementById('qUrgency');
+      const qNotes = document.getElementById('qNotes');
+      let userEditedNotes = false;
+
+      if (qNotes) qNotes.addEventListener('input', function () { userEditedNotes = qNotes.value.trim().length > 0; });
+
+      function syncTriageUI() {
+        document.querySelectorAll('.triage-btn').forEach(function (btn) {
+          btn.classList.toggle('is-active', triageState[btn.getAttribute('data-group')] === btn.getAttribute('data-value'));
+        });
+        const profile = issueProfiles[triageState.issue];
+        if (badgeEl) badgeEl.textContent = triageState.urgency === 'Emergency Leak' ? profile.badgeEmergency : profile.badgeStandard;
+        if (headingEl) headingEl.textContent = profile.title;
+        if (adviceEl) adviceEl.textContent = profile.advice.replace('{{mat}}', triageState.material.toLowerCase());
+        if (specIssueEl) specIssueEl.textContent = triageState.issue;
+        if (specMaterialEl) specMaterialEl.textContent = triageState.material;
+        if (specUrgencyEl) specUrgencyEl.textContent = triageState.urgency;
+        if (qIssue) qIssue.value = triageState.issue;
+        if (qMaterial) qMaterial.value = triageState.material;
+        if (qUrgency) qUrgency.value = triageState.urgency;
+        if (qNotes && !userEditedNotes) {
+          qNotes.value = 'Selected via Roof Triage: ' + triageState.issue + ' | Material: ' + triageState.material + ' | Urgency: ' + triageState.urgency + '. Please contact me to schedule a free inspection.';
+        }
+        serviceCards.forEach(function (card) {
+          card.classList.toggle('is-selected', card.getAttribute('data-issue-map') === triageState.issue);
+        });
+      }
+
+      document.querySelectorAll('.triage-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          triageState[btn.getAttribute('data-group')] = btn.getAttribute('data-value');
+          syncTriageUI();
+        });
+      });
+      document.querySelectorAll('.select-service-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const issueVal = btn.getAttribute('data-select-issue');
+          triageState.issue = issueVal;
+          if (issueVal === 'Flat/TPO Commercial Roof') triageState.material = 'Flat TPO/Torch';
+          syncTriageUI();
+          const quoteSec = document.getElementById('quote');
+          if (quoteSec) quoteSec.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+        });
+      });
+      if (qIssue) qIssue.addEventListener('change', function () { triageState.issue = qIssue.value; syncTriageUI(); });
+      if (qMaterial) qMaterial.addEventListener('change', function () { triageState.material = qMaterial.value; syncTriageUI(); });
+      if (qUrgency) qUrgency.addEventListener('change', function () { triageState.urgency = qUrgency.value; syncTriageUI(); });
+      syncTriageUI();
+
+      const faqItems = document.querySelectorAll('.faq-item');
+      faqItems.forEach(function (item) {
+        const trigger = item.querySelector('.faq-trigger');
+        trigger.addEventListener('click', function () {
+          const willOpen = !item.classList.contains('is-open');
+          faqItems.forEach(function (other) {
+            other.classList.remove('is-open');
+            other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+          });
+          if (willOpen) { item.classList.add('is-open'); trigger.setAttribute('aria-expanded', 'true'); }
+        });
+      });
+
+      const quoteForm = document.getElementById('quoteForm');
+      const confirmation = document.getElementById('formConfirmation');
+      const manualMailtoLink = document.getElementById('manualMailtoLink');
+      const copySummaryBtn = document.getElementById('copySummaryBtn');
+      let lastPlainSummary = '';
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('qName').value.trim();
+          const phone = document.getElementById('qPhone').value.trim();
+          const city = document.getElementById('qCity').value.trim();
+          const subject = 'Free Roof Inspection Request: ' + qIssue.value + ' (' + city + ')';
+          lastPlainSummary = [
+            'Name: ' + name,
+            'Phone: ' + phone,
+            'City / Neighborhood: ' + city,
+            'Service / Issue: ' + qIssue.value,
+            'Roof Material: ' + qMaterial.value,
+            'Urgency: ' + qUrgency.value,
+            'Details: ' + (qNotes.value.trim() || 'Requesting a free leak inspection and estimate.')
+          ].join('\n');
+          const mailtoHref = 'mailto:noleaksroofingla@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastPlainSummary);
+          if (manualMailtoLink) manualMailtoLink.setAttribute('href', mailtoHref);
+          if (confirmation) confirmation.classList.add('is-visible');
+          window.location.href = mailtoHref;
+        });
+      }
+      if (copySummaryBtn) {
+        copySummaryBtn.addEventListener('click', function () {
+          if (!lastPlainSummary || !navigator.clipboard) return;
+          navigator.clipboard.writeText(lastPlainSummary).then(function () {
+            copySummaryBtn.textContent = 'Copied to Clipboard';
+            setTimeout(function () { copySummaryBtn.textContent = 'Copy Request Details'; }, 2200);
+          });
+        });
+      }
     })();
   </script>
 </body>

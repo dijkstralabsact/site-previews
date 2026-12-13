@@ -4,418 +4,1027 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Old York Pressure Washing | Soft Washing &amp; Exterior Cleaning in Burlington &amp; Mercer County, NJ</title>
-  <meta name="description" content="Old York Pressure Washing provides soft washing &amp; exterior cleaning in Burlington &amp; Mercer County, NJ. Call (609) 667-6408 or request a fast free quote online.">
+  <meta name="description" content="Safe low-pressure soft washing and exterior cleaning across Central and South Jersey without risking siding damage. Serving Burlington &amp; Mercer County, NJ. Call or text (609) 667-6408.">
   <meta name="robots" content="noindex, nofollow">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Old York Pressure Washing","description":"Soft Washing & Exterior Cleaning serving Burlington & Mercer County, NJ. Safe low-pressure soft washing and exterior cleaning across Central and South Jersey without risking siding damage.","telephone":"(609) 667-6408","email":"Oldyorkpressurewashing@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Burlington & Mercer County","addressRegion":"NJ"},"areaServed":"Burlington & Mercer County, NJ","openingHours":"Mon-Sat: 8:00 AM - 6:00 PM"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Old York Pressure Washing",
+    "description": "Soft Washing & Exterior Cleaning. Safe low-pressure soft washing and exterior cleaning across Central and South Jersey without risking siding damage.",
+    "telephone": "(609) 667-6408",
+    "email": "Oldyorkpressurewashing@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Burlington & Mercer County",
+      "addressRegion": "NJ",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      "Burlington County, NJ",
+      "Mercer County, NJ"
+    ],
+    "openingHours": "Mo-Sa 08:00-18:00",
+    "priceRange": "$$"
+  }
+  </script>
   <style>
-    :root {
-      --accent: #0369a1;
-      --accent-dark: #004d85;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+    :root{
+      --navy-950:#071426;--navy-900:#0e223d;--navy-800:#163256;--navy-700:#1e4270;
+      --aqua-400:#38bdf8;--aqua-500:#0ea5e9;--aqua-600:#0284c7;--aqua-700:#0369a1;
+      --day-bg:#f4f9ff;--day-surface:#ffffff;--day-soft:#eaf3fd;
+      --ink-dark:#071426;--ink-muted:#475569;--ink-light:#f8fafc;--ink-light-muted:#cbd5e1;
+      --border-light:#d7e5f5;--border-dark:rgba(148,197,255,.16);
+      --r-sm:10px;--r-md:16px;--r-lg:22px;
+      --ease:cubic-bezier(0.22,1,0.36,1);
+      --shadow-card:0 18px 42px -24px rgba(7,20,38,.25);
+      --shadow-navy:0 24px 56px -24px rgba(2,12,27,.72);
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: var(--ink);
-      background: var(--bg);
-      line-height: 1.55;
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink-dark);background:var(--day-bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    h1,h2,h3,h4,.brand-name{font-family:"Sora",system-ui,sans-serif;letter-spacing:-.025em}
+    a{color:inherit}
+    :focus-visible{outline:3px solid var(--aqua-400);outline-offset:2px}
+    .scroll-progress{position:fixed;top:0;left:0;width:100%;height:3px;z-index:100;pointer-events:none;background:rgba(14,165,233,.14)}
+    .scroll-progress-bar{width:100%;height:100%;transform-origin:left center;transform:scaleX(0);background:linear-gradient(90deg,var(--aqua-500),var(--aqua-400),#7dd3fc);will-change:transform}
+    .container{width:100%;max-width:1140px;margin:0 auto;padding:0 22px}
+
+    /* Sticky glassmorphic header */
+    .site-header{position:sticky;top:0;z-index:60;background:rgba(7,20,38,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--border-dark);transition:background .3s var(--ease),box-shadow .3s var(--ease)}
+    .site-header.is-scrolled{background:rgba(7,20,38,.96);box-shadow:0 12px 32px -16px rgba(2,12,27,.7)}
+    .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;transition:min-height .3s var(--ease)}
+    .site-header.is-scrolled .nav-wrap{min-height:62px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink-light);flex-shrink:0}
+    .brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--aqua-500),var(--navy-700));border:1px solid rgba(56,189,248,.45);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(14,165,233,.65);transition:transform .25s var(--ease)}
+    .brand:hover .brand-mark{transform:scale(1.04)}
+    .brand-name{display:block;font-size:1.02rem;font-weight:700;line-height:1.15}
+    .brand-sub{display:block;font-size:.72rem;font-weight:600;color:var(--aqua-400);letter-spacing:.04em;text-transform:uppercase;margin-top:2px}
+    .nav-links{display:flex;align-items:center;gap:22px;list-style:none;margin:0;padding:0}
+    .nav-links a{color:var(--ink-light-muted);text-decoration:none;font-size:.9rem;font-weight:600;transition:color .2s ease}
+    .nav-links a:hover{color:#fff}
+    .nav-actions{display:flex;align-items:center;gap:10px}
+
+    /* Buttons */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:11px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:.93rem;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .22s var(--ease),background .2s ease,border-color .2s ease,box-shadow .22s ease;white-space:nowrap}
+    .btn:active{transform:scale(.98)}
+    .btn-aqua{background:linear-gradient(135deg,var(--aqua-400),var(--aqua-500));color:var(--navy-950);box-shadow:0 10px 26px -10px rgba(56,189,248,.72)}
+    .btn-aqua:hover{background:linear-gradient(135deg,#7dd3fc,var(--aqua-400));transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(56,189,248,.85)}
+    .btn-navy{background:var(--navy-900);color:#fff;border-color:rgba(56,189,248,.28)}
+    .btn-navy:hover{background:var(--navy-800);transform:translateY(-2px)}
+    .btn-glass{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(148,197,255,.28)}
+    .btn-glass:hover{background:rgba(255,255,255,.14);border-color:var(--aqua-400);transform:translateY(-2px)}
+    .btn-sm{padding:9px 14px;font-size:.85rem;border-radius:9px}
+
+    /* Hero */
+    .hero{position:relative;padding:66px 0 70px;background:radial-gradient(920px 460px at 84% 12%,rgba(14,165,233,.22),transparent 60%),radial-gradient(700px 420px at 10% 90%,rgba(56,189,248,.12),transparent 65%),linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 62%,#0b1c33 100%);color:var(--ink-light);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:36px;align-items:center}
+    .pulse-pill{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border-radius:999px;background:rgba(14,165,233,.14);border:1px solid rgba(56,189,248,.38);color:#bae6fd;font-size:.82rem;font-weight:700;margin-bottom:20px}
+    .pulse-dot{width:9px;height:9px;border-radius:50%;background:var(--aqua-400);box-shadow:0 0 0 0 rgba(56,189,248,.7);animation:pulseRing 2.1s infinite}
+    @keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(56,189,248,.75)}70%{box-shadow:0 0 0 10px rgba(56,189,248,0)}100%{box-shadow:0 0 0 0 rgba(56,189,248,0)}}
+    .hero h1{margin:0 0 18px;font-size:clamp(2.1rem,4.4vw,3.35rem);line-height:1.09;color:#fff}
+    .hero h1 .accent{background:linear-gradient(120deg,#e0f2fe,var(--aqua-400));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-sub{margin:0 0 28px;font-size:clamp(1.02rem,1.5vw,1.16rem);color:var(--ink-light-muted);max-width:58ch}
+    .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:18px;font-size:.88rem;color:#bae6fd;font-weight:600}
+    .hero-meta span{display:inline-flex;align-items:center;gap:7px}
+
+    /* Hero right panel */
+    .hero-panel{position:relative;background:linear-gradient(165deg,rgba(22,50,86,.86),rgba(14,34,61,.94));border:1px solid rgba(56,189,248,.25);border-radius:var(--r-lg);padding:26px;box-shadow:var(--shadow-navy);overflow:hidden}
+    .hero-panel-badge{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--aqua-400);margin-bottom:10px}
+    .hero-panel h2{margin:0 0 14px;font-size:1.25rem;color:#fff}
+    .hero-checklist{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:12px}
+    .hero-checklist li{display:flex;align-items:flex-start;gap:10px;font-size:.93rem;color:#e2e8f0}
+    .check-ico{width:22px;height:22px;border-radius:6px;background:rgba(56,189,248,.16);border:1px solid rgba(56,189,248,.4);color:var(--aqua-400);display:grid;place-items:center;flex-shrink:0;margin-top:2px}
+    .hero-contact-box{background:rgba(7,20,38,.65);border:1px solid var(--border-dark);border-radius:var(--r-sm);padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .hero-contact-box small{display:block;color:var(--ink-light-muted);font-size:.76rem}
+    .hero-contact-box strong{font-size:1.04rem;color:#fff}
+
+    /* Trust strip */
+    .trust-strip{background:var(--day-surface);border-bottom:1px solid var(--border-light);padding:20px 0}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .trust-item{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:var(--r-sm);background:var(--day-bg);border:1px solid var(--border-light)}
+    .trust-icon{width:38px;height:38px;border-radius:10px;background:rgba(14,165,233,.12);color:var(--aqua-700);display:grid;place-items:center;flex-shrink:0}
+    .trust-item strong{display:block;font-size:.88rem;color:var(--ink-dark);line-height:1.2}
+    .trust-item span{display:block;font-size:.78rem;color:var(--ink-muted)}
+
+    /* Bands */
+    section.band{padding:76px 0}
+    section.band-navy{background:linear-gradient(180deg,var(--navy-950) 0%,var(--navy-900) 100%);color:var(--ink-light)}
+    section.band-day{background:var(--day-bg);color:var(--ink-dark)}
+    section.band-white{background:var(--day-surface);color:var(--ink-dark)}
+    .section-head{max-width:680px;margin-bottom:34px}
+    .section-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--aqua-600);margin-bottom:10px}
+    .band-navy .section-eyebrow{color:var(--aqua-400)}
+    .section-head h2{margin:0 0 12px;font-size:clamp(1.65rem,3.2vw,2.35rem);line-height:1.15}
+    .section-head p{margin:0;color:var(--ink-muted);font-size:1.02rem}
+    .band-navy .section-head p{color:var(--ink-light-muted)}
+
+    /* Spotlight sheen */
+    .spotlight-card{position:relative;--mx:50%;--my:50%;overflow:hidden}
+    .spotlight-card::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(56,189,248,.15),transparent 60%);opacity:0;transition:opacity .3s ease;pointer-events:none}
+    .spotlight-card:hover::before{opacity:1}
+
+    /* Before/After Visualizer */
+    .visualizer-shell{background:var(--day-surface);border:1px solid var(--border-light);border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow-card)}
+    .visualizer-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px}
+    .visualizer-presets{display:flex;flex-wrap:wrap;gap:8px}
+    .preset-btn{padding:7px 13px;border-radius:999px;border:1px solid var(--border-light);background:var(--day-bg);color:var(--ink-dark);font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;transition:all .2s ease}
+    .preset-btn:hover,.preset-btn.is-active{background:var(--navy-900);color:#fff;border-color:var(--navy-900)}
+    .ba-stage{position:relative;width:100%;aspect-ratio:16/9;min-height:260px;border-radius:var(--r-md);overflow:hidden;border:1px solid #bfd7f0;background:#0e223d;user-select:none;touch-action:pan-y;--split:52%}
+    .ba-layer{position:absolute;inset:0;width:100%;height:100%}
+    .ba-layer svg{display:block;width:100%;height:100%}
+    .ba-before{z-index:2;clip-path:inset(0 calc(100% - var(--split)) 0 0);will-change:clip-path}
+    .ba-after{z-index:1}
+    .ba-tag{position:absolute;top:14px;z-index:4;padding:6px 12px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;pointer-events:none;backdrop-filter:blur(8px)}
+    .ba-tag-before{left:14px;background:rgba(7,20,38,.82);color:#fde68a;border:1px solid rgba(253,230,138,.3)}
+    .ba-tag-after{right:14px;background:rgba(7,20,38,.82);color:#7dd3fc;border:1px solid rgba(56,189,248,.45)}
+    .ba-divider{position:absolute;top:0;bottom:0;left:var(--split);width:3px;transform:translateX(-50%);background:#fff;box-shadow:0 0 0 1px rgba(7,20,38,.25),0 0 18px rgba(56,189,248,.7);z-index:5;pointer-events:none}
+    .ba-handle{position:absolute;top:50%;left:var(--split);transform:translate(-50%,-50%);z-index:6;width:48px;height:48px;border-radius:50%;border:3px solid #fff;background:linear-gradient(135deg,var(--aqua-500),var(--navy-900));color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px rgba(7,20,38,.5);cursor:ew-resize;touch-action:none}
+    .ba-range-row{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:.82rem;font-weight:700;color:var(--ink-muted)}
+    .ba-range{flex:1;accent-color:var(--aqua-600);cursor:pointer}
+
+    /* Surface Multi-Picker */
+    .surface-picker{margin-top:24px;padding-top:22px;border-top:1px solid var(--border-light);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+    .surface-picker-title{font-size:.98rem;font-weight:800;margin:0 0 4px;color:var(--ink-dark)}
+    .surface-picker-sub{margin:0 0 14px;font-size:.88rem;color:var(--ink-muted)}
+    .surface-chips{display:flex;flex-wrap:wrap;gap:10px}
+    .surface-chip{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:12px;border:1.5px solid var(--border-light);background:var(--day-bg);color:var(--ink-dark);font-family:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .2s var(--ease)}
+    .surface-chip:hover{border-color:var(--aqua-500);transform:translateY(-1px)}
+    .surface-chip.is-selected{background:var(--navy-900);color:#fff;border-color:var(--navy-900);box-shadow:0 8px 20px -10px rgba(7,20,38,.55)}
+    .chip-dot{width:18px;height:18px;border-radius:6px;border:1.5px solid #94a3b8;display:grid;place-items:center;font-size:.72rem;line-height:1}
+    .surface-chip.is-selected .chip-dot{background:var(--aqua-400);border-color:var(--aqua-400);color:var(--navy-950)}
+    .surface-cta-box{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+    .surface-count{font-size:.82rem;font-weight:700;color:var(--aqua-700)}
+
+    /* Services */
+    .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .service-card{background:rgba(255,255,255,.04);border:1px solid var(--border-dark);border-radius:var(--r-md);padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .28s var(--ease),border-color .25s ease,background .25s ease}
+    .service-card:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.45);background:rgba(255,255,255,.065)}
+    .service-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .service-icon{width:46px;height:46px;border-radius:12px;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.35);color:var(--aqua-400);display:grid;place-items:center;flex-shrink:0}
+    .service-tag{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#7dd3fc;background:rgba(14,165,233,.12);padding:5px 10px;border-radius:999px}
+    .service-card h3{margin:0;font-size:1.18rem;color:#fff}
+    .service-card p{margin:0;color:var(--ink-light-muted);font-size:.95rem;flex:1}
+    .service-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:1px solid var(--border-dark);font-size:.84rem;color:#bae6fd}
+    .service-add-btn{background:transparent;border:1px solid rgba(56,189,248,.4);color:var(--aqua-400);border-radius:8px;padding:7px 12px;font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;transition:all .2s ease}
+    .service-add-btn:hover,.service-add-btn.is-added{background:var(--aqua-400);color:var(--navy-950)}
+
+    /* Process */
+    .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .step-card{background:var(--day-surface);border:1px solid var(--border-light);border-radius:var(--r-md);padding:26px;box-shadow:var(--shadow-card);transition:transform .28s var(--ease),border-color .25s ease}
+    .step-card:hover{transform:translateY(-4px);border-color:var(--aqua-500)}
+    .step-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:11px;background:var(--navy-900);color:var(--aqua-400);font-family:"Sora",sans-serif;font-weight:800;font-size:1rem;margin-bottom:16px}
+    .step-card h3{margin:0 0 10px;font-size:1.12rem;color:var(--ink-dark)}
+    .step-card p{margin:0;font-size:.94rem;color:var(--ink-muted)}
+
+    /* FAQ */
+    .faq-list{display:grid;gap:12px;max-width:860px}
+    .faq-item{background:var(--day-bg);border:1px solid var(--border-light);border-radius:var(--r-md);overflow:hidden;transition:border-color .2s ease,background .2s ease}
+    .faq-item.is-open{background:var(--day-surface);border-color:var(--aqua-500);box-shadow:0 14px 32px -22px rgba(7,20,38,.35)}
+    .faq-trigger{width:100%;background:transparent;border:0;padding:20px 22px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-family:"Sora",sans-serif;font-size:1.02rem;font-weight:700;color:var(--ink-dark)}
+    .faq-plus{width:28px;height:28px;border-radius:8px;background:var(--day-soft);color:var(--aqua-700);display:grid;place-items:center;flex-shrink:0;font-size:1.15rem;line-height:1;transition:transform .28s var(--ease),background .2s ease,color .2s ease}
+    .faq-item.is-open .faq-plus{transform:rotate(45deg);background:var(--navy-900);color:var(--aqua-400)}
+    .faq-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .32s var(--ease)}
+    .faq-item.is-open .faq-panel{grid-template-rows:1fr}
+    .faq-inner{overflow:hidden}
+    .faq-inner p{margin:0;padding:0 22px 20px;color:var(--ink-muted);font-size:.95rem}
+
+    /* Quote + Contact */
+    .quote-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:28px;align-items:start}
+    .contact-card{background:rgba(255,255,255,.05);border:1px solid var(--border-dark);border-radius:var(--r-lg);padding:28px;display:grid;gap:20px}
+    .contact-row{display:flex;align-items:flex-start;gap:14px}
+    .contact-ico{width:42px;height:42px;border-radius:11px;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.35);color:var(--aqua-400);display:grid;place-items:center;flex-shrink:0}
+    .contact-row small{display:block;color:var(--ink-light-muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+    .contact-row a,.contact-row strong{color:#fff;text-decoration:none;font-size:1rem;font-weight:700;word-break:break-word}
+    .contact-row a:hover{color:var(--aqua-400)}
+    .quote-form-card{background:var(--day-surface);color:var(--ink-dark);border-radius:var(--r-lg);padding:28px;box-shadow:var(--shadow-navy)}
+    .quote-form-card h3{margin:0 0 6px;font-size:1.32rem}
+    .quote-form-card>p{margin:0 0 18px;font-size:.92rem;color:var(--ink-muted)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .form-field{display:flex;flex-direction:column;gap:6px}
+    .form-field.full{grid-column:1/-1}
+    .form-field label{font-size:.83rem;font-weight:700;color:var(--ink-dark)}
+    .form-field input,.form-field select,.form-field textarea{width:100%;padding:11px 13px;border-radius:10px;border:1.5px solid var(--border-light);background:var(--day-bg);color:var(--ink-dark);font-family:inherit;font-size:.94rem;transition:border-color .2s ease,background .2s ease}
+    .form-field input:focus,.form-field select:focus,.form-field textarea:focus{outline:none;border-color:var(--aqua-500);background:#fff}
+    .form-surfaces{display:flex;flex-wrap:wrap;gap:8px}
+    .form-surface-pill{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--border-light);background:var(--day-bg);font-size:.84rem;font-weight:700;cursor:pointer;user-select:none;transition:all .18s ease}
+    .form-surface-pill input{accent-color:var(--aqua-600);margin:0;width:15px;height:15px}
+    .form-surface-pill.is-checked{background:#e0f2fe;border-color:var(--aqua-600);color:var(--navy-950)}
+    .quote-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .quote-status{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#e0f2fe;border:1px solid #7dd3fc;color:var(--navy-950);font-size:.88rem}
+    .quote-status.is-visible{display:block}
+    .quote-status-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+
+    /* Footer */
+    .site-footer{background:#040d1a;color:var(--ink-light-muted);border-top:1px solid var(--border-dark);padding:36px 0 40px}
+    .footer-preview-banner{background:rgba(14,165,233,.12);border:1px solid rgba(56,189,248,.28);border-radius:var(--r-md);padding:16px 20px;color:#e0f2fe;font-size:.92rem;font-weight:600;margin-bottom:24px;text-align:center}
+    .footer-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:.85rem}
+
+    /* Mobile bottom bar */
+    .mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:80;background:rgba(7,20,38,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(56,189,248,.28);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));gap:10px}
+    .mobile-bar .btn{flex:1;padding:12px 10px;font-size:.86rem}
+
+    /* Reveals */
+    [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--delay,0ms)}
+    [data-reveal].is-visible{opacity:1;transform:translateY(0)}
+
+    @media(max-width:960px){
+      .hero-grid,.quote-grid,.surface-picker{grid-template-columns:1fr}
+      .surface-cta-box{align-items:flex-start}
+      .trust-grid{grid-template-columns:repeat(2,1fr)}
+      .process-grid{grid-template-columns:1fr}
     }
-    .container {
-      width: 100%;
-      max-width: 1040px;
-      margin: 0 auto;
-      padding: 0 20px;
+    @media(max-width:767px){
+      body{padding-bottom:72px}
+      .nav-links,.nav-hide-mobile{display:none}
+      .hero{padding:46px 0 54px}
+      section.band{padding:56px 0}
+      .services-grid,.trust-grid,.form-grid{grid-template-columns:1fr}
+      .visualizer-shell,.quote-form-card,.contact-card{padding:20px}
+      .ba-stage{aspect-ratio:4/3}
+      .mobile-bar{display:flex}
     }
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      min-height: 68px;
-    }
-    .brand {
-      font-weight: 800;
-      font-size: 1.05rem;
-      letter-spacing: -0.02em;
-      color: var(--ink);
-      text-decoration: none;
-    }
-    .brand small {
-      display: block;
-      font-weight: 600;
-      font-size: 0.72rem;
-      color: var(--muted);
-      letter-spacing: 0.02em;
-      text-transform: uppercase;
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 18px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: background 0.15s ease, transform 0.15s ease;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      transform: translateY(-1px);
-    }
-    .btn-outline {
-      background: #ffffff;
-      color: var(--ink);
-      border-color: var(--border);
-    }
-    .btn-outline:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .hero {
-      padding: 56px 0 44px;
-      background: linear-gradient(160deg, #0f172a 0%, #1e293b 100%);
-      color: #ffffff;
-    }
-    .trust-pill {
-      display: inline-block;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      font-size: 0.82rem;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .hero h1 {
-      margin: 0 0 14px;
-      font-size: clamp(1.9rem, 4.4vw, 3rem);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      max-width: 780px;
-    }
-    .hero p.lead {
-      margin: 0 0 26px;
-      color: #cbd5e1;
-      font-size: 1.08rem;
-      max-width: 660px;
-    }
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-    .highlights {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 26px;
-      color: #e2e8f0;
-      font-size: 0.92rem;
-      font-weight: 500;
-    }
-    .highlights .check {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 800;
-      margin-right: 6px;
-      font-size: 0.8rem;
-    }
-    section {
-      padding: 52px 0;
-    }
-    .section-head {
-      margin-bottom: 28px;
-    }
-    .section-head h2 {
-      margin: 0 0 8px;
-      font-size: 1.65rem;
-      letter-spacing: -0.02em;
-    }
-    .section-head p {
-      margin: 0;
-      color: var(--muted);
-      max-width: 620px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .card-num {
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .card h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-    }
-    .card p {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-    .split {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-      align-items: start;
-    }
-    .info-box, .form-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 26px;
-    }
-    .info-row {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .info-row:last-child { border-bottom: none; }
-    .info-label {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 700;
-      margin-bottom: 3px;
-    }
-    .info-val {
-      font-weight: 600;
-      color: var(--ink);
-      text-decoration: none;
-      word-break: break-word;
-    }
-    label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-      color: var(--ink);
-    }
-    input, select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font: inherit;
-      font-size: 0.94rem;
-      margin-bottom: 14px;
-      background: #ffffff;
-    }
-    input:focus, select:focus, textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-    .form-status {
-      margin-top: 10px;
-      font-size: 0.88rem;
-      color: var(--accent-dark);
-      font-weight: 600;
-    }
-    .preview-banner {
-      background: #0f172a;
-      color: #e2e8f0;
-      padding: 16px 20px;
-      font-size: 0.88rem;
-      text-align: center;
-      border-top: 3px solid var(--accent);
-    }
-    .preview-banner strong { color: #ffffff; }
-    @media (max-width: 600px) {
-      .nav-actions .btn-outline { display: none; }
-      .hero { padding: 40px 0 34px; }
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .pulse-dot{animation:none}
+      [data-reveal]{opacity:1;transform:none;transition:none}
+      *,*::before,*::after{transition-duration:.01ms !important}
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#">
-        Old York Pressure Washing
-        <small>Soft Washing &amp; Exterior Cleaning | Burlington &amp; Mercer County, NJ</small>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Old York Pressure Washing home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.5C12 2.5 5.5 10 5.5 14.5a6.5 6.5 0 0 0 13 0C18.5 10 12 2.5 12 2.5z"/>
+            <path d="M9.5 15.2a2.8 2.8 0 0 0 2.8 2.3" stroke="#7dd3fc"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-name">Old York Pressure Washing</span>
+          <span class="brand-sub">Burlington &amp; Mercer County, NJ</span>
+        </span>
       </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#visualizer">Before &amp; After</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
       <div class="nav-actions">
-        <a class="btn btn-outline" href="#quote">Free Quote</a>
-        <a class="btn btn-primary" href="tel:6096676408">Call (609) 667-6408</a>
+        <a href="tel:+16096676408" class="btn btn-glass btn-sm nav-hide-mobile">Call / Text (609) 667-6408</a>
+        <a href="#quote" class="btn btn-aqua btn-sm">Free Estimate</a>
       </div>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <section class="hero">
-      <div class="container">
-        <span class="trust-pill">Serving Burlington &amp; Mercer County, NJ</span>
-        <h1>Trusted Soft Washing &amp; Exterior Cleaning in Burlington &amp; Mercer County, NJ</h1>
-        <p class="lead">Safe low-pressure soft washing and exterior cleaning across Central and South Jersey without risking siding damage.</p>
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="tel:6096676408">Call (609) 667-6408</a>
-          <a class="btn btn-outline" href="#quote">Request a Free Quote</a>
+      <div class="container hero-grid">
+        <div>
+          <div class="pulse-pill" data-reveal>
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Now Booking in Burlington &amp; Mercer County
+          </div>
+          <h1 data-reveal style="--delay:70ms;">
+            Restore Your Home's Curb Appeal <span class="accent">Without Siding Damage</span>
+          </h1>
+          <p class="hero-sub" data-reveal style="--delay:140ms;">
+            Safe low-pressure soft washing and exterior cleaning across Central and South Jersey without risking siding damage.
+          </p>
+          <div class="hero-ctas" data-reveal style="--delay:210ms;">
+            <a href="tel:+16096676408" class="btn btn-aqua">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Call or Text (609) 667-6408
+            </a>
+            <a href="#visualizer" class="btn btn-glass">Preview Soft-Wash Results</a>
+          </div>
+          <div class="hero-meta" data-reveal style="--delay:280ms;">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              Mon-Sat: 8:00 AM - 6:00 PM
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Central &amp; South Jersey
+            </span>
+          </div>
         </div>
-        <ul class="highlights">
-          <li><span class="check" aria-hidden="true">+</span> Damage-Free Soft Washing</li>
-<li><span class="check" aria-hidden="true">+</span> Call or Text for Fast Estimates</li>
-<li><span class="check" aria-hidden="true">+</span> Locally Owned in NJ</li>
-        </ul>
+
+        <aside class="hero-panel spotlight-card" data-reveal style="--delay:160ms;" aria-label="Service highlights">
+          <span class="hero-panel-badge">Soft Washing &amp; Exterior Cleaning</span>
+          <h2>Built Around Gentle, Thorough Care</h2>
+          <ul class="hero-checklist">
+            <li>
+              <span class="check-ico" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>Damage-Free Soft Washing:</strong> Low-pressure rinsing protects vinyl laps, stucco, brick, and painted trim.</span>
+            </li>
+            <li>
+              <span class="check-ico" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>Call or Text for Fast Estimates:</strong> Straightforward property quotes without pushy sales visits.</span>
+            </li>
+            <li>
+              <span class="check-ico" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>Locally Owned in NJ:</strong> Serving homeowners across Burlington &amp; Mercer County.</span>
+            </li>
+          </ul>
+          <div class="hero-contact-box">
+            <div>
+              <small>Direct Call or Text</small>
+              <strong>(609) 667-6408</strong>
+            </div>
+            <a href="#quote" class="btn btn-aqua btn-sm">Build Estimate</a>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <section id="services">
-      <div class="container">
-        <div class="section-head">
-          <h2>Services We Provide</h2>
-          <p>Direct local work from Old York Pressure Washing across Burlington &amp; Mercer County, NJ.</p>
+    <section class="trust-strip" aria-label="Core service guarantees">
+      <div class="container trust-grid">
+        <div class="trust-item" data-reveal>
+          <span class="trust-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <div><strong>Damage-Free Soft Washing</strong><span>Safe on vinyl, stucco &amp; paint</span></div>
         </div>
-        <div class="grid">
-          
-        <article class="card">
-          <div class="card-num">01</div>
-          <h3>Low-Pressure House Soft Washing</h3>
-          <p>Gently clears green algae, mildew, and grime from vinyl, stucco, brick, and painted siding.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">02</div>
-          <h3>Driveway, Sidewalk &amp; Paver Wash</h3>
-          <p>Deep surface cleaning that lifts dark weathering and tire marks from concrete and walkways.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">03</div>
-          <h3>Deck, Fence &amp; Patio Restoration</h3>
-          <p>Safe washing for back patios, wood decks, and vinyl fencing before spring and summer gatherings.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-num">04</div>
-          <h3>Custom Property Estimates</h3>
-          <p>Straightforward pricing by phone or text with flexible seasonal scheduling.</p>
-        </article>
+        <div class="trust-item" data-reveal style="--delay:60ms;">
+          <span class="trust-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <div><strong>Call or Text for Fast Estimates</strong><span>(609) 667-6408 direct line</span></div>
+        </div>
+        <div class="trust-item" data-reveal style="--delay:120ms;">
+          <span class="trust-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+          <div><strong>Locally Owned in NJ</strong><span>Burlington &amp; Mercer County</span></div>
+        </div>
+        <div class="trust-item" data-reveal style="--delay:180ms;">
+          <span class="trust-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          <div><strong>Flexible Scheduling</strong><span>Mon-Sat: 8:00 AM - 6:00 PM</span></div>
         </div>
       </div>
     </section>
 
-    <section id="quote" style="background:#ffffff; border-top:1px solid var(--border);">
-      <div class="container split">
-        <div class="info-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Contact &amp; Service Area</h2>
-            <p>Reach out directly by phone or email for availability and upfront estimates.</p>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Business</span>
-            <span class="info-val">Old York Pressure Washing</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Phone</span>
-            <a class="info-val" href="tel:6096676408">(609) 667-6408</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Email</span>
-            <a class="info-val" href="mailto:Oldyorkpressurewashing@gmail.com">Oldyorkpressurewashing@gmail.com</a>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Service Area</span>
-            <span class="info-val">Burlington &amp; Mercer County, NJ &amp; surrounding communities</span>
-          </div>
-          <div class="info-row">
-            <span class="info-label">Hours</span>
-            <span class="info-val">Mon-Sat: 8:00 AM - 6:00 PM</span>
-          </div>
+    <section class="band band-day" id="visualizer">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-eyebrow">Interactive Soft-Wash Preview</span>
+          <h2>Drag to Compare Before &amp; After Soft Washing</h2>
+          <p>Slide across the siding and concrete walkway below to see how low-pressure soft washing clears green algae and dark weathering, then tap your property surfaces to start your quote.</p>
         </div>
 
-        <div class="form-box">
-          <div class="section-head" style="margin-bottom:16px;">
-            <h2>Request an Estimate</h2>
-            <p>Tell us what you need and we will follow up promptly.</p>
+        <div class="visualizer-shell" data-reveal style="--delay:90ms;">
+          <div class="visualizer-top">
+            <strong style="font-size:.94rem;">Interactive Siding &amp; Concrete Comparison</strong>
+            <div class="visualizer-presets" role="group" aria-label="Comparison split presets">
+              <button type="button" class="preset-btn" data-preset="85">Mostly Before</button>
+              <button type="button" class="preset-btn is-active" data-preset="52">50 / 50 Split</button>
+              <button type="button" class="preset-btn" data-preset="15">Mostly After</button>
+            </div>
           </div>
-          <form id="quote-form">
-            <label for="q-name">Your Name</label>
-            <input id="q-name" name="name" type="text" required placeholder="Jane Smith">
-            <label for="q-phone">Phone Number</label>
-            <input id="q-phone" name="phone" type="tel" required placeholder="(555) 123-4567">
-            <label for="q-service">Service Needed</label>
-            <select id="q-service" name="service">
-              <option value="Low-Pressure House Soft Washing">Low-Pressure House Soft Washing</option>
-<option value="Driveway, Sidewalk &amp; Paver Wash">Driveway, Sidewalk &amp; Paver Wash</option>
-<option value="Deck, Fence &amp; Patio Restoration">Deck, Fence &amp; Patio Restoration</option>
-<option value="Custom Property Estimates">Custom Property Estimates</option>
-            </select>
-            <label for="q-notes">Project Details</label>
-            <textarea id="q-notes" name="notes" rows="3" placeholder="Address, preferred day, or brief details..."></textarea>
-            <button class="btn btn-primary" type="submit" style="width:100%;">Send Quote Request</button>
-            <p class="form-status" id="quote-status" aria-live="polite"></p>
+
+          <div class="ba-stage" id="baStage">
+            <span class="ba-tag ba-tag-before">Before: Algae &amp; Grime</span>
+            <span class="ba-tag ba-tag-after">After: Soft-Washed Clean</span>
+
+            <!-- AFTER LAYER -->
+            <div class="ba-layer ba-after" aria-hidden="true">
+              <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="skyClean" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="55%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#f0f9ff"/></linearGradient>
+                  <linearGradient id="lawnClean" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4ade80"/><stop offset="100%" stop-color="#16a34a"/></linearGradient>
+                  <linearGradient id="driveClean" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e2e8f0"/><stop offset="100%" stop-color="#f8fafc"/></linearGradient>
+                  <pattern id="sidingCleanPat" width="24" height="22" patternUnits="userSpaceOnUse"><rect width="24" height="22" fill="#ffffff"/><line x1="0" y1="21" x2="24" y2="21" stroke="#e2e8f0" stroke-width="1.5"/></pattern>
+                </defs>
+                <rect width="960" height="540" fill="url(#skyClean)"/>
+                <circle cx="805" cy="92" r="52" fill="#ffffff" opacity="0.45"/>
+                <path d="M0 365 Q110 315 220 355 T460 350 T720 345 T960 360 L960 400 L0 400 Z" fill="#86efac" opacity="0.65"/>
+                <rect x="0" y="380" width="960" height="160" fill="url(#lawnClean)"/>
+                <polygon points="150,540 310,382 470,382 420,540" fill="url(#driveClean)" stroke="#cbd5e1" stroke-width="2"/>
+                <line x1="252" y1="438" x2="452" y2="438" stroke="#cbd5e1" stroke-width="2"/>
+                <line x1="204" y1="488" x2="436" y2="488" stroke="#cbd5e1" stroke-width="2"/>
+                <polygon points="485,540 505,382 595,382 645,540" fill="url(#driveClean)" stroke="#cbd5e1" stroke-width="2"/>
+                <line x1="497" y1="438" x2="613" y2="438" stroke="#cbd5e1" stroke-width="2"/>
+                <line x1="491" y1="488" x2="629" y2="488" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="175" y="195" width="245" height="187" fill="url(#sidingCleanPat)" stroke="#cbd5e1" stroke-width="2"/>
+                <rect x="420" y="135" width="380" height="247" fill="url(#sidingCleanPat)" stroke="#cbd5e1" stroke-width="2"/>
+                <polygon points="150,198 298,118 425,198" fill="#1e293b"/>
+                <polygon points="395,138 610,48 830,138" fill="#0f172a"/>
+                <rect x="160" y="192" width="265" height="9" rx="2" fill="#ffffff" stroke="#cbd5e1"/>
+                <rect x="405" y="133" width="415" height="10" rx="2" fill="#ffffff" stroke="#cbd5e1"/>
+                <rect x="414" y="143" width="8" height="238" fill="#f8fafc" stroke="#cbd5e1"/>
+                <rect x="210" y="236" width="175" height="146" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+                <line x1="210" y1="272" x2="385" y2="272" stroke="#e2e8f0" stroke-width="2"/>
+                <line x1="210" y1="308" x2="385" y2="308" stroke="#e2e8f0" stroke-width="2"/>
+                <line x1="210" y1="344" x2="385" y2="344" stroke="#e2e8f0" stroke-width="2"/>
+                <g fill="#bae6fd" stroke="#cbd5e1">
+                  <rect x="224" y="246" width="32" height="16" rx="2"/><rect x="262" y="246" width="32" height="16" rx="2"/><rect x="300" y="246" width="32" height="16" rx="2"/><rect x="338" y="246" width="32" height="16" rx="2"/>
+                </g>
+                <g>
+                  <rect x="454" y="168" width="22" height="72" fill="#0e223d"/><rect x="530" y="168" width="22" height="72" fill="#0e223d"/>
+                  <rect x="476" y="168" width="54" height="72" fill="#e0f2fe" stroke="#ffffff" stroke-width="4"/><line x1="503" y1="168" x2="503" y2="240" stroke="#ffffff" stroke-width="3"/><line x1="476" y1="204" x2="530" y2="204" stroke="#ffffff" stroke-width="3"/>
+                  <rect x="650" y="168" width="22" height="72" fill="#0e223d"/><rect x="726" y="168" width="22" height="72" fill="#0e223d"/>
+                  <rect x="672" y="168" width="54" height="72" fill="#e0f2fe" stroke="#ffffff" stroke-width="4"/><line x1="699" y1="168" x2="699" y2="240" stroke="#ffffff" stroke-width="3"/><line x1="672" y1="204" x2="726" y2="204" stroke="#ffffff" stroke-width="3"/>
+                  <rect x="650" y="274" width="22" height="76" fill="#0e223d"/><rect x="726" y="274" width="22" height="76" fill="#0e223d"/>
+                  <rect x="672" y="274" width="54" height="76" fill="#e0f2fe" stroke="#ffffff" stroke-width="4"/><line x1="699" y1="274" x2="699" y2="350" stroke="#ffffff" stroke-width="3"/><line x1="672" y1="312" x2="726" y2="312" stroke="#ffffff" stroke-width="3"/>
+                </g>
+                <polygon points="488,268 552,226 616,268" fill="#0f172a"/>
+                <rect x="492" y="268" width="120" height="8" fill="#ffffff"/>
+                <rect x="502" y="276" width="10" height="106" fill="#ffffff"/><rect x="592" y="276" width="10" height="106" fill="#ffffff"/>
+                <rect x="528" y="284" width="48" height="98" rx="2" fill="#0284c7" stroke="#ffffff" stroke-width="3"/>
+                <circle cx="568" cy="336" r="3" fill="#fde68a"/>
+                <g fill="#ffffff" opacity="0.9">
+                  <path d="M585 110 L588 118 L596 121 L588 124 L585 132 L582 124 L574 121 L582 118 Z"/>
+                  <path d="M760 205 L762 211 L768 213 L762 215 L760 221 L758 215 L752 213 L758 211 Z"/>
+                  <path d="M556 442 L559 449 L566 452 L559 455 L556 462 L553 455 L546 452 L553 449 Z"/>
+                </g>
+              </svg>
+            </div>
+
+            <!-- BEFORE LAYER -->
+            <div class="ba-layer ba-before" aria-hidden="true">
+              <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="skyDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#64748b"/><stop offset="60%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#cbd5e1"/></linearGradient>
+                  <linearGradient id="lawnDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4d7c0f"/><stop offset="100%" stop-color="#365314"/></linearGradient>
+                  <linearGradient id="driveDirty" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6b7268"/><stop offset="100%" stop-color="#52584f"/></linearGradient>
+                  <pattern id="sidingDirtyPat" width="24" height="22" patternUnits="userSpaceOnUse"><rect width="24" height="22" fill="#d8ddd3"/><line x1="0" y1="21" x2="24" y2="21" stroke="#b2baa9" stroke-width="1.5"/></pattern>
+                </defs>
+                <rect width="960" height="540" fill="url(#skyDirty)"/>
+                <path d="M0 365 Q110 315 220 355 T460 350 T720 345 T960 360 L960 400 L0 400 Z" fill="#4d7c0f" opacity="0.55"/>
+                <rect x="0" y="380" width="960" height="160" fill="url(#lawnDirty)"/>
+                <polygon points="150,540 310,382 470,382 420,540" fill="url(#driveDirty)" stroke="#3f463d" stroke-width="2"/>
+                <line x1="252" y1="438" x2="452" y2="438" stroke="#36412f" stroke-width="3"/>
+                <line x1="204" y1="488" x2="436" y2="488" stroke="#36412f" stroke-width="3"/>
+                <path d="M290 400 C278 440, 245 495, 222 536" stroke="#2f362d" stroke-width="18" fill="none" opacity="0.45"/>
+                <path d="M358 395 C342 440, 318 492, 296 536" stroke="#2f362d" stroke-width="18" fill="none" opacity="0.42"/>
+                <ellipse cx="385" cy="462" rx="38" ry="18" fill="#3f4d2b" opacity="0.5"/>
+                <polygon points="485,540 505,382 595,382 645,540" fill="url(#driveDirty)" stroke="#3f463d" stroke-width="2"/>
+                <ellipse cx="555" cy="445" rx="34" ry="22" fill="#3b4d28" opacity="0.55"/>
+                <ellipse cx="585" cy="508" rx="44" ry="20" fill="#2f3a24" opacity="0.52"/>
+                <rect x="175" y="195" width="245" height="187" fill="url(#sidingDirtyPat)" stroke="#94a398" stroke-width="2"/>
+                <rect x="420" y="135" width="380" height="247" fill="url(#sidingDirtyPat)" stroke="#94a398" stroke-width="2"/>
+                <g opacity="0.68">
+                  <path d="M180 202 C215 225, 195 295, 225 365 L178 378 Z" fill="#4d6b2b"/>
+                  <path d="M355 202 C380 245, 365 315, 415 375 L418 202 Z" fill="#3f5b24"/>
+                  <path d="M424 146 C460 190, 442 290, 468 374 L422 374 Z" fill="#4b6a2a"/>
+                  <path d="M555 144 C585 182, 575 215, 625 232 L635 144 Z" fill="#4f6d2e"/>
+                  <path d="M745 145 C772 205, 755 305, 795 375 L798 145 Z" fill="#3d5721"/>
+                  <ellipse cx="503" cy="252" rx="34" ry="12" fill="#3b4d24"/><ellipse cx="699" cy="252" rx="34" ry="12" fill="#3b4d24"/><ellipse cx="699" cy="362" rx="34" ry="12" fill="#3b4d24"/>
+                </g>
+                <polygon points="150,198 298,118 425,198" fill="#27302a"/>
+                <polygon points="395,138 610,48 830,138" fill="#1e2621"/>
+                <rect x="160" y="192" width="265" height="9" rx="2" fill="#a8b2a1" stroke="#6b7465"/>
+                <rect x="405" y="133" width="415" height="10" rx="2" fill="#a8b2a1" stroke="#6b7465"/>
+                <rect x="414" y="143" width="8" height="238" fill="#9ba594" stroke="#6b7465"/>
+                <rect x="210" y="236" width="175" height="146" rx="4" fill="#cfd5ca" stroke="#9aa396" stroke-width="2"/>
+                <ellipse cx="245" cy="355" rx="32" ry="18" fill="#4f6b2e" opacity="0.45"/><ellipse cx="350" cy="348" rx="28" ry="20" fill="#435c27" opacity="0.45"/>
+                <line x1="210" y1="272" x2="385" y2="272" stroke="#aab3a4" stroke-width="2"/><line x1="210" y1="308" x2="385" y2="308" stroke="#aab3a4" stroke-width="2"/><line x1="210" y1="344" x2="385" y2="344" stroke="#aab3a4" stroke-width="2"/>
+                <g fill="#7c8b80" stroke="#94a398">
+                  <rect x="224" y="246" width="32" height="16" rx="2"/><rect x="262" y="246" width="32" height="16" rx="2"/><rect x="300" y="246" width="32" height="16" rx="2"/><rect x="338" y="246" width="32" height="16" rx="2"/>
+                </g>
+                <g>
+                  <rect x="454" y="168" width="22" height="72" fill="#1e2923"/><rect x="530" y="168" width="22" height="72" fill="#1e2923"/>
+                  <rect x="476" y="168" width="54" height="72" fill="#849894" stroke="#bcc4b5" stroke-width="4"/><line x1="503" y1="168" x2="503" y2="240" stroke="#bcc4b5" stroke-width="3"/><line x1="476" y1="204" x2="530" y2="204" stroke="#bcc4b5" stroke-width="3"/>
+                  <rect x="650" y="168" width="22" height="72" fill="#1e2923"/><rect x="726" y="168" width="22" height="72" fill="#1e2923"/>
+                  <rect x="672" y="168" width="54" height="72" fill="#849894" stroke="#bcc4b5" stroke-width="4"/><line x1="699" y1="168" x2="699" y2="240" stroke="#bcc4b5" stroke-width="3"/><line x1="672" y1="204" x2="726" y2="204" stroke="#bcc4b5" stroke-width="3"/>
+                  <rect x="650" y="274" width="22" height="76" fill="#1e2923"/><rect x="726" y="274" width="22" height="76" fill="#1e2923"/>
+                  <rect x="672" y="274" width="54" height="76" fill="#849894" stroke="#bcc4b5" stroke-width="4"/><line x1="699" y1="274" x2="699" y2="350" stroke="#bcc4b5" stroke-width="3"/><line x1="672" y1="312" x2="726" y2="312" stroke="#bcc4b5" stroke-width="3"/>
+                </g>
+                <polygon points="488,268 552,226 616,268" fill="#1e2621"/>
+                <rect x="492" y="268" width="120" height="8" fill="#adb5a5"/>
+                <rect x="502" y="276" width="10" height="106" fill="#b7bfaf"/><rect x="592" y="276" width="10" height="106" fill="#b7bfaf"/>
+                <rect x="528" y="284" width="48" height="98" rx="2" fill="#1f4e68" stroke="#b7bfaf" stroke-width="3"/>
+                <circle cx="568" cy="336" r="3" fill="#ca8a04"/>
+              </svg>
+            </div>
+
+            <div class="ba-divider" aria-hidden="true"></div>
+            <button type="button" class="ba-handle" id="baHandle" aria-label="Drag left or right to compare before and after soft washing">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="8 7 3 12 8 17"/><polyline points="16 7 21 12 16 17"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="ba-range-row">
+            <span>Before</span>
+            <input type="range" min="0" max="100" value="52" class="ba-range" id="baRange" aria-label="Before and after comparison percentage">
+            <span>After</span>
+          </div>
+
+          <div class="surface-picker">
+            <div>
+              <h3 class="surface-picker-title">Select Your Surfaces to Pre-Fill an Estimate</h3>
+              <p class="surface-picker-sub">Tap one or more areas around your property. Your selections sync directly into the quote form below.</p>
+              <div class="surface-chips" id="surfaceChips">
+                <button type="button" class="surface-chip is-selected" data-surface="House Siding" aria-pressed="true"><span class="chip-dot" aria-hidden="true">&#10003;</span>House Siding</button>
+                <button type="button" class="surface-chip" data-surface="Driveway & Sidewalks" aria-pressed="false"><span class="chip-dot" aria-hidden="true">+</span>Driveway &amp; Sidewalks</button>
+                <button type="button" class="surface-chip" data-surface="Deck & Patio" aria-pressed="false"><span class="chip-dot" aria-hidden="true">+</span>Deck &amp; Patio</button>
+                <button type="button" class="surface-chip" data-surface="Fence" aria-pressed="false"><span class="chip-dot" aria-hidden="true">+</span>Fence</button>
+              </div>
+            </div>
+            <div class="surface-cta-box">
+              <span class="surface-count" id="surfaceSummary">1 surface selected: House Siding</span>
+              <a href="#quote" class="btn btn-navy" id="applySurfacesBtn">Get Estimate for Selected</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-navy" id="services">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-eyebrow">Exterior Cleaning Services</span>
+          <h2>Targeted Care for Every Exterior Surface</h2>
+          <p>Matched pressure and gentle soft-wash treatments built for Burlington &amp; Mercer County homes.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card spotlight-card" data-reveal>
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+              <span class="service-tag">Low-Pressure Soft Wash</span>
+            </div>
+            <h3>Low-Pressure House Soft Washing</h3>
+            <p>Gently clears green algae, mildew, and grime from vinyl, stucco, brick, and painted siding.</p>
+            <div class="service-foot">
+              <span>Vinyl, stucco, brick &amp; trim</span>
+              <button type="button" class="service-add-btn" data-add-surface="House Siding">+ Add to Quote</button>
+            </div>
+          </article>
+
+          <article class="service-card spotlight-card" data-reveal style="--delay:70ms;">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="21"/></svg></span>
+              <span class="service-tag">Surface Cleaning</span>
+            </div>
+            <h3>Driveway, Sidewalk &amp; Paver Wash</h3>
+            <p>Deep surface cleaning that lifts dark weathering and tire marks from concrete and walkways.</p>
+            <div class="service-foot">
+              <span>Concrete, walkways &amp; pavers</span>
+              <button type="button" class="service-add-btn" data-add-surface="Driveway & Sidewalks">+ Add to Quote</button>
+            </div>
+          </article>
+
+          <article class="service-card spotlight-card" data-reveal style="--delay:140ms;">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h16"/><path d="M6 20v-7l6-4 6 4v7"/><path d="M12 3v6"/></svg></span>
+              <span class="service-tag">Outdoor Living</span>
+            </div>
+            <h3>Deck, Fence &amp; Patio Restoration</h3>
+            <p>Safe washing for back patios, wood decks, and vinyl fencing before spring and summer gatherings.</p>
+            <div class="service-foot">
+              <span>Wood, composite &amp; vinyl fencing</span>
+              <button type="button" class="service-add-btn" data-add-surface="Deck & Patio">+ Add to Quote</button>
+            </div>
+          </article>
+
+          <article class="service-card spotlight-card" data-reveal style="--delay:210ms;">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+              <span class="service-tag">Fast Turnaround</span>
+            </div>
+            <h3>Custom Property Estimates</h3>
+            <p>Straightforward pricing by phone or text with flexible seasonal scheduling.</p>
+            <div class="service-foot">
+              <span>Call or text (609) 667-6408</span>
+              <a href="#quote" class="service-add-btn" style="text-decoration:none;">Request Quote</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-day" id="process">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-eyebrow">How It Works</span>
+          <h2>Simple 3-Step Soft Wash Process</h2>
+          <p>From your first call or text to a clean rinse, every visit is planned to protect your siding, landscaping, and schedule.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="step-card spotlight-card" data-reveal>
+            <div class="step-num">01</div>
+            <h3>Fast Estimate by Phone or Text</h3>
+            <p>Call or text (609) 667-6408 or submit your selected surfaces below. You get clear pricing and an appointment window that fits your week.</p>
+          </article>
+
+          <article class="step-card spotlight-card" data-reveal style="--delay:90ms;">
+            <div class="step-num">02</div>
+            <h3>Low-Pressure Soft Wash Treatment</h3>
+            <p>Delicate siding, trim, and fencing receive a gentle low-pressure wash that breaks down green algae and mildew without forcing water behind panels.</p>
+          </article>
+
+          <article class="step-card spotlight-card" data-reveal style="--delay:180ms;">
+            <div class="step-num">03</div>
+            <h3>Clean Rinse &amp; Surface Wash</h3>
+            <p>Concrete driveways and walkways get even surface cleaning, followed by a clean water rinse across your home and a final walkthrough check.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white" id="faq">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-eyebrow">Common Questions</span>
+          <h2>Soft Washing vs. High-Pressure Cleaning</h2>
+          <p>Answers to the most common questions Burlington &amp; Mercer County homeowners ask before booking.</p>
+        </div>
+
+        <div class="faq-list" data-reveal style="--delay:80ms;">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>What is the difference between soft washing and high-pressure washing?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-inner">
+              <p>High-pressure washing relies on strong water force, which works well on solid concrete but can dent vinyl, scar wood, or push water behind siding. Soft washing applies cleaning solutions at gentle garden-hose pressure so algae, mildew, and grime release cleanly without surface damage.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Is soft washing safe for vinyl siding, stucco, brick, and painted wood?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-inner">
+              <p>Yes. Low-pressure soft washing is built specifically for delicate exterior materials like vinyl, stucco, brick, and painted trim. It cleans around window seals, soffits, and gutters without stripping paint or dislodging mortar.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do you still use deeper cleaning power for concrete driveways and sidewalks?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-inner">
+              <p>Yes. Concrete driveways, sidewalks, and stone walkways hold onto dark weathering and tire marks that benefit from dedicated surface cleaning. Matching the method to each material gives you bright concrete without risking your siding.</p>
+            </div></div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I get a property estimate and book a time?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel"><div class="faq-inner">
+              <p>Call or text (609) 667-6408 Monday through Saturday from 8:00 AM to 6:00 PM, or use the quick quote builder below. Share the surfaces you want washed and your town in Burlington or Mercer County for a straightforward estimate.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-navy" id="quote">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-eyebrow">Free Estimate</span>
+          <h2>Ready for a Cleaner Exterior?</h2>
+          <p>Reach out directly by phone, text, or email for straightforward pricing in Burlington &amp; Mercer County.</p>
+        </div>
+
+        <div class="quote-grid">
+          <div class="contact-card" data-reveal>
+            <div class="contact-row">
+              <span class="contact-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><small>Call or Text</small><a href="tel:+16096676408">(609) 667-6408</a></div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+              <div><small>Email</small><a href="mailto:Oldyorkpressurewashing@gmail.com">Oldyorkpressurewashing@gmail.com</a></div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><small>Service Area</small><strong>Burlington &amp; Mercer County, NJ</strong></div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+              <div><small>Hours</small><strong>Mon-Sat: 8:00 AM - 6:00 PM</strong></div>
+            </div>
+          </div>
+
+          <form class="quote-form-card" id="quoteForm" data-reveal style="--delay:90ms;">
+            <h3>Request a Free Estimate</h3>
+            <p>Check the areas you want cleaned and send your request directly to Old York Pressure Washing.</p>
+
+            <div class="form-grid">
+              <div class="form-field full">
+                <label>Surfaces to Clean</label>
+                <div class="form-surfaces" id="formSurfaces">
+                  <label class="form-surface-pill is-checked"><input type="checkbox" name="surface" value="House Siding" checked><span>House Siding</span></label>
+                  <label class="form-surface-pill"><input type="checkbox" name="surface" value="Driveway & Sidewalks"><span>Driveway &amp; Sidewalks</span></label>
+                  <label class="form-surface-pill"><input type="checkbox" name="surface" value="Deck & Patio"><span>Deck &amp; Patio</span></label>
+                  <label class="form-surface-pill"><input type="checkbox" name="surface" value="Fence"><span>Fence</span></label>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="qName">Your Name</label>
+                <input type="text" id="qName" name="name" placeholder="First &amp; last name" required>
+              </div>
+              <div class="form-field">
+                <label for="qPhone">Phone Number (for Call or Text)</label>
+                <input type="tel" id="qPhone" name="phone" placeholder="(609) 555-0199" required>
+              </div>
+              <div class="form-field">
+                <label for="qCounty">County / Area</label>
+                <select id="qCounty" name="county">
+                  <option value="Burlington County, NJ">Burlington County, NJ</option>
+                  <option value="Mercer County, NJ">Mercer County, NJ</option>
+                  <option value="Central / South Jersey">Other Central / South NJ</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="qTown">Town or Neighborhood</label>
+                <input type="text" id="qTown" name="town" placeholder="e.g. Bordentown, Hamilton, Robbinsville">
+              </div>
+              <div class="form-field full">
+                <label for="qNotes">Project Notes (Optional)</label>
+                <textarea id="qNotes" name="notes" rows="3" placeholder="Tell us about green algae on siding, driveway size, deck/fence material, or preferred days."></textarea>
+              </div>
+            </div>
+
+            <div class="quote-actions">
+              <button type="submit" class="btn btn-aqua">Send Estimate Request</button>
+              <a href="tel:+16096676408" class="btn btn-navy">Call / Text (609) 667-6408</a>
+            </div>
+
+            <div class="quote-status" id="quoteStatus" role="status" aria-live="polite">
+              <div id="quoteStatusText"></div>
+              <div class="quote-status-actions">
+                <button type="button" class="btn btn-navy btn-sm" id="copyQuoteBtn">Copy Request Text</button>
+                <a href="sms:+16096676408" class="btn btn-aqua btn-sm" id="smsQuoteBtn">Open Text Message</a>
+              </div>
+            </div>
           </form>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="preview-banner">
-    <strong>Custom preview prepared for Old York Pressure Washing.</strong> Ready to connect to your own domain with zero monthly platform fees.
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-preview-banner">
+        Custom starting preview designed for Old York Pressure Washing. Ready to customize with your real job photos, logo, and domain.
+      </div>
+      <div class="footer-bottom">
+        <span><strong>Old York Pressure Washing</strong> | Soft Washing &amp; Exterior Cleaning in Burlington &amp; Mercer County, NJ</span>
+        <span>Mon-Sat: 8:00 AM - 6:00 PM | (609) 667-6408 | Oldyorkpressurewashing@gmail.com</span>
+      </div>
+    </div>
   </footer>
+
+  <div class="mobile-bar" aria-label="Quick contact actions">
+    <a href="tel:+16096676408" class="btn btn-glass">Call / Text (609) 667-6408</a>
+    <a href="#quote" class="btn btn-aqua">Free Quote</a>
+  </div>
 
   <script>
     (function () {
-      var form = document.getElementById('quote-form');
-      var status = document.getElementById('quote-status');
-      if (!form) return;
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var name = document.getElementById('q-name').value.trim();
-        var phone = document.getElementById('q-phone').value.trim();
-        var service = document.getElementById('q-service').value;
-        var notes = document.getElementById('q-notes').value.trim();
-        var subject = encodeURIComponent('Quote Request from ' + name + ' (' + service + ')');
-        var body = encodeURIComponent('Name: ' + name + '\nPhone: ' + phone + '\nService: ' + service + '\nDetails: ' + notes);
-        window.location.href = 'mailto:Oldyorkpressurewashing@gmail.com?subject=' + subject + '&body=' + body;
-        status.textContent = 'Opening your email app to send this quote request directly to Old York Pressure Washing.';
+      "use strict";
+      var header = document.getElementById("siteHeader");
+      var progressBar = document.getElementById("scrollProgressBar");
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var ticking = false;
+
+      function updateScrollUI() {
+        var scrollY = window.scrollY || window.pageYOffset || 0;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var progress = docHeight > 0 ? Math.min(1, Math.max(0, scrollY / docHeight)) : 0;
+        if (progressBar) progressBar.style.transform = "scaleX(" + progress.toFixed(4) + ")";
+        if (header) header.classList.toggle("is-scrolled", scrollY > 24);
+        ticking = false;
+      }
+
+      window.addEventListener("scroll", function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollUI);
+        }
+      }, { passive: true });
+      updateScrollUI();
+
+      /* Staggered scroll reveal */
+      var revealItems = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window && !reducedMotion) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+        revealItems.forEach(function (el) { io.observe(el); });
+      } else {
+        revealItems.forEach(function (el) { el.classList.add("is-visible"); });
+      }
+
+      /* Mouse-follow spotlight sheen */
+      document.querySelectorAll(".spotlight-card").forEach(function (card) {
+        card.addEventListener("pointermove", function (e) {
+          var rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", (((e.clientX - rect.left) / rect.width) * 100).toFixed(1) + "%");
+          card.style.setProperty("--my", (((e.clientY - rect.top) / rect.height) * 100).toFixed(1) + "%");
+        });
       });
+
+      /* Draggable Before/After Slider */
+      var baStage = document.getElementById("baStage");
+      var baHandle = document.getElementById("baHandle");
+      var baRange = document.getElementById("baRange");
+      var presetBtns = document.querySelectorAll(".preset-btn");
+      var dragging = false;
+
+      function setSplit(pct) {
+        var clamped = Math.min(100, Math.max(0, Number(pct)));
+        if (baStage) baStage.style.setProperty("--split", clamped + "%");
+        if (baRange) baRange.value = String(Math.round(clamped));
+        presetBtns.forEach(function (btn) {
+          btn.classList.toggle("is-active", Math.abs(Number(btn.dataset.preset) - clamped) < 2);
+        });
+      }
+
+      function pointerToSplit(clientX) {
+        if (!baStage) return;
+        var rect = baStage.getBoundingClientRect();
+        setSplit(((clientX - rect.left) / rect.width) * 100);
+      }
+
+      if (baStage && baHandle) {
+        baHandle.addEventListener("pointerdown", function (e) {
+          dragging = true;
+          if (baHandle.setPointerCapture) baHandle.setPointerCapture(e.pointerId);
+          pointerToSplit(e.clientX);
+        });
+        baStage.addEventListener("pointerdown", function (e) {
+          if (e.target === baHandle || baHandle.contains(e.target)) return;
+          dragging = true;
+          pointerToSplit(e.clientX);
+        });
+        window.addEventListener("pointermove", function (e) { if (dragging) pointerToSplit(e.clientX); });
+        window.addEventListener("pointerup", function () { dragging = false; });
+        window.addEventListener("pointercancel", function () { dragging = false; });
+        baHandle.addEventListener("keydown", function (e) {
+          var current = Number(baRange ? baRange.value : 52);
+          if (e.key === "ArrowLeft") { e.preventDefault(); setSplit(current - 5); }
+          else if (e.key === "ArrowRight") { e.preventDefault(); setSplit(current + 5); }
+        });
+      }
+      if (baRange) baRange.addEventListener("input", function () { setSplit(baRange.value); });
+      presetBtns.forEach(function (btn) { btn.addEventListener("click", function () { setSplit(btn.dataset.preset); }); });
+
+      /* Multi-Surface Selector Sync */
+      var selectedSurfaces = new Set(["House Siding"]);
+      var chips = document.querySelectorAll(".surface-chip");
+      var formPills = document.querySelectorAll("#formSurfaces .form-surface-pill");
+      var serviceAddBtns = document.querySelectorAll("[data-add-surface]");
+      var summaryEl = document.getElementById("surfaceSummary");
+
+      function syncSurfaces() {
+        var list = Array.from(selectedSurfaces);
+        chips.forEach(function (chip) {
+          var active = selectedSurfaces.has(chip.dataset.surface);
+          chip.classList.toggle("is-selected", active);
+          chip.setAttribute("aria-pressed", active ? "true" : "false");
+          var dot = chip.querySelector(".chip-dot");
+          if (dot) dot.innerHTML = active ? "&#10003;" : "+";
+        });
+        formPills.forEach(function (pill) {
+          var input = pill.querySelector("input");
+          if (!input) return;
+          var checked = selectedSurfaces.has(input.value);
+          input.checked = checked;
+          pill.classList.toggle("is-checked", checked);
+        });
+        serviceAddBtns.forEach(function (btn) {
+          var added = selectedSurfaces.has(btn.getAttribute("data-add-surface"));
+          btn.classList.toggle("is-added", added);
+          btn.textContent = added ? "Added to Quote" : "+ Add to Quote";
+        });
+        if (summaryEl) {
+          summaryEl.textContent = list.length === 0
+            ? "Tap any surface above to include it"
+            : list.length === 1
+              ? "1 surface selected: " + list[0]
+              : list.length + " surfaces selected: " + list.join(", ");
+        }
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var name = chip.dataset.surface;
+          if (selectedSurfaces.has(name)) selectedSurfaces.delete(name);
+          else selectedSurfaces.add(name);
+          syncSurfaces();
+        });
+      });
+
+      formPills.forEach(function (pill) {
+        var input = pill.querySelector("input");
+        if (!input) return;
+        input.addEventListener("change", function () {
+          if (input.checked) selectedSurfaces.add(input.value);
+          else selectedSurfaces.delete(input.value);
+          syncSurfaces();
+        });
+      });
+
+      serviceAddBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectedSurfaces.add(btn.getAttribute("data-add-surface"));
+          syncSurfaces();
+          var quoteSection = document.getElementById("quote");
+          if (quoteSection) quoteSection.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+        });
+      });
+      syncSurfaces();
+
+      /* FAQ Accordion */
+      var faqItems = document.querySelectorAll(".faq-item");
+      faqItems.forEach(function (item) {
+        var trigger = item.querySelector(".faq-trigger");
+        if (!trigger) return;
+        trigger.addEventListener("click", function () {
+          var willOpen = !item.classList.contains("is-open");
+          faqItems.forEach(function (other) {
+            other.classList.remove("is-open");
+            var t = other.querySelector(".faq-trigger");
+            if (t) t.setAttribute("aria-expanded", "false");
+          });
+          if (willOpen) {
+            item.classList.add("is-open");
+            trigger.setAttribute("aria-expanded", "true");
+          }
+        });
+      });
+
+      /* Smart Quote Form */
+      var quoteForm = document.getElementById("quoteForm");
+      var quoteStatus = document.getElementById("quoteStatus");
+      var quoteStatusText = document.getElementById("quoteStatusText");
+      var copyQuoteBtn = document.getElementById("copyQuoteBtn");
+      var smsQuoteBtn = document.getElementById("smsQuoteBtn");
+      var lastSummaryText = "";
+
+      if (quoteForm) {
+        quoteForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = document.getElementById("qName").value.trim();
+          var phone = document.getElementById("qPhone").value.trim();
+          var county = document.getElementById("qCounty").value;
+          var town = document.getElementById("qTown").value.trim();
+          var notes = document.getElementById("qNotes").value.trim();
+          var surfaces = Array.from(selectedSurfaces);
+
+          lastSummaryText = [
+            "Estimate Request for Old York Pressure Washing",
+            "Name: " + name,
+            "Phone: " + phone,
+            "Area: " + (town ? town + ", " + county : county),
+            "Surfaces: " + (surfaces.length ? surfaces.join(", ") : "General Property Estimate"),
+            "Notes: " + (notes || "None")
+          ].join("\n");
+
+          var subject = "Free Estimate Request - " + (surfaces.length ? surfaces.join(", ") : "Exterior Cleaning");
+          var mailtoUrl = "mailto:Oldyorkpressurewashing@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lastSummaryText);
+
+          if (smsQuoteBtn) smsQuoteBtn.href = "sms:+16096676408?body=" + encodeURIComponent(lastSummaryText);
+          if (quoteStatus && quoteStatusText) {
+            quoteStatusText.textContent = "Opening your email app addressed to Oldyorkpressurewashing@gmail.com. If your device does not open email automatically, copy the request or send it by text below.";
+            quoteStatus.classList.add("is-visible");
+          }
+          window.location.href = mailtoUrl;
+        });
+      }
+
+      if (copyQuoteBtn) {
+        copyQuoteBtn.addEventListener("click", function () {
+          if (!lastSummaryText) return;
+          var done = function () {
+            copyQuoteBtn.textContent = "Copied!";
+            setTimeout(function () { copyQuoteBtn.textContent = "Copy Request Text"; }, 2200);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastSummaryText).then(done).catch(function () {});
+          }
+        });
+      }
     })();
   </script>
 </body>
